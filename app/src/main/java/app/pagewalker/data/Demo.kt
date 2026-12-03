@@ -14,7 +14,7 @@ import java.util.Random
 
 /**
  * Walking already under way, for demo builds and screenshots: [BuildConfig.DEMO_DAYS] days of about 9 000 steps,
- * «Красная Шапочка» walked in the first days, then Dover taken in hand nine days ago. Today is half walked.
+ * «Красная Шапочка» walked in the first days, then Oz taken in hand nine days ago. Today is half walked.
  */
 object Demo {
     fun world(today: Long, routes: Map<String, Route>, days: Int = BuildConfig.DEMO_DAYS): World {
@@ -36,7 +36,7 @@ object Demo {
             }
             map[d] = Day(phone = h.sum(), ph = h.toList())
         }
-        val runs = listOf(Run("r1", "redcap", at(start, 7)), Run("r2", "dover", at(today - 9, 7)))
+        val runs = listOf(Run("r1", "redcap", at(start, 7)), Run("r2", "oz", at(today - 9, 7)))
         val hand = listOf(Hold("r1", at(start, 7)), Hold("r2", at(today - 9, 7)))
         var w = World(start = start, days = map, runs = runs, hand = hand,
             settings = Settings(onboarded = true, hints = if (BuildConfig.SHOTS) setOf("path", "shelf", "ticket", "diary", "map", "stage", "book", "editor") else setOf("path", "shelf", "ticket")))
