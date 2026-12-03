@@ -5,7 +5,7 @@
 <p align="center">A step counter that walks you along routes from books and real trails.<br>
 <a href="https://bigdevwhale.github.io/stillcraft/apps/pagewalker/">Website</a> · <a href="https://github.com/bigdevwhale/pagewalker/releases/latest/download/Pagewalker.apk">Download APK</a> · <a href="README.ru.md">Русский</a></p>
 
-Pick a book from the shelf, and your everyday steps become the kilometres of its road. Walk to work, to the shop, around the park, and David Copperfield gets closer to Dover, Stevenson and his donkey cross the Cévennes, Phileas Fogg goes round the world. Every stage opens a page: a picture, a passage from the book and a few lines about what the place is like today.
+Pick a book from the shelf, and your everyday steps become the kilometres of its road. Walk to work, to the shop, around the park, and meanwhile Dorothy follows the yellow brick road to the Emerald City, the blacksmith Vakula flies to St Petersburg on the devil's back, three men in a boat row up the Thames, and Phileas Fogg goes round the world. Every stage opens a page: a picture, a passage from the book and a few lines about what the place is like today.
 
 <p align="center">
 <img src="docs/screenshots/en/1-path.png" width="200" alt="On the way">
