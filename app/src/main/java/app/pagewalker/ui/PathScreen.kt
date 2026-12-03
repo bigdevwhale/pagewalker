@@ -139,7 +139,7 @@ private fun OnTheWay(w: World, snap: Snapshot, s: RunState) {
                 Figure(app.pagewalker.domain.num(stats.todaySteps), tr("шагов сегодня", "steps today"), Modifier.weight(1f))
                 if (!s.finished) {
                     val n = s.next!!
-                    Figure(dist(s.toNext), tr("${unit()} до «${r.stages[n].title.text}»", "${unit()} to “${r.stages[n].title.text}”"), Modifier.weight(1.4f), color = Ink.ribbon)
+                    Figure(dist(s.toNext), tr("${unit()} до этапа «${r.stages[n].title.text}»", "${unit()} to “${r.stages[n].title.text}”"), Modifier.weight(1.4f), color = Ink.ribbon)
                 }
                 Figure(dist(s.km), tr("из ${distU(s.total)}", "of ${distU(s.total)}"), Modifier.weight(1f))
             }

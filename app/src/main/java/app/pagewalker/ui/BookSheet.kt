@@ -106,7 +106,7 @@ fun BookSheet(r: Route, w: World, snap: Snapshot) {
                 IconButton(Glyph.SHARE, tr("Поделиться маршрутом", "Share the route"), Modifier.offset(x = 10.dp, y = (-6).dp)) {
                     app.scope.launch {
                         val f = withContext(Dispatchers.IO) { runCatching { app.library.export(r) }.getOrNull() }
-                        if (f != null) Postcard.send(ctx, f, "application/octet-stream", tr("Маршрут «${r.title.text}» для Книгоходцев", "Route “${r.title.text}” for Pagewalker"))
+                        if (f != null) Postcard.send(ctx, f, "application/octet-stream", tr("Маршрут «${r.title.text}» для «Книгоходцев»", "Route “${r.title.text}” for Pagewalker"))
                     }
                 }
             }

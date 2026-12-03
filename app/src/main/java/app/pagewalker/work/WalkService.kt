@@ -79,7 +79,7 @@ class WalkService : Service() {
         val title = tr("Сегодня ${distU(snap.todayKm)}", "Today ${distU(snap.todayKm)}")
         val text = when {
             st == null -> tr("Маршрут не выбран: шаги идут в общий счёт.", "No route in hand: steps go to your total.")
-            st.finished -> tr("«${st.route.title.text}» пройден.", "“${st.route.title.text}” is walked.")
+            st.finished -> tr("Маршрут «${st.route.title.text}» пройден.", "“${st.route.title.text}” is walked.")
             else -> tr("До этапа «${st.route.stages[st.next!!].title.text}» ${distU(st.toNext)}", "${distU(st.toNext)} to “${st.route.stages[st.next!!].title.text}”")
         }
         val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP),

@@ -166,7 +166,7 @@ fun Caption(text: String, modifier: Modifier = Modifier, color: Color = Ink.inkS
 fun Figure(value: String, label: String, modifier: Modifier = Modifier, color: Color = Ink.ink) {
     Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
         Text(value, style = Type.number.copy(color = color), maxLines = 1)
-        Text(label, style = Type.small.copy(textAlign = TextAlign.Center, fontSize = 13.sp, lineHeight = 16.sp), maxLines = 2)
+        Text(label, style = Type.small.copy(textAlign = TextAlign.Center, fontSize = 13.sp, lineHeight = 16.sp), maxLines = 2, overflow = TextOverflow.Ellipsis)
     }
 }
 
