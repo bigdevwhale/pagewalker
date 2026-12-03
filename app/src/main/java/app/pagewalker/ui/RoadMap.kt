@@ -8,7 +8,7 @@ import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectTapGestures
-import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -79,7 +79,7 @@ fun RoadMap(s: RunState, heroKm: Double?, modifier: Modifier = Modifier, onStage
     val next = s.next
     val label = tr("Карта маршрута: пройдено ${distU(s.km)} из ${distU(s.total)}", "Route map: ${distU(s.km)} of ${distU(s.total)} walked")
 
-    BoxWithConstraints(modifier.background(Ink.paperDeep).semantics { contentDescription = label }) {
+    Box(modifier.background(Ink.paperDeep).semantics { contentDescription = label }) {
         Canvas(
             Modifier.fillMaxSize().pointerInput(r.id, s.reached) {
                 detectTapGestures { p ->
