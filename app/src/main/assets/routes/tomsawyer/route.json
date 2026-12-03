@@ -1,0 +1,245 @@
+{
+  "format": 1,
+  "id": "tomsawyer",
+  "kind": "novel",
+  "title": {
+    "ru": "Приключения Тома Сойера",
+    "en": "The Adventures of Tom Sawyer"
+  },
+  "author": {
+    "ru": "Марк Твен, перевод С. И. Воскресенской",
+    "en": "Mark Twain"
+  },
+  "about": {
+    "ru": "Одно лето Тома Сойера в городке Сент-Питерсберг на Миссисипи: забор, который надо побелить, ночное кладбище, пиратский остров, собственные похороны, пещера и настоящий клад. Километры взяты из книги: кладбище «в полутора милях» от городка, остров Джексона и пещера – «в трёх милях ниже» по реке. Цитаты – по дореволюционному переводу «Похождения Тома Соуера» (1896).",
+    "en": "One summer of Tom Sawyer in the river town of St. Petersburg on the Mississippi: a fence to whitewash, a graveyard at midnight, a pirates' island, his own funeral, a cave and real treasure. The distances come from the book: the graveyard is “a mile and a half from the village”, and both Jackson's Island and the cave lie “three miles below” the town."
+  },
+  "license": "public-domain",
+  "source": "https://ru.wikisource.org/wiki/Похождения_Тома_Соуера_(Твен;_Воскресенская)",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 22,
+    "basis": "text"
+  },
+  "hero": {
+    "ru": "Том Сойер",
+    "en": "Tom Sawyer"
+  },
+  "hero_days": 90,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.42, 0.9],
+      [0.36, 0.86],
+      [0.3, 0.82],
+      [0.22, 0.76],
+      [0.16, 0.69],
+      [0.2, 0.62],
+      [0.32, 0.6],
+      [0.46, 0.58],
+      [0.6, 0.55],
+      [0.69, 0.5],
+      [0.74, 0.43],
+      [0.65, 0.38],
+      [0.52, 0.36],
+      [0.44, 0.31],
+      [0.38, 0.25],
+      [0.3, 0.2],
+      [0.3, 0.14],
+      [0.4, 0.11],
+      [0.5, 0.1]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Забор тёти Полли",
+        "en": "Aunt Polly's fence"
+      },
+      "text": {
+        "ru": "«Том появился на боковой дорожке с ведёрком белой краски и кистью на длинной ручке. Он посмотрел на изгородь, и весь блеск природы померк перед ним, и душа его преисполнилась скорби. Тридцать ярдов грубого тёса в девять футов вышиной!»",
+        "en": "‘Tom appeared on the sidewalk with a bucket of whitewash and a long-handled brush. He surveyed the fence, and all gladness left him and a deep melancholy settled down upon his spirit. Thirty yards of board fence nine feet high.’"
+      },
+      "cite": {
+        "ru": "Гл. II, пер. С. И. Воскресенской",
+        "en": "Ch. II"
+      },
+      "note": {
+        "ru": "К вечеру забор был побелён в три слоя – и не Томом: мальчишки сами платили ему за право помахать кистью. Сент-Питерсберг списан с Ганнибала в штате Миссури, где вырос Твен; его дом с белым забором теперь музей.",
+        "en": "By evening the fence had three coats of whitewash – and not from Tom: the other boys paid him for the chance to use the brush. St. Petersburg is drawn from Hannibal, Missouri, where Twain grew up; his boyhood home with its white fence is now a museum."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 0.5,
+      "title": {
+        "ru": "Школа",
+        "en": "The schoolhouse"
+      },
+      "text": {
+        "ru": "«Это был самый дремотный из дремотных дней. … Склоны Кардифского холма зеленели под палящими солнечными лучами, подёргиваясь дымкой раскалённого воздуха, отливавшего багрянцем вдали».",
+        "en": "‘It was the sleepiest of sleepy days. … Away off in the flaming sunshine, Cardiff Hill lifted its soft green sides through a shimmering veil of heat, tinted with the purple of distance…’"
+      },
+      "cite": {
+        "ru": "Гл. VII, пер. С. И. Воскресенской",
+        "en": "Ch. VII"
+      },
+      "note": {
+        "ru": "Чтобы скоротать урок, Том выпустил на парту клеща и гонял его булавкой вместе с другом Джо. Кардифф-Хилл есть и в настоящем Ганнибале – это холм над городком у самой реки.",
+        "en": "To pass the time in class, Tom let a tick loose on the desk and steered it about with a pin, together with his friend Joe. There is a real Cardiff Hill in Hannibal – a hill above the town by the river."
+      },
+      "image": "img/02.webp",
+      "pt": 2
+    },
+    {
+      "km": 2.9,
+      "title": {
+        "ru": "Кладбище на холме",
+        "en": "The graveyard on the hill"
+      },
+      "text": {
+        "ru": "«Кладбище было устроено на старинный западный лад. Оно было расположено на холме, в полутора мили от посёлка, и обнесено ветхою изгородью, местами нагнувшеюся внутрь, а на остальном протяжении наружу, но не державшуюся прямо нигде».",
+        "en": "‘It was a graveyard of the old-fashioned Western kind. It was on a hill, about a mile and a half from the village. It had a crazy board fence around it, which leaned inward in places, and outward the rest of the time, but stood upright nowhere.’"
+      },
+      "cite": {
+        "ru": "Гл. IX, пер. С. И. Воскресенской",
+        "en": "Ch. IX"
+      },
+      "note": {
+        "ru": "Том и Гек пришли сюда в полночь с дохлой кошкой – сводить бородавки. Они увидели то, чего видеть не должны были, и долго молчали от страха. А потом Том всё-таки рассказал правду в суде и спас невиновного.",
+        "en": "Tom and Huck came here at midnight with a dead cat, to cure warts. They saw something they were never meant to see, and kept silent for a long time out of fear. But in the end Tom told the truth in court and saved an innocent man."
+      },
+      "image": "img/03.webp",
+      "pt": 5
+    },
+    {
+      "km": 10,
+      "title": {
+        "ru": "Остров Джексона",
+        "en": "Jackson's Island"
+      },
+      "text": {
+        "ru": "«Они развели костёр у большого павшего дерева в мрачной глубине леса… Было восхитительно трапезовать так, подобно свободным дикарям, в девственном лесу, на неисследованном, необитаемом острове, вдали от людских жилищ, и они говорили, что никогда не вернутся в цивилизованное общество».",
+        "en": "‘They built a fire against the side of a great log twenty or thirty steps within the sombre depths of the forest… It seemed glorious sport to be feasting in that wild, free way in the virgin forest of an unexplored and uninhabited island, far from the haunts of men, and they said they never would return to civilization.’"
+      },
+      "cite": {
+        "ru": "Гл. XIII, пер. С. И. Воскресенской",
+        "en": "Ch. XIII"
+      },
+      "note": {
+        "ru": "Остров лежал «в трёх милях ниже» городка. Три пирата – Том, Гек и Джо – приплыли сюда в два часа ночи на захваченном плоту. В Ганнибале прообразом считают остров Гласскока напротив города.",
+        "en": "The island lay “three miles below” the town. Three pirates – Tom, Huck and Joe – landed here at two in the morning on a captured raft. In Hannibal its model is thought to be Glasscock's Island, opposite the town."
+      },
+      "image": "img/04.webp",
+      "pt": 8
+    },
+    {
+      "km": 11.5,
+      "title": {
+        "ru": "Утро на острове",
+        "en": "Morning on the island"
+      },
+      "text": {
+        "ru": "«Был прохладный, ещё мглистый рассвет и от глубокой тишины и покоя лесной чащи веяло чудной, обаятельной негой. Ни один листик не шевелился, никакой звук не нарушал величавой думы природы. Травки и листья были унизаны каплями росы, как бисером».",
+        "en": "‘It was the cool gray dawn, and there was a delicious sense of repose and peace in the deep pervading calm and silence of the woods. Not a leaf stirred; not a sound obtruded upon great Nature’s meditation. Beaded dewdrops stood upon the leaves and grasses.’"
+      },
+      "cite": {
+        "ru": "Гл. XIV, пер. С. И. Воскресенской",
+        "en": "Ch. XIV"
+      },
+      "note": {
+        "ru": "Мальчики купались у песчаной косы, ловили рыбу и обошли весь остров: он оказался около трёх миль в длину. Отсюда и полтора лишних километра – прогулка по острову.",
+        "en": "The boys swam off the sandbar, caught fish and explored the whole island: it was about three miles long. Hence the extra kilometre and a half – a walk around the island."
+      },
+      "image": "img/05.webp",
+      "pt": 10
+    },
+    {
+      "km": 16.3,
+      "title": {
+        "ru": "Свои похороны",
+        "en": "Their own funeral"
+      },
+      "text": {
+        "ru": "«…всё собрание поднялось и стало смотреть: три умершие мальчика подвигались по проходу, впереди всех Том, за ним Джо, в хвосте угрюмо плёлся Гек в своих жалких лохмотьях. … – Тётя Полли, это нечестно! Кто-нибудь должен радоваться и тому, что видит Гека».",
+        "en": "‘…then almost with one impulse the congregation rose and stared while the three dead boys came marching up the aisle, Tom in the lead, Joe next, and Huck, a ruin of drooping rags, sneaking sheepishly in the rear! … “Aunt Polly, it ain’t fair. Somebody’s got to be glad to see Huck.”’"
+      },
+      "cite": {
+        "ru": "Гл. XVII, пер. С. И. Воскресенской",
+        "en": "Ch. XVII"
+      },
+      "note": {
+        "ru": "Весь город решил, что мальчики утонули. Они вернулись с острова тайком и, спрятавшись на хорах, слушали, как их хвалят на собственных похоронах. Тётя Полли плакала и смеялась одновременно.",
+        "en": "The whole town thought the boys had drowned. They came back from the island in secret and, hidden in the gallery, listened to the praise at their own funeral. Aunt Polly cried and laughed at once."
+      },
+      "image": "img/06.webp",
+      "pt": 12
+    },
+    {
+      "km": 21.1,
+      "title": {
+        "ru": "Пикник",
+        "en": "The picnic"
+      },
+      "text": {
+        "ru": "«Паровой паром остановился в трёх милях ниже от посёлка, у входа в лесистую долину, и причалил здесь. Весёлая толпа высыпала на берег и скоро вся лесная чаща и все обрывистые высоты огласились криком и хохотом».",
+        "en": "‘Three miles below town the ferryboat stopped at the mouth of a woody hollow and tied up. The crowd swarmed ashore and soon the forest distances and craggy heights echoed far and near with shoutings and laughter.’"
+      },
+      "cite": {
+        "ru": "Гл. XXIX, пер. С. И. Воскресенской",
+        "en": "Ch. XXIX"
+      },
+      "note": {
+        "ru": "Пикник устроила Бекки Тэтчер, а пароход для детей наняли на весь день. Сделайте и вы привал: самое время для бутерброда.",
+        "en": "Becky Thatcher's picnic had the ferryboat chartered for the whole day. Make a stop yourself: it's the right time for a sandwich."
+      },
+      "image": "img/07.webp",
+      "pt": 14
+    },
+    {
+      "km": 21.4,
+      "title": {
+        "ru": "Пещера Макдугала",
+        "en": "McDougal's Cave"
+      },
+      "text": {
+        "ru": "«– Кто хочет в пещеру? Все хотели. … Вход в пещеру находился на вершине холма, образуя отверстие в виде буквы А. Дубовая дверь в него была не заперта. За нею находилось небольшое помещение, холодное, как ледник…»",
+        "en": "‘“Who’s ready for the cave?” Everybody was. … The mouth of the cave was up the hillside—an opening shaped like a letter A. Its massive oaken door stood unbarred. Within was a small chamber, chilly as an icehouse…’"
+      },
+      "cite": {
+        "ru": "Гл. XXIX, пер. С. И. Воскресенской",
+        "en": "Ch. XXIX"
+      },
+      "note": {
+        "ru": "Том и Бекки заблудились здесь на три дня, но Том нашёл выход к далёкой синей искорке дневного света. Настоящая пещера под Ганнибалом раньше звалась пещерой Макдауэлла; экскурсии по ней водят с 1886 года.",
+        "en": "Tom and Becky were lost in here for three days, until Tom found his way to a far-off blue speck of daylight. The real cave near Hannibal used to be called McDowell's Cave; it has been shown to visitors since 1886."
+      },
+      "image": "img/08.webp",
+      "pt": 16
+    },
+    {
+      "km": 22,
+      "title": {
+        "ru": "Клад",
+        "en": "The treasure"
+      },
+      "text": {
+        "ru": "«– Господи Боже!.. Смотри, Гек! Это была она, шкатулка с деньгами! … – Добыли, наконец! – проговорил Гек, вороша рукою загрязнённые монеты. – Мы богаты теперь, Том!»",
+        "en": "‘“My goodness, Huck, lookyhere!” It was the treasure-box, sure enough… “Got it at last!” said Huck, ploughing among the tarnished coins with his hand. “My, but we’re rich, Tom!”’"
+      },
+      "cite": {
+        "ru": "Гл. XXXIII, пер. С. И. Воскресенской",
+        "en": "Ch. XXXIII"
+      },
+      "note": {
+        "ru": "В шкатулке оказалось чуть больше двенадцати тысяч долларов золотом. Деньги положили под проценты, и каждый мальчик получал по доллару за всякий будний день и ещё за половину воскресений – по тем временам целое богатство.",
+        "en": "The box held a little over twelve thousand dollars in gold. The money was put out at interest, and each boy had a dollar for every weekday and half of the Sundays – a fortune in those days."
+      },
+      "image": "img/09.webp",
+      "pt": 18
+    }
+  ]
+}

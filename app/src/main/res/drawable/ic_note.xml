@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A bare twig: the notification icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M4.2,20.6 L3.4,19.8 L12.6,10.6 L11.8,6.2 L13,6 L13.7,9.5 L16.9,6.3 L16.4,3.2 L17.6,3 L18,5.2 L20.3,2.9 L21.1,3.7 L18.6,6.2 L21,6.6 L20.8,7.8 L17.5,7.3 L14.4,10.4 L17.8,11.2 L17.5,12.4 L13.3,11.5 Z" />
+</vector>

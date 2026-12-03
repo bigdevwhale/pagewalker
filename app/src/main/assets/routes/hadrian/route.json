@@ -1,0 +1,232 @@
+{
+  "format": 1,
+  "id": "hadrian",
+  "kind": "guide",
+  "title": {
+    "ru": "Тропа вдоль Адрианова вала",
+    "en": "Hadrian's Wall Path"
+  },
+  "author": {
+    "ru": "Англия, от Уолсенда до Боунесс-он-Солуэя",
+    "en": "England, Wallsend to Bowness-on-Solway"
+  },
+  "about": {
+    "ru": "Через всю Северную Англию, от моря до моря, вдоль римской стены, которую начали строить по приказу императора Адриана в 122 году. Из Ньюкасла по долине Тайна, по гребням скал над вересковыми пустошами, мимо фортов и до болотистого берега залива Солуэй. Официальная длина тропы – 84 мили (135 км); обычно её проходят за шесть-семь дней.",
+    "en": "Right across northern England, sea to sea, along the Roman wall begun on the Emperor Hadrian's orders in AD 122. Out of Newcastle up the Tyne valley, along crags above the moors, past forts and down to the marshy shore of the Solway Firth. The National Trail's official length is 84 miles (135 km); most walkers take six or seven days."
+  },
+  "license": "own",
+  "source": "https://www.nationaltrail.co.uk/en_GB/trails/hadrians-wall-path/",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 135,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Обычный путник",
+    "en": "A usual walker"
+  },
+  "hero_days": 6,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.86, 0.88],
+      [0.8, 0.86],
+      [0.76, 0.81],
+      [0.7, 0.79],
+      [0.67, 0.74],
+      [0.61, 0.71],
+      [0.58, 0.65],
+      [0.56, 0.6],
+      [0.51, 0.56],
+      [0.47, 0.53],
+      [0.44, 0.49],
+      [0.42, 0.44],
+      [0.37, 0.41],
+      [0.33, 0.36],
+      [0.29, 0.32],
+      [0.25, 0.27],
+      [0.22, 0.22],
+      [0.17, 0.18],
+      [0.13, 0.13]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Уолсенд",
+        "en": "Wallsend"
+      },
+      "text": {
+        "ru": "Начало пути – среди верфей и жилых улиц, у раскопанного римского форта Сегедунум. Каменные основания казарм лежат на траве ровными прямоугольниками, будто чертёж. Само название города значит «конец стены».",
+        "en": "The start is among shipyards and terraced streets, at the excavated Roman fort of Segedunum. The stone footings of the barracks lie on the grass in neat rectangles, like a plan. The town's very name means ‘wall's end’."
+      },
+      "note": {
+        "ru": "Сегедунум был восточным краем вала. Тропу вдоль стены открыли в 2003 году, а сам вал внесён в список Всемирного наследия ЮНЕСКО в 1987-м.",
+        "en": "Segedunum was the eastern end of the Wall. The National Trail opened in 2003; the Wall itself became a UNESCO World Heritage Site in 1987."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 6,
+      "title": {
+        "ru": "Ньюкасл",
+        "en": "Newcastle"
+      },
+      "text": {
+        "ru": "Тропа идёт по набережной Тайна, под мостами, один за другим перешагивающими реку: железный, поворотный, зелёная арка. Над водой – старые склады, чайки, запах реки и кофе.",
+        "en": "The path runs along the Tyne quayside, under bridges that stride over the river one after another: iron, swing, the great green arch. Old warehouses above the water, gulls, the smell of river and coffee."
+      },
+      "note": {
+        "ru": "Город назван по «новому замку», который норманны построили здесь в 1080 году на месте римского форта Понс-Элиус.",
+        "en": "The city is named after the ‘new castle’ the Normans built here in 1080, on the site of the Roman fort of Pons Aelius."
+      },
+      "image": "img/02.webp",
+      "pt": 1
+    },
+    {
+      "km": 24,
+      "title": {
+        "ru": "Хеддон-он-те-Уолл",
+        "en": "Heddon-on-the-Wall"
+      },
+      "text": {
+        "ru": "Город остаётся позади, долина становится зелёной. На краю деревни из травы наконец поднимается сама стена – широкая, из грубо отёсанных камней. До неё можно дотронуться.",
+        "en": "The city falls behind and the valley turns green. At the edge of the village the Wall itself finally rises out of the grass: broad, of roughly dressed stone. You can touch it."
+      },
+      "note": {
+        "ru": "Первый хорошо сохранившийся участок вала на пути с востока. От Уолсенда сюда 15 миль (24 км) – обычный первый день.",
+        "en": "The first well-preserved stretch of the Wall coming from the east. It is 15 miles (24 km) from Wallsend, the usual first day."
+      },
+      "image": "img/03.webp",
+      "day": 1,
+      "pt": 3
+    },
+    {
+      "km": 48,
+      "title": {
+        "ru": "Коллерфорд",
+        "en": "Chollerford"
+      },
+      "text": {
+        "ru": "Целый день по прямой, как стрела, линии вала: рядом тянется ров, вокруг пастбища и коровы. Деревня у каменного моста через Северный Тайн, а у реки – развалины римской конницы.",
+        "en": "A whole day along the Wall's arrow-straight line, with the ditch beside it and pastures and cows all round. The village sits by a stone bridge over the North Tyne, and by the river lie the ruins of a Roman cavalry fort."
+      },
+      "note": {
+        "ru": "Форт Честерс (Цилурнум) знаменит баней – это лучше всего сохранившаяся римская военная баня в Британии.",
+        "en": "Chesters fort (Cilurnum) is famous for its bathhouse, the best-preserved Roman military bathhouse in Britain."
+      },
+      "image": "img/04.webp",
+      "day": 2,
+      "pt": 6
+    },
+    {
+      "km": 63,
+      "title": {
+        "ru": "Хаустедс",
+        "en": "Housesteads"
+      },
+      "text": {
+        "ru": "Местность поднимается, и стена выходит на гребень скал. Форт лежит на склоне, открытый всем ветрам: ворота, амбары, дом командира, а в углу – каменная общая уборная, где римские солдаты сидели в ряд.",
+        "en": "The land rises and the Wall climbs onto a ridge of crags. The fort lies on a slope open to every wind: gates, granaries, the commander's house, and in one corner a stone communal latrine where Roman soldiers sat side by side."
+      },
+      "note": {
+        "ru": "Римское название форта – Верковиций. Здесь стоял гарнизон примерно в восемьсот человек.",
+        "en": "The fort's Roman name was Vercovicium. A garrison of around 800 men was stationed here."
+      },
+      "image": "img/05.webp",
+      "pt": 8
+    },
+    {
+      "km": 67,
+      "title": {
+        "ru": "Сикамор-Гэп",
+        "en": "Sycamore Gap"
+      },
+      "text": {
+        "ru": "Стена ныряет в ложбину между двумя скалами. Здесь около полутора веков рос одинокий платановый клён – одно из самых фотографируемых деревьев Англии. Его больше нет: в ложбине только пень, стена и небо.",
+        "en": "The Wall dips into a hollow between two crags. For about a century and a half a lone sycamore grew here, one of the most photographed trees in England. It is gone: in the hollow there is only a stump, the Wall and the sky."
+      },
+      "note": {
+        "ru": "Ранним утром 28 сентября 2023 года дерево спилили бензопилой двое мужчин; в 2025 году их приговорили к четырём годам и трём месяцам тюрьмы. Из его семян вырастили саженцы, а летом 2024-го от пня пошли новые побеги.",
+        "en": "In the early hours of 28 September 2023 two men cut it down with a chainsaw; in 2025 they were jailed for four years and three months. Saplings have been grown from its seeds, and in summer 2024 new shoots appeared on the stump."
+      },
+      "image": "img/06.webp",
+      "pt": 9
+    },
+    {
+      "km": 68,
+      "title": {
+        "ru": "Стил-Ригг",
+        "en": "Steel Rigg"
+      },
+      "text": {
+        "ru": "Самый красивый и самый трудный участок: стена бежит вверх-вниз по чёрным базальтовым уступам, внизу блестит маленькое озеро. Ветер такой, что приходится держать шапку.",
+        "en": "The finest and hardest stretch: the Wall runs up and down over black whinstone crags, with a small lake shining below. The wind is strong enough that you hold on to your hat."
+      },
+      "note": {
+        "ru": "Римляне поставили стену прямо на природный уступ – скалы Вин-Силл. Рядом, на скалах Уиншилдс, самая высокая точка вала – 345 м.",
+        "en": "The Romans set the Wall right on a natural cliff, the Whin Sill. Nearby, on Winshields Crags, is the highest point of the Wall at 345 m."
+      },
+      "image": "img/07.webp",
+      "day": 3,
+      "pt": 10
+    },
+    {
+      "km": 85,
+      "title": {
+        "ru": "Бердосуолд",
+        "en": "Birdoswald"
+      },
+      "text": {
+        "ru": "Скалы кончаются, тропа спускается к реке Иртинг и снова поднимается к форту над крутым речным обрывом. Отсюда тянется длинный ровный кусок стены, а дальше на запад холмы становятся мягче.",
+        "en": "The crags end; the path drops to the River Irthing and climbs again to a fort above a steep river bluff. A long unbroken run of Wall stretches from here, and further west the hills grow gentle."
+      },
+      "note": {
+        "ru": "Римское название форта – Банна. От Коллерфорда до Бердосуолда 23 мили (37 км) сплошных подъёмов и спусков; обычно их делят на два дня.",
+        "en": "The fort's Roman name was Banna. Chollerford to Birdoswald is 23 miles (37 km) of ups and downs, usually split over two days."
+      },
+      "image": "img/08.webp",
+      "day": 4,
+      "pt": 12
+    },
+    {
+      "km": 111,
+      "title": {
+        "ru": "Карлайл",
+        "en": "Carlisle"
+      },
+      "text": {
+        "ru": "От стены здесь почти ничего не видно, она ушла под поля и живые изгороди. Тропа идёт по берегу реки Иден в город из красного песчаника: собор, замок, шумная площадь.",
+        "en": "Little of the Wall shows here; it has sunk under fields and hedgerows. The path follows the River Eden into a city of red sandstone: a cathedral, a castle, a busy market square."
+      },
+      "note": {
+        "ru": "Римский Лугувалий был важной базой на западном конце вала. Карлайлский замок стоит с конца XI века.",
+        "en": "Roman Luguvalium was an important base at the western end of the Wall. Carlisle Castle dates from the late eleventh century."
+      },
+      "image": "img/09.webp",
+      "day": 5,
+      "pt": 15
+    },
+    {
+      "km": 135,
+      "title": {
+        "ru": "Боунесс-он-Солуэй",
+        "en": "Bowness-on-Solway"
+      },
+      "text": {
+        "ru": "Последний день – плоские солончаки, кричат кулики, а за широким заливом синеют холмы Шотландии. В прилив вода подходит к самой дороге. Тропа кончается в тихой деревне, у деревянного навеса над водой.",
+        "en": "The last day: flat salt marshes, crying waders, and across the wide firth the blue hills of Scotland. At high tide the water comes right up to the road. The path ends in a quiet village, at a small wooden shelter above the water."
+      },
+      "note": {
+        "ru": "Здесь стоял форт Майя – западный край вала. От Карлайла сюда около 15 миль (24 км). Часть дороги у Солуэя в сильный прилив заливает.",
+        "en": "The fort of Maia stood here, the western end of the Wall. It is about 15 miles (24 km) from Carlisle. Parts of the road along the Solway flood at the highest tides."
+      },
+      "image": "img/10.webp",
+      "day": 6,
+      "pt": 18
+    }
+  ]
+}

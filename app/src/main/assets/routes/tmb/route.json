@@ -1,0 +1,252 @@
+{
+  "format": 1,
+  "id": "tmb",
+  "kind": "guide",
+  "title": {
+    "ru": "Тур вокруг Монблана",
+    "en": "The Tour du Mont Blanc"
+  },
+  "author": {
+    "ru": "Франция, Италия, Швейцария – кольцо от Лез-Уша",
+    "en": "France, Italy, Switzerland – a loop from Les Houches"
+  },
+  "about": {
+    "ru": "Кольцо вокруг самой высокой горы Альп через три страны и семь долин: из Шамони на юг, через перевалы в Италию, в Курмайор, по долине Ферре в Швейцарию и обратно во Францию. Около 170 километров и почти 10 километров набора высоты; обычно идут против часовой стрелки за 10–11 дней. Километры – по суточным переходам классического маршрута, округлённо (разные варианты дают 165–170 км).",
+    "en": "A loop round the highest mountain in the Alps through three countries and seven valleys: south from Chamonix, over the passes into Italy, to Courmayeur, up the Val Ferret into Switzerland and back into France. About 170 kilometres and nearly 10 kilometres of climbing; usually walked anticlockwise in 10–11 days. The kilometres follow the daily stages of the classic route, rounded (variants give 165–170 km)."
+  },
+  "license": "own",
+  "source": "https://montourdumontblanc.com/en/the-route",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 170,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Обычный путник",
+    "en": "A usual walker"
+  },
+  "hero_days": 11,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.56, 0.86],
+      [0.66, 0.83],
+      [0.75, 0.77],
+      [0.81, 0.68],
+      [0.84, 0.58],
+      [0.83, 0.48],
+      [0.8, 0.38],
+      [0.74, 0.28],
+      [0.65, 0.2],
+      [0.54, 0.15],
+      [0.43, 0.16],
+      [0.33, 0.21],
+      [0.25, 0.3],
+      [0.19, 0.41],
+      [0.17, 0.52],
+      [0.2, 0.62],
+      [0.26, 0.72],
+      [0.33, 0.8],
+      [0.4, 0.85],
+      [0.47, 0.87]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Лез-Уш",
+        "en": "Les Houches"
+      },
+      "text": {
+        "ru": "Деревня в начале долины Шамони, над крышами – белый купол Монблана и сползающие вниз ледники. Утром рюкзак кажется тяжёлым, а кольцо – бесконечным. Первый подъём – к перевалу Воза, под звон коровьих колокольчиков.",
+        "en": "A village at the head of the Chamonix valley, with the white dome of Mont Blanc and its glaciers sliding down above the roofs. In the morning the pack feels heavy and the loop endless. The first climb is to the Col de Voza, to the sound of cowbells."
+      },
+      "note": {
+        "ru": "Высота Монблана – около 4805 м, это высшая точка Альп. Первым вокруг массива в 1767 году обошёл женевский учёный Орас-Бенедикт де Соссюр.",
+        "en": "Mont Blanc stands about 4,805 m high, the highest point of the Alps. The Genevan scientist Horace-Bénédict de Saussure walked round the massif in 1767."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 19,
+      "title": {
+        "ru": "Ле-Контамин",
+        "en": "Les Contamines"
+      },
+      "text": {
+        "ru": "Зелёная долина, деревянные шале с геранями на балконах, шум горной речки. В конце долины, у входа в ущелье, стоит маленькая барочная часовня, а от неё вверх уходит старая мощёная дорога.",
+        "en": "A green valley, wooden chalets with geraniums on the balconies, the rush of a mountain stream. At the end of the valley, at the mouth of a gorge, stands a small baroque chapel, and an old paved track climbs away from it."
+      },
+      "note": {
+        "ru": "Часовня Нотр-Дам-де-ла-Горж – давнее место паломничества. Мощёная тропа над ней, по преданию, проложена ещё римлянами.",
+        "en": "The chapel of Notre-Dame de la Gorge is an old place of pilgrimage. The paved track above it is said to date back to the Romans."
+      },
+      "image": "img/02.webp",
+      "day": 1,
+      "pt": 2
+    },
+    {
+      "km": 31,
+      "title": {
+        "ru": "Перевал Бономм",
+        "en": "Col du Bonhomme"
+      },
+      "text": {
+        "ru": "Деревья кончились, вокруг камни, снежники и сурки, которые свистят и прячутся. На перевале – ветер и каменный домик-укрытие, а дальше тропа выходит ещё выше и спускается к нескольким домам в глухой долине Ле-Шапьё.",
+        "en": "The trees are gone; there are rocks, snow patches and marmots that whistle and vanish. On the pass there is wind and a small stone shelter, and then the path climbs higher still before dropping to a handful of houses in the remote valley of Les Chapieux."
+      },
+      "note": {
+        "ru": "Перевал Бономм – 2329 м, следующий за ним Круа-дю-Бономм – 2479 м. От Бревана до этого перевала тур идёт вместе с большой тропой GR5, а дальше сворачивает к Ле-Шапьё.",
+        "en": "The Col du Bonhomme is 2,329 m; the Col de la Croix du Bonhomme beyond it is 2,479 m. From the Brévent to this pass the Tour shares its line with the long GR5; here it turns off for Les Chapieux."
+      },
+      "image": "img/03.webp",
+      "pt": 4
+    },
+    {
+      "km": 46,
+      "title": {
+        "ru": "Перевал Сень",
+        "en": "Col de la Seigne"
+      },
+      "text": {
+        "ru": "Длинный подъём по пустой долине, а наверху – граница, которую отмечает только каменная пирамида. Шаг – и ты в Италии: впереди открывается южная стена Монблана, ледники и острые пики над долиной Вени.",
+        "en": "A long climb up an empty valley, and at the top a border marked only by a stone cairn. One step and you are in Italy: ahead opens the south face of Mont Blanc, glaciers and sharp peaks above the Val Veny."
+      },
+      "note": {
+        "ru": "Перевал Сень (2516 м) – граница Франции и Италии. Ночуют обычно ниже, в приюте Элизабетта под ледником.",
+        "en": "The Col de la Seigne (2,516 m) is the border between France and Italy. Walkers usually sleep lower down, at the Rifugio Elisabetta under the glacier."
+      },
+      "image": "img/04.webp",
+      "day": 3,
+      "pt": 6
+    },
+    {
+      "km": 64,
+      "title": {
+        "ru": "Курмайор",
+        "en": "Courmayeur"
+      },
+      "text": {
+        "ru": "После нескольких дней в горах – итальянский городок: мощёные улочки, эспрессо у стойки, мороженое, колокольня. Можно отдохнуть день, а можно подняться на канатной дороге прямо в ледники.",
+        "en": "After days in the mountains, an Italian town: cobbled lanes, espresso at the counter, ice cream, a bell tower. You can rest for a day, or ride the cable car straight up into the glaciers."
+      },
+      "note": {
+        "ru": "Курмайор лежит на высоте около 1220 м. Отсюда к пункту Хельбронер поднимается канатная дорога Skyway Monte Bianco, а под горой проходит Монбланский тоннель во Францию.",
+        "en": "Courmayeur lies at about 1,220 m. The Skyway Monte Bianco cable car rises from here to Punta Helbronner, and the Mont Blanc Tunnel runs under the mountain to France."
+      },
+      "image": "img/05.webp",
+      "day": 4,
+      "pt": 8
+    },
+    {
+      "km": 78,
+      "title": {
+        "ru": "Долина Ферре",
+        "en": "Val Ferret"
+      },
+      "text": {
+        "ru": "Тропа идёт по балкону высоко над долиной, и весь день напротив, через пропасть, стоит стена: Гранд-Жорас, ледники, острые зубцы. Вечером на террасе приюта пьют вино и смотрят, как гаснет розовый снег.",
+        "en": "The path follows a balcony high above the valley, and all day long, across the void, stands the wall: the Grandes Jorasses, glaciers, jagged spires. In the evening people drink wine on the hut terrace and watch the pink snow fade."
+      },
+      "note": {
+        "ru": "Приют на этом склоне назван в честь Вальтера Бонатти – одного из величайших альпинистов XX века.",
+        "en": "The hut on this hillside is named after Walter Bonatti, one of the greatest climbers of the twentieth century."
+      },
+      "image": "img/06.webp",
+      "day": 5,
+      "pt": 10
+    },
+    {
+      "km": 89,
+      "title": {
+        "ru": "Перевал Гран-Коль-Ферре",
+        "en": "Grand Col Ferret"
+      },
+      "text": {
+        "ru": "Травянистый подъём к седловине, на которой ветер всегда сильнее, чем ждёшь. Позади – Италия и ледяные пики, впереди – мягкие зелёные долины Швейцарии и спуск к деревне Ла-Фули.",
+        "en": "A grassy climb to a saddle where the wind is always stronger than you expect. Behind lie Italy and the icy peaks; ahead, the soft green valleys of Switzerland and the way down to the village of La Fouly."
+      },
+      "note": {
+        "ru": "2537 м – самая высокая точка классического маршрута и граница Италии и Швейцарии.",
+        "en": "At 2,537 m it is the highest point of the classic route, and the border between Italy and Switzerland."
+      },
+      "image": "img/07.webp",
+      "pt": 11
+    },
+    {
+      "km": 113,
+      "title": {
+        "ru": "Шампе",
+        "en": "Champex"
+      },
+      "text": {
+        "ru": "Лёгкий день вниз по долине, через швейцарские деревни с поленницами и цветами на окнах, а потом подъём через лес к озеру. На тёмной воде – лодки, в ней отражаются ели и вершины.",
+        "en": "An easy day down the valley through Swiss villages with woodpiles and window boxes, then a climb through the forest to a lake. Rowing boats on the dark water, firs and peaks reflected in it."
+      },
+      "note": {
+        "ru": "Шампе-Лак стоит на берегу горного озера. Самые выносливые идут дальше через перевал Арпетт – вариант маршрута на высоте 2665 м, вместе с перевалом Фур это самая высокая точка тура.",
+        "en": "Champex-Lac sits on the shore of a mountain lake. The strongest walkers go on over the Fenêtre d'Arpette, 2,665 m: a variant which, with the Col des Fours, is the highest point of the Tour."
+      },
+      "image": "img/08.webp",
+      "day": 7,
+      "pt": 13
+    },
+    {
+      "km": 135,
+      "title": {
+        "ru": "Перевал Бальм",
+        "en": "Col de Balme"
+      },
+      "text": {
+        "ru": "Из Трьента с его розовой церковью тропа долго поднимается по лугам, и вдруг на перевале снова виден Монблан – и вся долина Шамони внизу, как на ладони. Круг почти замкнулся.",
+        "en": "From Trient and its pink church the path climbs a long way through meadows, and suddenly on the pass Mont Blanc is in view again, with the whole Chamonix valley spread below. The loop is nearly closed."
+      },
+      "note": {
+        "ru": "Перевал Бальм (2191 м) – граница Швейцарии и Франции. Ниже лежит Аржантьер с ледником, спускающимся почти к домам.",
+        "en": "The Col de Balme (2,191 m) is the border between Switzerland and France. Below lies Argentière, with its glacier coming down almost to the houses."
+      },
+      "image": "img/09.webp",
+      "day": 9,
+      "pt": 15
+    },
+    {
+      "km": 150,
+      "title": {
+        "ru": "Флежер и Лак-Блан",
+        "en": "La Flégère and Lac Blanc"
+      },
+      "text": {
+        "ru": "Последний балкон – на северной стороне долины, лицом к Монблану. Над тропой маленькое озеро, в тихое утро в нём отражаются все пики разом. По лестницам и металлическим скобам тропа лезет по скалам.",
+        "en": "The last balcony, on the north side of the valley, facing Mont Blanc. Above the path is a small lake; on a still morning every peak is mirrored in it at once. Ladders and iron rungs help the path up the rocks."
+      },
+      "note": {
+        "ru": "Озеро Лак-Блан лежит на высоте 2352 м. Напротив, за долиной, – Эгюий-Верт и острый пик Дрю.",
+        "en": "Lac Blanc lies at 2,352 m. Across the valley stand the Aiguille Verte and the sharp spire of the Dru."
+      },
+      "image": "img/10.webp",
+      "day": 10,
+      "pt": 17
+    },
+    {
+      "km": 170,
+      "title": {
+        "ru": "Снова Лез-Уш",
+        "en": "Les Houches again"
+      },
+      "text": {
+        "ru": "Через перевал Бреван и долгий спуск по лесу – обратно, туда, откуда вышел. Та же деревня, тот же купол над крышами, но смотришь на него уже иначе: ты обошёл его кругом.",
+        "en": "Over the Brévent and down a long forest descent, back to where you began. The same village, the same dome above the roofs, but you see it differently now: you have walked all the way round it."
+      },
+      "note": {
+        "ru": "Тот же круг каждый год в конце лета пробегают участники ультрамарафона UTMB – лучшие тратят на него около 20 часов.",
+        "en": "Every year at the end of summer runners in the UTMB ultramarathon race the same loop; the best take around 20 hours."
+      },
+      "image": "img/11.webp",
+      "day": 11,
+      "pt": 19
+    }
+  ]
+}

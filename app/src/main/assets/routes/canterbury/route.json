@@ -1,0 +1,250 @@
+{
+  "format": 1,
+  "id": "canterbury",
+  "kind": "chronicle",
+  "title": {
+    "ru": "Кентерберийские рассказы",
+    "en": "The Canterbury Tales"
+  },
+  "author": {
+    "ru": "Джеффри Чосер",
+    "en": "Geoffrey Chaucer"
+  },
+  "about": {
+    "ru": "Весной двадцать девять паломников выезжают из лондонской гостиницы «Табард» поклониться мощам Томаса Бекета, а хозяин предлагает скоротать путь историями. По дороге в прологах то и дело звучат названия мест. Километры – по старой Уотлинг-стрит: от Лондонского моста до Кентербери 55 миль, около 89 км. Цитаты из прологов в переводе для приложения.",
+    "en": "One spring twenty-nine pilgrims ride out of the Tabard Inn in London to the shrine of Thomas Becket, and the Host proposes they shorten the road with tales. The links between the tales keep naming places on the way. The kilometres follow the old Watling Street: 55 miles, about 89 km, from London Bridge to Canterbury. Quotes in the spelling of the Purves edition."
+  },
+  "license": "public-domain",
+  "source": "https://www.gutenberg.org/ebooks/2383",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 89,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Паломники",
+    "en": "The pilgrims"
+  },
+  "hero_days": 3.5,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.12, 0.8],
+      [0.17, 0.77],
+      [0.21, 0.74],
+      [0.25, 0.69],
+      [0.29, 0.645],
+      [0.35, 0.62],
+      [0.41, 0.6],
+      [0.47, 0.565],
+      [0.52, 0.525],
+      [0.58, 0.495],
+      [0.64, 0.455],
+      [0.7, 0.4],
+      [0.75, 0.35],
+      [0.79, 0.3],
+      [0.83, 0.255],
+      [0.87, 0.21]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "«Табард», Саутуарк",
+        "en": "The Tabard, Southwark"
+      },
+      "text": {
+        "ru": "«Случилось мне в ту пору, в некий день, остановиться в Саутуарке, в „Табарде“: я собирался с благочестивым сердцем в Кентербери. И к ночи в ту гостиницу съехались целых двадцать девять разных людей…»",
+        "en": "“Befell that, in that season on a day, / In Southwark at the Tabard as I lay, / Ready to wenden on my pilgrimage / To Canterbury with devout corage, / At night was come into that hostelry / Well nine and twenty in a company / Of sundry folk…”"
+      },
+      "cite": {
+        "ru": "Общий пролог, пер. для приложения",
+        "en": "General Prologue"
+      },
+      "note": {
+        "ru": "«Табард» стоял на Боро-Хай-стрит, у южного конца Лондонского моста. Гостиница сгорела в 1676 году, сейчас о ней напоминает только табличка в переулке Тэлбот-Ярд.",
+        "en": "The Tabard stood on Borough High Street, at the south end of London Bridge. It burned down in 1676; today only a plaque in Talbot Yard remembers it."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 3,
+      "title": {
+        "ru": "Водопой святого Фомы",
+        "en": "The Watering of St Thomas"
+      },
+      "text": {
+        "ru": "«Наутро, только занялся день, встал наш хозяин, разбудил всех, как петух, собрал нас в стайку, и мы шагом доехали до Водопоя святого Фомы… „Тяните жребий, пока не разъехались. Кому достанется самый короткий, тот и начнёт“».",
+        "en": "“A-morrow, when the day began to spring, / Up rose our host, and was our aller cock, / And gather’d us together in a flock, / And forth we ridden all a little space, / Unto the watering of Saint Thomas… Now draw ye cuts, ere that ye farther twin. / He which that hath the shortest shall begin.”"
+      },
+      "cite": {
+        "ru": "Общий пролог, пер. для приложения",
+        "en": "General Prologue"
+      },
+      "note": {
+        "ru": "Ручей у второго мильного камня на Олд-Кент-роуд, где поили лошадей. Самый короткий жребий вытянул Рыцарь – и первым рассказал свою историю.",
+        "en": "A brook by the second milestone on the Old Kent Road where horses were watered. The Knight drew the shortest cut and told the first tale."
+      },
+      "image": "img/02.webp",
+      "day": 0.05,
+      "pt": 2
+    },
+    {
+      "km": 8,
+      "title": {
+        "ru": "Дептфорд и Гринвич",
+        "en": "Deptford and Greenwich"
+      },
+      "text": {
+        "ru": "«Рассказывай и не тяни время: вон уже Дептфорд, и солнце давно встало. Вон Гринвич, а там злыдней полным-полно. Давно пора тебе начинать».",
+        "en": "“Say forth thy tale, and tarry not the time: / Lo here is Deptford, and ’tis half past prime: / Lo Greenwich, where many a shrew is in. / It were high time thy tale to begin.”"
+      },
+      "cite": {
+        "ru": "Пролог Мажордома, пер. для приложения",
+        "en": "The Reeve’s Prologue"
+      },
+      "note": {
+        "ru": "«Половина прайма» – около половины восьмого утра. Шутка про злыдней обращена и к самому автору: в 1390-х Чосер, по всей видимости, жил в Гринвиче.",
+        "en": "‘Half past prime’ is about half past seven in the morning. The joke about shrews is partly on Chaucer himself, who seems to have lived in Greenwich in the 1390s."
+      },
+      "image": "img/03.webp",
+      "day": 0.15,
+      "pt": 4
+    },
+    {
+      "km": 24,
+      "title": {
+        "ru": "Дартфорд",
+        "en": "Dartford"
+      },
+      "text": {
+        "ru": "«Вы едете в Кентербери – Бог в помощь… Я знаю: в дороге вы собираетесь болтать и веселиться, ведь какая радость ехать молча, как камни?»",
+        "en": "“Ye go to Canterbury; God you speed… And well I wot, as ye go by the way, / Ye shapen you to talken and to play: / For truely comfort nor mirth is none / To ride by the way as dumb as stone.”"
+      },
+      "cite": {
+        "ru": "Общий пролог, слова хозяина, пер. для приложения",
+        "en": "General Prologue, the Host"
+      },
+      "note": {
+        "ru": "Чосер Дартфорд не называет, но здесь, в пятнадцати милях от Лондона, паломники обычно ночевали в первый раз. Дорога – та самая римская Уотлинг-стрит.",
+        "en": "Chaucer never names Dartford, but here, fifteen miles from London, pilgrims usually spent their first night. The road is the Roman Watling Street."
+      },
+      "image": "img/04.webp",
+      "day": 0.7,
+      "pt": 6
+    },
+    {
+      "km": 48,
+      "title": {
+        "ru": "Рочестер",
+        "en": "Rochester"
+      },
+      "text": {
+        "ru": "«– Мой господин монах, – сказал он, – не хмурьтесь: ваш черёд рассказывать. Вон Рочестер, совсем рядом. Выезжайте вперёд, господин мой, не портите нам игру».",
+        "en": "“My lord the Monk,” quoth he, “be merry of cheer, / For ye shall tell a tale truely. / Lo, Rochester stands here faste by. / Ride forth, mine owen lord, break not our game.”"
+      },
+      "cite": {
+        "ru": "Пролог Монаха, пер. для приложения",
+        "en": "The Monk’s Prologue"
+      },
+      "note": {
+        "ru": "Рочестер стоит на реке Медуэй. Его собор и норманнский замок видны и сегодня. Паломники заходили в собор помолиться у гробницы святого Вильгельма Пертского.",
+        "en": "Rochester stands on the river Medway. Its cathedral and Norman castle still rise over the town; pilgrims stopped at the shrine of St William of Perth."
+      },
+      "image": "img/05.webp",
+      "day": 1.6,
+      "pt": 8
+    },
+    {
+      "km": 64,
+      "title": {
+        "ru": "Ситтингборн",
+        "en": "Sittingbourne"
+      },
+      "text": {
+        "ru": "«…и будь я проклят, если до Ситтингборна не расскажу двух-трёх историй про монахов, да таких, что у тебя сердце заноет».",
+        "en": "“…and I beshrewe me, / But if I telle tales two or three / Of friars, ere I come to Sittingbourne, / That I shall make thine hearte for to mourn.”"
+      },
+      "cite": {
+        "ru": "Пролог Батской ткачихи, пер. для приложения",
+        "en": "The Wife of Bath’s Prologue"
+      },
+      "note": {
+        "ru": "Так огрызается Пристав церковного суда на нищенствующего монаха: эти двое ругаются всю дорогу. Ситтингборн веками жил проезжими – здесь меняли лошадей и обедали.",
+        "en": "The Summoner snaps this at the Friar; the two quarrel the whole way. For centuries Sittingbourne lived off travellers, who changed horses and dined here."
+      },
+      "image": "img/06.webp",
+      "day": 2.3,
+      "pt": 10
+    },
+    {
+      "km": 80,
+      "title": {
+        "ru": "Бафтон-под-Бли",
+        "en": "Boughton under Blean"
+      },
+      "text": {
+        "ru": "«Не проехали мы и пяти миль, как у Бафтона-под-Бли нас нагнал человек в чёрном, а под чёрным белый стихарь. Его серая в яблоках лошадка так взмокла, что диву даёшься».",
+        "en": "“Ere we had ridden fully five mile, / At Boughton-under-Blee us gan o’ertake / A man, that clothed was in clothes black, / And underneath he wore a white surplice. / His hackenay, which was all pomely-gris, / So sweated, that it wonder was to see.”"
+      },
+      "cite": {
+        "ru": "Пролог Слуги каноника, пер. для приложения",
+        "en": "The Canon’s Yeoman’s Prologue"
+      },
+      "note": {
+        "ru": "Пять миль, скорее всего, от Оспринджа, где паломники ночевали в странноприимном доме Мезон-Дьё. Бафтон стоит на крутом холме перед лесом Блин.",
+        "en": "The five miles are most likely from Ospringe, where pilgrims slept at the Maison Dieu hospice. Boughton sits on a steep hill before the forest of Blean."
+      },
+      "image": "img/07.webp",
+      "day": 3.1,
+      "pt": 12
+    },
+    {
+      "km": 87,
+      "title": {
+        "ru": "Харблдаун",
+        "en": "Harbledown"
+      },
+      "text": {
+        "ru": "«Знаете ли вы городок, что зовётся Вверх-да-Вниз, под лесом Бли, на Кентерберийской дороге? Там наш хозяин принялся шутить и балагурить».",
+        "en": "“Weet ye not where there stands a little town, / Which that y-called is Bob-up-and-down, / Under the Blee, in Canterbury way? / There gan our Hoste for to jape and play.”"
+      },
+      "cite": {
+        "ru": "Пролог Эконома, пер. для приложения",
+        "en": "The Manciple’s Prologue"
+      },
+      "note": {
+        "ru": "Городок обычно считают Харблдауном: дорога здесь то ныряет, то взбирается. Богадельня святого Николая, основанная около 1084 года, стоит до сих пор. С холма паломники впервые видели собор.",
+        "en": "The town is usually taken to be Harbledown, where the road dips and climbs. St Nicholas’ almshouse, founded about 1084, still stands; from the hill pilgrims had their first sight of the cathedral."
+      },
+      "image": "img/08.webp",
+      "day": 3.3,
+      "pt": 13
+    },
+    {
+      "km": 89,
+      "title": {
+        "ru": "Кентербери",
+        "en": "Canterbury"
+      },
+      "text": {
+        "ru": "«И больше всего со всех концов Англии едут в Кентербери – поклониться святому блаженному мученику, который помогал им в болезни».",
+        "en": "“And specially, from every shire’s end / Of Engleland, to Canterbury they wend, / The holy blissful Martyr for to seek, / That them hath holpen, when that they were sick.”"
+      },
+      "cite": {
+        "ru": "Общий пролог, пер. для приложения",
+        "en": "General Prologue"
+      },
+      "note": {
+        "ru": "Томаса Бекета убили в соборе в 1170 году, его гробницу разрушили в 1538-м. До города книга так и не доходит: она обрывается в дороге, на рассказе Священника.",
+        "en": "Thomas Becket was killed in the cathedral in 1170; his shrine was destroyed in 1538. The book never reaches the city: it ends on the road, with the Parson’s tale."
+      },
+      "image": "img/09.webp",
+      "day": 3.5,
+      "pt": 15
+    }
+  ]
+}

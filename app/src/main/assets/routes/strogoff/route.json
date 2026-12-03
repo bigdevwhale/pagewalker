@@ -1,0 +1,346 @@
+{
+  "format": 1,
+  "id": "strogoff",
+  "kind": "novel",
+  "title": {
+    "ru": "Михаил Строгов",
+    "en": "Michael Strogoff"
+  },
+  "author": {
+    "ru": "Жюль Верн",
+    "en": "Jules Verne"
+  },
+  "about": {
+    "ru": "Царский курьер Михаил Строгов везёт письмо из Москвы в Иркутск через Сибирь, охваченную татарским нашествием. Поезд, пароход по Волге и Каме, тарантас, степь, плот по Ангаре – и встречи, которые едва не стоили ему всего. В романе до Иркутска 5200 вёрст – около 5550 км. Цитаты по переводу Е. Н. Киселёва (1900).",
+    "en": "Michael Strogoff, the Tsar's courier, carries a letter from Moscow to Irkutsk across a Siberia overrun by a Tartar invasion. Train, steamer on the Volga and the Kama, tarantass, steppe, a raft on the Angara – and meetings that nearly cost him everything. The novel puts Irkutsk 5,200 versts away – about 5,550 km."
+  },
+  "license": "public-domain",
+  "source": "https://ru.wikisource.org/wiki/Михаил_Строгов_(Верн;_Киселев)",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 5550,
+    "basis": "text"
+  },
+  "hero": {
+    "ru": "Михаил Строгов",
+    "en": "Michael Strogoff"
+  },
+  "hero_days": 82,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [
+        0.2,
+        0.88
+      ],
+      [
+        0.242,
+        0.795
+      ],
+      [
+        0.292,
+        0.74
+      ],
+      [
+        0.319,
+        0.708
+      ],
+      [
+        0.312,
+        0.624
+      ],
+      [
+        0.343,
+        0.597
+      ],
+      [
+        0.368,
+        0.587
+      ],
+      [
+        0.402,
+        0.523
+      ],
+      [
+        0.452,
+        0.489
+      ],
+      [
+        0.503,
+        0.457
+      ],
+      [
+        0.535,
+        0.397
+      ],
+      [
+        0.573,
+        0.34
+      ],
+      [
+        0.571,
+        0.296
+      ],
+      [
+        0.619,
+        0.232
+      ],
+      [
+        0.644,
+        0.207
+      ],
+      [
+        0.712,
+        0.149
+      ],
+      [
+        0.8,
+        0.12
+      ]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Москва",
+        "en": "Moscow"
+      },
+      "text": {
+        "ru": "«– Я доеду живой, – уверенно отвечал молодой человек… – Поезжай, Строгов, – сказал он, – и да будет с тобою благословение Божие и молитва русского народа!»",
+        "en": "‘“I shall live, and I shall pass,” answered Michael Strogoff… “Go then, Michael Strogoff,” said he, “go for God, for Russia, for my brother, and for myself!”’"
+      },
+      "note": {
+        "ru": "Татары перерезали телеграф, и предупредить брата царя в Иркутске может только гонец. Строгов едет под чужим именем – как иркутский купец Николай Корпанов.",
+        "en": "The Tartars have cut the telegraph, and only a courier can warn the Tsar's brother in Irkutsk. Strogoff travels under a false name, as Nicholas Korpanoff, a merchant of Irkutsk."
+      },
+      "cite": {
+        "ru": "Ч. I, гл. III, пер. Е. Н. Киселёва",
+        "en": "Part I, ch. III"
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 410,
+      "title": {
+        "ru": "Нижний Новгород",
+        "en": "Nizhny Novgorod"
+      },
+      "text": {
+        "ru": "«Поужинавши, он не лёг спать, а пошёл бродить по улицам, окутанным прозрачными сумерками летней ночи. Мысли его невольно обратились к молодой девушке, бывшей в течение нескольких часов его спутницей».",
+        "en": "‘His supper finished, Michael Strogoff, instead of going up to his bedroom, again strolled out into the town. But, although the long twilight yet lingered, the crowd was already dispersing, the streets were gradually becoming empty…’"
+      },
+      "note": {
+        "ru": "Железная дорога из Москвы тогда кончалась в Нижнем. В поезде Строгов встретил Надю – девушку из Риги, которая ехала в Иркутск к отцу. Знаменитую ярмарку перевели сюда из Макарьева в 1817 году.",
+        "en": "In those days the railway from Moscow ended at Nizhny. On the train Strogoff met Nadia, a girl from Riga travelling to her father in Irkutsk. The famous fair had moved here from Makaryev in 1817."
+      },
+      "cite": {
+        "ru": "Ч. I, гл. V, пер. Е. Н. Киселёва",
+        "en": "Part I, ch. V"
+      },
+      "image": "img/02.webp",
+      "day": 1,
+      "pt": 1
+    },
+    {
+      "km": 1800,
+      "title": {
+        "ru": "Пермь",
+        "en": "Perm"
+      },
+      "text": {
+        "ru": "«От Перми дальше на восток надо было ехать на лошадях, а потому здесь путешественники обыкновенно приобретали соответствующий времени года экипаж. Так решил поступить и Строгов».",
+        "en": "‘At Perm travelers from Siberia resell their vehicles, more or less damaged by the long journey across the plains. There, too, those passing from Europe to Asia purchase carriages, or sleighs in the winter season.’"
+      },
+      "note": {
+        "ru": "От Нижнего пароход «Кавказ» двое суток шёл вниз по Волге и вверх по Каме. В Перми Строгов купил тарантас – длинную дорожную повозку, – и Надя поехала с ним как сестра.",
+        "en": "From Nizhny the steamer Caucasus took two days down the Volga and up the Kama. At Perm Strogoff bought a tarantass, a long travelling carriage, and Nadia went on with him as his sister."
+      },
+      "cite": {
+        "ru": "Ч. I, гл. IX, пер. Е. Н. Киселёва",
+        "en": "Part I, ch. IX"
+      },
+      "image": "img/03.webp",
+      "day": 4,
+      "pt": 4
+    },
+    {
+      "km": 1960,
+      "title": {
+        "ru": "Гроза на Урале",
+        "en": "Storm in the Urals"
+      },
+      "text": {
+        "ru": "«– Будь готова ко всему, Надя, – проговорил он, – гроза начинается. – Я не боюсь, брат, – твёрдо отвечала девушка».",
+        "en": "‘“Be ready for anything; here comes the storm!” … “Do not be afraid, Nadia!” cried Michael Strogoff. “I’m not afraid,” replied the young Livonian, her voice not betraying the slightest emotion.’"
+      },
+      "note": {
+        "ru": "Через Урал из Перми в Екатеринбург вёл Сибирский тракт. В ту ночь ветер едва не сбросил тарантас в пропасть, и Строгов сам удерживал обезумевших лошадей.",
+        "en": "The Siberian Highway led over the Urals from Perm to Ekaterinburg. That night the wind nearly blew the tarantass over the precipice, and Strogoff held the frantic horses himself."
+      },
+      "cite": {
+        "ru": "Ч. I, гл. X, пер. Е. Н. Киселёва",
+        "en": "Part I, ch. X"
+      },
+      "image": "img/04.webp",
+      "day": 5,
+      "pt": 5
+    },
+    {
+      "km": 2120,
+      "title": {
+        "ru": "Екатеринбург",
+        "en": "Ekaterinburg"
+      },
+      "text": {
+        "ru": "«Екатеринбург представляет весьма значительный промышленный центр, где сосредоточено управление заводами всего Уральского края. Население его довольно многолюдно, а в то время, о котором мы повествуем, оно ещё увеличилось, так как город был переполнен беглецами из Туркестана и киргизских степей».",
+        "en": "‘It was founded in 1723, and has since become a place of considerable size, for in it is the chief mint of the empire… Just now the population of Ekaterenburg had greatly increased; many Russians and Siberians, menaced by the Tartar invasion, having collected there.’"
+      },
+      "note": {
+        "ru": "Урал позади – начинается Азия. С этого места со Строговым едут два журналиста-соперника, англичанин Блаунт и француз Жоливе. Екатеринбург основан в 1723 году; здесь чеканили монету для всей империи.",
+        "en": "The Urals are behind – Asia begins. From here two rival reporters travel with Strogoff, the Englishman Blount and the Frenchman Jolivet. Ekaterinburg was founded in 1723; coins for the whole empire were struck here."
+      },
+      "cite": {
+        "ru": "Ч. I, гл. XII, пер. Е. Н. Киселёва",
+        "en": "Part I, ch. XII"
+      },
+      "image": "img/05.webp",
+      "day": 6,
+      "pt": 6
+    },
+    {
+      "km": 2750,
+      "title": {
+        "ru": "Ишим",
+        "en": "Ishim"
+      },
+      "text": {
+        "ru": "«– Я драться не буду, – спокойно отвечал Строгов и скрестил руки на груди. – Что? – воскликнул путешественник. – Вы не будете драться! Даже после этого?… Он сделал над собой страшное усилие и сдержался».",
+        "en": "‘“I shall not fight,” said Michael quietly, folding his arms across his chest. “You will not fight?” “No.” “Not even after this?” exclaimed the traveler… But by a tremendous effort he mastered himself.’"
+      },
+      "note": {
+        "ru": "Грубый проезжий отнял у Строгова лошадей и ударил его хлыстом. Дуэль задержала бы письмо, и курьер стерпел. Позже он узнает, что это был изменник Иван Огарёв.",
+        "en": "A rude traveller took Strogoff's horses and struck him with a whip. A duel would have delayed the letter, so the courier bore it. Later he learns that the man was the traitor Ivan Ogareff."
+      },
+      "cite": {
+        "ru": "Ч. I, гл. XII, пер. Е. Н. Киселёва",
+        "en": "Part I, ch. XII"
+      },
+      "image": "img/06.webp",
+      "day": 8,
+      "pt": 8
+    },
+    {
+      "km": 3050,
+      "title": {
+        "ru": "Омск",
+        "en": "Omsk"
+      },
+      "text": {
+        "ru": "«– Миша, сын мой, неужели ты отрекаешься от меня! – воскликнула вне себя несчастная женщина… – Сударыня, я не понимаю, что вам угодно. Я не сын ваш и меня зовут не Михайлом. Я иркутский купец Николай Корпанов».",
+        "en": "‘“Michael!” again cried his aged mother. “My name is not Michael. I never was your son! I am Nicholas Korpanoff, a merchant at Irkutsk.”’"
+      },
+      "note": {
+        "ru": "Омск – на полпути от Москвы до Иркутска, здесь живёт мать Строгова. Он поклялся царю не видеться с ней, чтобы не выдать себя. Марфа поняла сына и при чужих тоже отреклась от него.",
+        "en": "Omsk lies halfway from Moscow to Irkutsk, and Strogoff's mother lives here. He had sworn to the Tsar not to see her, so as not to give himself away. Marfa understood and denied him too in front of strangers."
+      },
+      "cite": {
+        "ru": "Ч. I, гл. XIV, пер. Е. Н. Киселёва",
+        "en": "Part I, ch. XIV"
+      },
+      "image": "img/07.webp",
+      "day": 14,
+      "pt": 9
+    },
+    {
+      "km": 3700,
+      "title": {
+        "ru": "Колывань",
+        "en": "Kolyvan"
+      },
+      "text": {
+        "ru": "«– Кто же победил? – Не знаю, – был ответ. На вопрос Строгова, действует ли ещё телеграф, чиновник отвечал, что депеши можно посылать до границы Европейской России по гривеннику за слово».",
+        "en": "‘“But who are the victors?” “I don’t know.”… “For the government, when it thinks proper. For the public, when they pay. Ten copecks a word, whenever you like, sir!”’"
+      },
+      "note": {
+        "ru": "За Омском Строгов скакал через болота Барабинской степи. В Колывани рядом гремел бой, а журналисты диктовали депеши; англичанин, чтобы занять провод, передавал в Лондон Книгу Бытия. Новосибирска тогда ещё не было – его основали в 1893 году.",
+        "en": "Beyond Omsk Strogoff rode across the marshes of the Baraba steppe. At Kolyvan a battle raged nearby while the reporters dictated dispatches; to keep the wire, the Englishman sent London the Book of Genesis. Novosibirsk did not yet exist – it was founded in 1893."
+      },
+      "cite": {
+        "ru": "Ч. I, гл. XVII, пер. Е. Н. Киселёва",
+        "en": "Part I, ch. XVII"
+      },
+      "image": "img/08.webp",
+      "day": 22,
+      "pt": 11
+    },
+    {
+      "km": 3900,
+      "title": {
+        "ru": "Томск",
+        "en": "Tomsk"
+      },
+      "text": {
+        "ru": "«– Моя мать! – воскликнул он. – Да-да! Тебе мой последний взгляд, а не тому негодяю! Стой так передо мной, чтобы я мог ещё раз видеть твоё дорогое, любимое лицо!»",
+        "en": "‘“My mother!” cried he. “Yes! yes! my last glance shall be for you, and not for this wretch! Stay there, before me! Now I see once more your well-beloved face!”’"
+      },
+      "note": {
+        "ru": "Строгов попал в плен к татарам, и эмир приговорил его к ослеплению. Царское письмо забрал Огарёв. Чем всё кончилось – узнаете в Иркутске. В Томске в 1888 году открылся первый в Сибири университет.",
+        "en": "Strogoff was taken prisoner, and the Emir sentenced him to be blinded. Ogareff took the Tsar's letter. How it all ended you will learn in Irkutsk. In 1888 the first university in Siberia opened in Tomsk."
+      },
+      "cite": {
+        "ru": "Ч. II, гл. V, пер. Е. Н. Киселёва",
+        "en": "Part II, ch. V"
+      },
+      "image": "img/09.webp",
+      "day": 32,
+      "pt": 12
+    },
+    {
+      "km": 4460,
+      "title": {
+        "ru": "Красноярск",
+        "en": "Krasnoyarsk"
+      },
+      "text": {
+        "ru": "«– Что же это, сонный город? – продолжал расспрашивать Михаил. – Я не слышу никакого шуму? – А я не вижу ни дыма, ни огня, – прибавила Надя. – Странный город! – сказал Николай. – Там, как видно, совсем не шумят и спать ложатся спозаранку!»",
+        "en": "‘“Can the town be asleep?” observed Michael. “Not a sound strikes my ear.” “And I cannot see the slightest light, nor even smoke mounting into the air,” added Nadia. “What a queer town!” said Nicholas. “They make no noise in it, and go to bed uncommonly early!”’"
+      },
+      "note": {
+        "ru": "Николай – добрый телеграфист, подобравший их по дороге. Жители ушли из Красноярска по приказу, город был пуст. Енисей переплыли на телеге, обвязанной надутыми бурдюками. Мост через Енисей построили только в 1899 году.",
+        "en": "Nicholas is the kind telegraph clerk who picked them up on the road. The people had left Krasnoyarsk by order, and the town was empty. They crossed the Yenisei in a cart buoyed up with inflated skins. A bridge over the Yenisei was built only in 1899."
+      },
+      "cite": {
+        "ru": "Ч. II, гл. VII, пер. Е. Н. Киселёва",
+        "en": "Part II, ch. VII"
+      },
+      "image": "img/10.webp",
+      "day": 41,
+      "pt": 14
+    },
+    {
+      "km": 5550,
+      "title": {
+        "ru": "Иркутск",
+        "en": "Irkutsk"
+      },
+      "text": {
+        "ru": "«Михаил Строгов не был слеп, он никогда не был слепым… Слёзы ручьями хлынули из глаз его, и эти слёзы спасли ему зрение».",
+        "en": "‘Michael Strogoff was not, had never been, blind… The tears, which his pride in vain endeavored to subdue, welling up from his heart, gathered under his eyelids, and volatilizing on the cornea, had saved his sight.’"
+      },
+      "note": {
+        "ru": "Строгов добрался до Иркутска в ночь на 6 октября, через 82 дня после Москвы, по Ангаре, на которой горела разлитая нефть. Иркутск стоит на Ангаре, примерно в 65 км от Байкала.",
+        "en": "Strogoff reached Irkutsk on the night of 5 October, 82 days after Moscow, down the Angara while spilt oil burned on the river. Irkutsk stands on the Angara, about 65 km from Lake Baikal."
+      },
+      "cite": {
+        "ru": "Ч. II, гл. XV, пер. Е. Н. Киселёва",
+        "en": "Part II, ch. XV"
+      },
+      "image": "img/11.webp",
+      "day": 82,
+      "pt": 16
+    }
+  ]
+}

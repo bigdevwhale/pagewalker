@@ -1,0 +1,306 @@
+{
+  "format": 1,
+  "id": "hero",
+  "kind": "novel",
+  "title": {
+    "ru": "Герой нашего времени: Военно-Грузинская дорога",
+    "en": "A Hero of Our Time: the Georgian Military Road"
+  },
+  "author": {
+    "ru": "Михаил Лермонтов, «Бэла» и «Максим Максимыч»",
+    "en": "Mikhail Lermontov, “Bela” and “Maksim Maksimych”"
+  },
+  "about": {
+    "ru": "Молодой офицер едет на перекладных из Тифлиса на север, через Главный Кавказский хребет. На подъёме к Гуд-горе он знакомится со штабс-капитаном Максимом Максимычем, и тот в метель рассказывает ему историю Бэлы и Печорина. Километры – по нынешней Военно-Грузинской дороге, 208 км. Сколько ехал рассказчик до Койшаурской долины, Лермонтов не пишет: мы считаем, что день, а дальше путь занял ещё полтора.",
+    "en": "A young officer travels post from Tiflis northwards across the Main Caucasus Range. On the climb to the Gud mountain he falls in with Staff-Captain Maksim Maksimych, who tells him the story of Bela and Pechorin while a blizzard rages. The kilometres follow today's Georgian Military Road, 208 km. Lermontov does not say how long the ride to the Koishaur valley took; we count one day, and a day and a half more after that. English quotes are translated for the app."
+  },
+  "license": "public-domain",
+  "source": "https://ru.wikisource.org/wiki/Герой_нашего_времени_(Лермонтов)/СО/Бэла",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 208,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Рассказчик",
+    "en": "The narrator"
+  },
+  "hero_days": 2.5,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [
+        0.45,
+        0.9
+      ],
+      [
+        0.4,
+        0.85
+      ],
+      [
+        0.38,
+        0.79
+      ],
+      [
+        0.41,
+        0.73
+      ],
+      [
+        0.45,
+        0.67
+      ],
+      [
+        0.49,
+        0.62
+      ],
+      [
+        0.48,
+        0.575
+      ],
+      [
+        0.52,
+        0.535
+      ],
+      [
+        0.49,
+        0.49
+      ],
+      [
+        0.44,
+        0.455
+      ],
+      [
+        0.46,
+        0.415
+      ],
+      [
+        0.51,
+        0.38
+      ],
+      [
+        0.56,
+        0.34
+      ],
+      [
+        0.6,
+        0.29
+      ],
+      [
+        0.59,
+        0.23
+      ],
+      [
+        0.56,
+        0.18
+      ],
+      [
+        0.53,
+        0.13
+      ],
+      [
+        0.5,
+        0.09
+      ]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Тифлис",
+        "en": "Tiflis"
+      },
+      "text": {
+        "ru": "«Я ехал на перекладных из Тифлиса. Вся поклажа моей тележки состояла из одного небольшого чемодана, который до половины был набит путевыми записками о Грузии. Большая часть из них, к счастию для вас, потеряна, а чемодан с остальными вещами, к счастью для меня, остался цел».",
+        "en": "‘I was travelling post from Tiflis. All the luggage in my cart was one small suitcase, half full of travel notes on Georgia. Most of them, luckily for you, have been lost, and the suitcase with the rest of my things, luckily for me, survived.’"
+      },
+      "note": {
+        "ru": "Тифлис – нынешний Тбилиси. «На перекладных» – значит на почтовых лошадях, которых меняли на каждой станции. Лермонтов и сам проезжал этой дорогой, когда служил на Кавказе.",
+        "en": "Tiflis is today's Tbilisi. Travelling post meant hiring fresh horses at every station. Lermontov rode this road himself while serving in the Caucasus."
+      },
+      "cite": {
+        "ru": "«Бэла»",
+        "en": "“Bela”, translated for the app"
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 100,
+      "title": {
+        "ru": "Койшаурская долина",
+        "en": "The Koishaur valley"
+      },
+      "text": {
+        "ru": "«Уж солнце начинало прятаться за снеговой хребет, когда я въехал в Койшаурскую долину… Славное место эта долина! …а внизу Арагва, обнявшись с другой безыменной речкой, шумно вырывающейся из черного, полного мглою ущелья, тянется серебряною нитью и сверкает, как змея своею чешуею».",
+        "en": "‘The sun was already beginning to hide behind the snowy ridge when I drove into the Koishaur valley… A glorious place, this valley! …and below, the Aragva, embracing another nameless stream that bursts noisily out of a black gorge full of mist, stretches like a silver thread and glitters like a snake with its scales.’"
+      },
+      "note": {
+        "ru": "Это долина Белой Арагви выше Пасанаури, у селения Млеты. От Тбилиси сюда около ста километров.",
+        "en": "This is the valley of the White Aragvi above Pasanauri, near the village of Mleti, about a hundred kilometres from Tbilisi."
+      },
+      "cite": {
+        "ru": "«Бэла»",
+        "en": "“Bela”, translated for the app"
+      },
+      "image": "img/02.webp",
+      "day": 0.5,
+      "pt": 5
+    },
+    {
+      "km": 106,
+      "title": {
+        "ru": "Койшаурская гора",
+        "en": "The Koishaur mountain"
+      },
+      "text": {
+        "ru": "«Я должен был нанять быков, чтоб втащить мою тележку на эту проклятую гору, потому что была уже осень и гололедица… За нею шел ее хозяин, покуривая из маленькой кабардинской трубочки, обделанной в серебро. На нем был офицерский сюртук без эполет и черкесская мохнатая шапка».",
+        "en": "‘I had to hire oxen to haul my cart up this cursed mountain, for it was already autumn and the road was icy… Behind it walked its owner, smoking a little Kabardian pipe trimmed with silver. He wore an officer's frock-coat without epaulettes and a shaggy Circassian hat.’"
+      },
+      "note": {
+        "ru": "Так рассказчик встретил Максима Максимыча – старого штабс-капитана, который давно служил на Кавказе. Сегодня от Млет к Гудаури дорога взбирается крутым серпантином.",
+        "en": "So the narrator met Maksim Maksimych, an old staff-captain long in service in the Caucasus. Today the road climbs from Mleti to Gudauri in steep hairpin bends."
+      },
+      "cite": {
+        "ru": "«Бэла»",
+        "en": "“Bela”, translated for the app"
+      },
+      "image": "img/03.webp",
+      "day": 0.52,
+      "pt": 6
+    },
+    {
+      "km": 120,
+      "title": {
+        "ru": "Станция под Гуд-горой",
+        "en": "The station below the Gud"
+      },
+      "text": {
+        "ru": "«На темном небе начинали мелькать звезды, и странно, мне показалось, что оно гораздо выше, чем у нас на севере… И в самом деле, Гуд-гора курилась; по бокам ее ползали легкие струйки – облаков, а на вершине лежала черная туча, такая черная, что на темном небе она казалась пятном».",
+        "en": "‘Stars were beginning to flicker in the dark sky, and, strangely, it seemed to me much higher than ours in the north… And indeed, the Gud mountain was smoking: light wisps of cloud crept along its sides, and on its summit lay a black cloud, so black that it looked like a stain on the dark sky.’"
+      },
+      "note": {
+        "ru": "Пошёл снег, и путники заночевали в дымной сакле у станции. Здесь, за чаем, Максим Максимыч и начал историю Бэлы. Гудаури – одна из старых станций дороги, сегодня горнолыжный курорт в 120 километрах от Тбилиси.",
+        "en": "Snow began to fall, and the travellers spent the night in a smoky hut by the station. Here, over tea, Maksim Maksimych began the story of Bela. Gudauri was one of the old post stations; today it is a ski resort 120 kilometres from Tbilisi."
+      },
+      "cite": {
+        "ru": "«Бэла»",
+        "en": "“Bela”, translated for the app"
+      },
+      "image": "img/04.webp",
+      "day": 0.55,
+      "pt": 8
+    },
+    {
+      "km": 123,
+      "title": {
+        "ru": "Подъём на Гуд-гору",
+        "en": "Up the Gud mountain"
+      },
+      "text": {
+        "ru": "«…казалось, дорога вела на небо, потому что, сколько глаз мог разглядеть, она все поднималась и наконец пропадала в облаке, которое еще с вечера отдыхало на вершине Гуд-горы, как коршун, ожидающий добычу; снег хрустел под ногами нашими…»",
+        "en": "‘…it seemed the road led up to heaven, for as far as the eye could see it kept rising and at last vanished into the cloud that had been resting on the summit of the Gud since the evening, like a kite waiting for its prey; the snow crunched under our feet…’"
+      },
+      "note": {
+        "ru": "Утром пять худых кляч тащили повозки в гору, а путники шли пешком сзади и подкладывали камни под колёса. Дорога здесь поднимается выше двух тысяч метров.",
+        "en": "In the morning five thin nags dragged the carts uphill while the travellers walked behind, wedging stones under the wheels. Here the road climbs above two thousand metres."
+      },
+      "cite": {
+        "ru": "«Бэла»",
+        "en": "“Bela”, translated for the app"
+      },
+      "image": "img/05.webp",
+      "day": 1,
+      "pt": 9
+    },
+    {
+      "km": 125,
+      "title": {
+        "ru": "Над Койшаурской долиной",
+        "en": "Above the Koishaur valley"
+      },
+      "text": {
+        "ru": "«И точно, такую панораму вряд ли где еще удастся мне видеть: под нами лежала Койшаурская долина, пересекаемая Арагвой и другой речкой, как двумя серебряными нитями… и все эти снега горели румяным блеском так весело, так ярко, что кажется, тут бы и остаться жить навеки…»",
+        "en": "‘And indeed, I shall hardly ever see such a panorama anywhere again: below us lay the Koishaur valley, crossed by the Aragva and another stream like two silver threads… and all those snows glowed with a rosy light so gaily, so brightly, that it seemed one might stay and live here for ever…’"
+      },
+      "note": {
+        "ru": "Над этой пропастью между Гудаури и перевалом сегодня стоит Монумент дружбы 1983 года – смотровая площадка с огромной мозаикой.",
+        "en": "Above this gorge, between Gudauri and the pass, stands the Friendship Monument of 1983, a viewpoint with a huge mosaic."
+      },
+      "cite": {
+        "ru": "«Бэла»",
+        "en": "“Bela”, translated for the app"
+      },
+      "image": "img/06.webp",
+      "day": 1.05,
+      "pt": 10
+    },
+    {
+      "km": 128,
+      "title": {
+        "ru": "Крестовая гора",
+        "en": "The Cross mountain"
+      },
+      "text": {
+        "ru": "«– Вот и Крестовая! – сказал мне штабс-капитан, когда мы съехали в Чертову долину, указывая на холм, покрытый пеленою снега; на его вершине чернелся каменный крест, и мимо его вела едва-едва заметная дорога…»",
+        "en": "‘“And here is the Krestovaya!” the staff-captain said to me when we had come down into the Devil's Valley, pointing to a hill under a shroud of snow; on its summit a stone cross showed black, and past it ran a barely visible road…’"
+      },
+      "note": {
+        "ru": "Крестовый перевал – 2379 метров, самая высокая точка дороги. Лермонтов пишет, что крест поставили по приказу Ермолова в 1824 году, а Чертова долина названа от слова «черта»: здесь когда-то была граница Грузии.",
+        "en": "The Cross Pass, at 2,379 metres, is the highest point of the road. Lermontov notes that the cross was put up on Yermolov's orders in 1824, and that the Devil's Valley takes its name from cherta, a boundary: Georgia's border once ran here."
+      },
+      "cite": {
+        "ru": "«Бэла»",
+        "en": "“Bela”, translated for the app"
+      },
+      "image": "img/07.webp",
+      "day": 1.2,
+      "pt": 11
+    },
+    {
+      "km": 140,
+      "title": {
+        "ru": "Метель у Коби",
+        "en": "Blizzard near Kobi"
+      },
+      "text": {
+        "ru": "«Нам должно было спускаться еще верст пять по обледеневшим скалам и топкому снегу, чтоб достигнуть станции Коби. Лошади измучились, мы продрогли; метель гудела сильнее и сильнее, точно наша родимая, северная; только ее дикие напевы были печальнее, заунывнее».",
+        "en": "‘We still had some five versts to go down over icy rocks and soft snow to reach the Kobi station. The horses were worn out, we were chilled to the bone; the blizzard howled louder and louder, just like our own northern one, only its wild songs were sadder and more mournful.’"
+      },
+      "note": {
+        "ru": "Ночь путники пересидели в двух саклях у дороги, и Максим Максимыч досказал историю Бэлы. «В Коби мы расстались с Максимом Максимычем», – дальше рассказчик поехал один.",
+        "en": "The travellers sat out the night in two huts by the road, and Maksim Maksimych finished the story of Bela. ‘At Kobi we parted with Maksim Maksimych’; from here the narrator rode on alone."
+      },
+      "cite": {
+        "ru": "«Бэла»",
+        "en": "“Bela”, translated for the app"
+      },
+      "image": "img/08.webp",
+      "day": 1.4,
+      "pt": 12
+    },
+    {
+      "km": 208,
+      "title": {
+        "ru": "Владикавказ",
+        "en": "Vladikavkaz"
+      },
+      "text": {
+        "ru": "«Расставшись с Максимом Максимычем, я живо проскакал Терекское и Дарьяльское ущелья, завтракал в Казбеке, чай пил в Ларсе, а к ужину поспел в Владыкавказ».",
+        "en": "‘Having parted with Maksim Maksimych, I galloped briskly through the Terek and Darial gorges, breakfasted at Kazbek, drank tea at Lars and reached Vladikavkaz in time for supper.’"
+      },
+      "note": {
+        "ru": "От Коби до Владикавказа почти 70 километров: мимо горы Казбек и через Дарьяльское ущелье. Сегодня там граница России и Грузии, пункт пропуска Верхний Ларс.",
+        "en": "From Kobi to Vladikavkaz is almost 70 kilometres, past Mount Kazbek and through the Darial Gorge. Today the border between Russia and Georgia runs there, at the Upper Lars crossing."
+      },
+      "cite": {
+        "ru": "«Максим Максимыч»",
+        "en": "“Maksim Maksimych”, translated for the app"
+      },
+      "image": "img/09.webp",
+      "day": 2.5,
+      "pt": 17
+    }
+  ]
+}

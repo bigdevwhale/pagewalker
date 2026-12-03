@@ -1,0 +1,298 @@
+{
+  "format": 1,
+  "id": "bezhin",
+  "kind": "novel",
+  "title": {
+    "ru": "Бежин луг",
+    "en": "Bezhin Meadow"
+  },
+  "author": {
+    "ru": "Иван Тургенев, «Записки охотника»",
+    "en": "Ivan Turgenev, A Sportsman's Sketches"
+  },
+  "about": {
+    "ru": "Июльским днём охотник с ружьём и собакой Дианкой бродит по Чернскому уезду, к ночи сбивается с дороги и выходит к Бежину лугу. Там у костров деревенские мальчики стерегут табун и до рассвета рассказывают страшные истории. Километры – наша оценка: десять на день охоты, около пяти вёрст плутаний в темноте и две версты до дома утром.",
+    "en": "On a July day a hunter roams the Chern district with his gun and his dog Dianka, loses his way at nightfall and comes down to Bezhin Meadow, where village boys guard a drove of horses by their fires and tell eerie stories till dawn. The kilometres are our estimate: ten for the day's shooting, about five versts of wandering in the dark, and two versts home in the morning. English quotes are from Constance Garnett's translation."
+  },
+  "license": "public-domain",
+  "source": "https://ru.wikisource.org/wiki/Бежин_луг_(Тургенев)",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 19.1,
+    "basis": "text"
+  },
+  "hero": {
+    "ru": "Рассказчик",
+    "en": "The narrator"
+  },
+  "hero_days": 1,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [
+        0.3,
+        0.88
+      ],
+      [
+        0.38,
+        0.84
+      ],
+      [
+        0.47,
+        0.8
+      ],
+      [
+        0.56,
+        0.74
+      ],
+      [
+        0.61,
+        0.67
+      ],
+      [
+        0.57,
+        0.6
+      ],
+      [
+        0.49,
+        0.55
+      ],
+      [
+        0.41,
+        0.5
+      ],
+      [
+        0.4,
+        0.43
+      ],
+      [
+        0.46,
+        0.37
+      ],
+      [
+        0.54,
+        0.32
+      ],
+      [
+        0.6,
+        0.27
+      ],
+      [
+        0.65,
+        0.23
+      ],
+      [
+        0.72,
+        0.2
+      ],
+      [
+        0.79,
+        0.17
+      ],
+      [
+        0.85,
+        0.13
+      ]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Июльский день",
+        "en": "A July day"
+      },
+      "text": {
+        "ru": "«Был прекрасный июльский день, один из тех дней, которые случаются только тогда, когда погода установилась надолго. С самого раннего утра небо ясно; утренняя заря не пылает пожаром: она разливается кротким румянцем».",
+        "en": "‘It was a glorious July day, one of those days which only come after many days of fine weather. From earliest morning the sky is clear; the sunrise does not glow with fire; it is suffused with a soft roseate flush.’"
+      },
+      "note": {
+        "ru": "Тургенев начал этот рассказ в отцовской усадьбе Тургенево в Чернском уезде, а напечатал в «Современнике» в 1851 году. Потом рассказ вошёл в «Записки охотника».",
+        "en": "Turgenev began this story at his father's estate of Turgenevo in the Chern district and printed it in the journal The Contemporary in 1851. It then became part of A Sportsman's Sketches."
+      },
+      "cite": {
+        "ru": "«Записки охотника»",
+        "en": "tr. Constance Garnett"
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 10,
+      "title": {
+        "ru": "Охота на тетеревов",
+        "en": "Grouse shooting"
+      },
+      "text": {
+        "ru": "«В такой точно день охотился я однажды за тетеревами в Чернском уезде, Тульской губернии. Я нашел и настрелял довольно много дичи; наполненный ягдташ немилосердно резал мне плечо…»",
+        "en": "‘On just such a day I was once out grouse-shooting in the Tchern district of the province of Tula. I started and shot a fair amount of game; my full game-bag cut my shoulder mercilessly…’"
+      },
+      "note": {
+        "ru": "Сегодня это Чернский район Тульской области. Летом 1850 года Тургенев жил в Тургеневе и охотился в этих местах. Сколько он прошёл за день, рассказ не говорит – мы положили десять километров.",
+        "en": "Today this is the Chern district of the Tula region. In the summer of 1850 Turgenev stayed at Turgenevo and went shooting here. The story does not say how far he walked that day; we have allowed ten kilometres."
+      },
+      "cite": {
+        "ru": "«Записки охотника»",
+        "en": "tr. Constance Garnett"
+      },
+      "image": "img/02.webp",
+      "day": 0.5,
+      "pt": 3
+    },
+    {
+      "km": 12,
+      "title": {
+        "ru": "Осинник",
+        "en": "The aspen wood"
+      },
+      "text": {
+        "ru": "«У ног моих тянулась узкая долина; прямо, напротив, крутой стеной возвышался частый осинник. Я остановился в недоумении, оглянулся… „Эге! – подумал я, – да это я совсем не туда попал: я слишком забрал вправо“».",
+        "en": "‘A narrow valley lay at my feet, and directly facing me a dense wood of aspen-trees rose up like a thick wall. I stood still in perplexity, looked round me…. “Aha!” I thought, “I have somehow come wrong; I kept too much to the right.”’"
+      },
+      "note": {
+        "ru": "«А с версту крюку я дал!» – думает охотник. Вёрста – чуть больше километра.",
+        "en": "‘I have come a mile out of my way!’ thinks the hunter. In the Russian it is a verst – a little over a kilometre."
+      },
+      "cite": {
+        "ru": "«Записки охотника»",
+        "en": "tr. Constance Garnett"
+      },
+      "image": "img/03.webp",
+      "day": 0.55,
+      "pt": 5
+    },
+    {
+      "km": 13.5,
+      "title": {
+        "ru": "Парахинские кусты",
+        "en": "The Parakhino bushes"
+      },
+      "text": {
+        "ru": "«„Что за притча?.. Да где же я?“ Я стал припоминать, как и куда ходил в течение дня… „Э! да это Парахинские кусты! – воскликнул я наконец, – точно! вон это, должно быть, Синдеевская роща…“»",
+        "en": "‘“Well? Where am I?” I began ransacking my brain to recall how and where I had been walking during the day…. “Ah! but these are the bushes at Parahin,” I cried at last; “of course! then this must be Sindyev wood.”’"
+      },
+      "note": {
+        "ru": "Названия здесь настоящие: в Чернском районе ещё в 1930 году был Синдеевский сельсовет. А ночь тем временем «приближалась и росла, как грозовая туча».",
+        "en": "The names here are real: the Chern district still had a Sindeyevo village council in 1930. Meanwhile, the night ‘had crept close and grown up like a storm-cloud’."
+      },
+      "cite": {
+        "ru": "«Записки охотника»",
+        "en": "tr. Constance Garnett"
+      },
+      "image": "img/04.webp",
+      "day": 0.58,
+      "pt": 7
+    },
+    {
+      "km": 15,
+      "title": {
+        "ru": "Лощина с камнями",
+        "en": "The hollow of stones"
+      },
+      "text": {
+        "ru": "«Лощина эта имела вид почти правильного котла с пологими боками; на дне ее торчало стоймя несколько больших, белых камней, – казалось, они сползлись туда для тайного совещания, – и до того в ней было немо и глухо, так плоско, так уныло висело над нею небо, что сердце у меня сжалось».",
+        "en": "‘This hollow had the form of an almost perfect cauldron, with sloping sides; at the bottom of it were some great white stones standing upright – it seemed as though they had crept there for some secret council – and it was so still and dark in it, so dreary and weird seemed the sky, overhanging it, that my heart sank.’"
+      },
+      "note": {
+        "ru": "Тут охотник понял, что заблудился совсем, и пошёл наугад, по звёздам. Ещё полчаса он брёл по пустым холмам, где не мерцало ни огонька.",
+        "en": "Here the hunter knew he was utterly lost and walked on at random, by the stars. For another half-hour he trudged over empty hills without a light anywhere."
+      },
+      "cite": {
+        "ru": "«Записки охотника»",
+        "en": "tr. Constance Garnett"
+      },
+      "image": "img/05.webp",
+      "day": 0.6,
+      "pt": 9
+    },
+    {
+      "km": 16.5,
+      "title": {
+        "ru": "Обрыв над лугом",
+        "en": "The precipice"
+      },
+      "text": {
+        "ru": "«Я быстро отдернул занесенную ногу и, сквозь едва прозрачный сумрак ночи, увидел далеко под собою огромную равнину. Широкая река огибала ее уходящим от меня полукругом… прямо подо мною… красным пламенем горели и дымились друг подле дружки два огонька».",
+        "en": "‘I quickly drew back my lifted foot, and through the almost opaque darkness I saw far below me a vast plain. A long river skirted it in a semi-circle, turned away from me… directly below me… two fires side by side were smoking and throwing up red flames.’"
+      },
+      "note": {
+        "ru": "Бежин луг – настоящее место. Он лежит в излучине реки Снежедь, у деревни Бежин Луг, в трёх километрах от бывшей усадьбы Тургенево.",
+        "en": "Bezhin Meadow is a real place. It lies in a bend of the Snezhed river by the village of Bezhin Lug, three kilometres from the old Turgenevo estate."
+      },
+      "cite": {
+        "ru": "«Записки охотника»",
+        "en": "tr. Constance Garnett"
+      },
+      "image": "img/06.webp",
+      "day": 0.62,
+      "pt": 10
+    },
+    {
+      "km": 16.8,
+      "title": {
+        "ru": "У костров",
+        "en": "By the fires"
+      },
+      "text": {
+        "ru": "«Картина была чудесная: около огней дрожало и как будто замирало, упираясь в темноту, круглое красноватое отражение… Темное чистое небо торжественно и необъятно высоко стояло над нами со всем своим таинственным великолепием».",
+        "en": "‘It was a marvellous picture; about the fire a red ring of light quivered and seemed to swoon away in the embrace of a background of darkness… The dark unclouded sky stood, inconceivably immense, triumphant, above us in all its mysterious majesty.’"
+      },
+      "note": {
+        "ru": "Мальчиков было пятеро: Федя, Павлуша, Илюша, Костя и Ваня. Летом лошадей выгоняли на ночь в поле – днём им не давали покоя мухи и оводы.",
+        "en": "There were five boys: Fedya, Pavlusha, Ilyusha, Kostya and Vanya. In summer the horses were driven out to graze at night, because by day the flies and gadflies gave them no peace."
+      },
+      "cite": {
+        "ru": "«Записки охотника»",
+        "en": "tr. Constance Garnett"
+      },
+      "image": "img/07.webp",
+      "day": 0.63,
+      "pt": 11
+    },
+    {
+      "km": 17,
+      "title": {
+        "ru": "Рассвет",
+        "en": "Daybreak"
+      },
+      "text": {
+        "ru": "«Свежая струя пробежала по моему лицу. Я открыл глаза: утро зачиналось. Еще нигде не румянилась заря, но уже забелелось на востоке. Все стало видно, хотя смутно видно, кругом».",
+        "en": "‘A fresh breeze passed over my face. I opened my eyes; the morning was beginning. The dawn had not yet flushed the sky, but already it was growing light in the east. Everything had become visible, though dimly visible, around.’"
+      },
+      "note": {
+        "ru": "С 1983 года на Бежином лугу проходит литературно-песенный праздник, а с 2014 года луг входит в музей-заповедник Тургенева «Бежин луг».",
+        "en": "Since 1983 a festival of songs and readings has been held on Bezhin Meadow, and since 2014 the meadow has been part of the Bezhin Lug Turgenev museum reserve."
+      },
+      "cite": {
+        "ru": "«Записки охотника»",
+        "en": "tr. Constance Garnett"
+      },
+      "image": "img/08.webp",
+      "day": 0.85,
+      "pt": 12
+    },
+    {
+      "km": 19.1,
+      "title": {
+        "ru": "Дорога домой",
+        "en": "The way home"
+      },
+      "text": {
+        "ru": "«Я кивнул ему головой и пошел восвояси вдоль задымившейся реки. Не успел я отойти двух верст, как уже полились кругом меня… сперва алые, потом красные, золотые потоки молодого, горячего света…»",
+        "en": "‘I nodded to him, and walked homewards beside the misty river. Before I had walked two miles… flowed fresh streams of burning light, first pink, then red and golden….’"
+      },
+      "note": {
+        "ru": "Две версты – чуть больше двух километров, на них наш маршрут и кончается. А рассказ кончается грустно: в тот же год Павлуша разбился, упав с лошади.",
+        "en": "Two versts are a little over two kilometres, and there our route ends. The story itself ends sadly: that same year Pavlusha was killed by a fall from his horse."
+      },
+      "cite": {
+        "ru": "«Записки охотника»",
+        "en": "tr. Constance Garnett"
+      },
+      "image": "img/09.webp",
+      "day": 0.9,
+      "pt": 15
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "format": 1,
+  "id": "around80",
+  "kind": "novel",
+  "title": {
+    "ru": "Вокруг света за 80 дней",
+    "en": "Around the World in Eighty Days"
+  },
+  "author": {
+    "ru": "Жюль Верн",
+    "en": "Jules Verne"
+  },
+  "about": {
+    "ru": "Филеас Фогг бьётся об заклад в Реформ-клубе, что объедет вокруг света за 80 дней, и в тот же вечер уезжает со слугой Паспарту. Поезда, пароходы, слон и сани под парусом, а по пятам – сыщик Фикс. По настоящей карте его пути выходит около 40 000 км; сам Верн насчитал 26 000 миль. Цитаты по анонимному переводу «Русского вестника» 1872 года.",
+    "en": "Phileas Fogg bets at the Reform Club that he can go round the world in eighty days, and leaves that same evening with his servant Passepartout. Trains, steamers, an elephant and a sail-sledge, with Detective Fix on his heels. Measured on a real map his route comes to about 40,000 km; Verne himself counted 26,000 miles."
+  },
+  "license": "public-domain",
+  "source": "https://ru.wikisource.org/wiki/Вокруг_света_в_восемьдесят_дней_(Жюль_Верн;_1873)/ДО",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 40200,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Филеас Фогг",
+    "en": "Phileas Fogg"
+  },
+  "hero_days": 80,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [
+        0.505,
+        0.825
+      ],
+      [
+        0.533,
+        0.847
+      ],
+      [
+        0.581,
+        0.853
+      ],
+      [
+        0.661,
+        0.854
+      ],
+      [
+        0.753,
+        0.854
+      ],
+      [
+        0.822,
+        0.64
+      ],
+      [
+        0.819,
+        0.587
+      ],
+      [
+        0.812,
+        0.563
+      ],
+      [
+        0.884,
+        0.368
+      ],
+      [
+        0.797,
+        0.314
+      ],
+      [
+        0.752,
+        0.283
+      ],
+      [
+        0.683,
+        0.199
+      ],
+      [
+        0.5,
+        0.136
+      ],
+      [
+        0.269,
+        0.294
+      ],
+      [
+        0.256,
+        0.363
+      ],
+      [
+        0.239,
+        0.443
+      ],
+      [
+        0.24,
+        0.515
+      ],
+      [
+        0.246,
+        0.602
+      ],
+      [
+        0.344,
+        0.76
+      ],
+      [
+        0.462,
+        0.812
+      ],
+      [
+        0.488,
+        0.806
+      ]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Лондон, Реформ-клуб",
+        "en": "London, the Reform Club"
+      },
+      "text": {
+        "ru": "«– Путешествие кругом света в 80 дней? – Да. – Очень охотно. – Когда? – Сейчас же. Только предупреждаю, что сделаю его на ваш счёт».",
+        "en": "‘“The journey round the world in eighty days?” “Yes.” “I should like nothing better.” “When?” “At once. Only I warn you that I shall do it at your expense.”’"
+      },
+      "note": {
+        "ru": "Фогг поставил 20 000 фунтов – половину состояния – и уехал в тот же вечер, в 20:45, со слугой Паспарту и саквояжем банкнот. Реформ-клуб и сейчас стоит на Пэлл-Мэлл.",
+        "en": "Fogg staked £20,000 – half his fortune – and left that very evening at 8.45 with his servant Passepartout and a bag of banknotes. The Reform Club still stands on Pall Mall."
+      },
+      "cite": {
+        "ru": "Гл. III, пер. 1872 г.",
+        "en": "Ch. III"
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 4000,
+      "title": {
+        "ru": "Суэц",
+        "en": "Suez"
+      },
+      "text": {
+        "ru": "«Итак, в этот день, в среду 9-го октября, он вписал своё прибытие в Суэз, которое, согласуясь с установленным приходом, не давало ему ни выигрыша, ни проигрыша… Что касается осмотра города, то он об этом и не подумал, принадлежа к той породе англичан, которые предоставляют своим слугам осматривать объезжаемые ими страны».",
+        "en": "‘…he noted his arrival at Suez, and observed that he had as yet neither gained nor lost. He sat down quietly to breakfast in his cabin, never once thinking of inspecting the town, being one of those Englishmen who are wont to see foreign countries through the eyes of their domestics.’"
+      },
+      "note": {
+        "ru": "До Бриндизи Фогг ехал поездом через Париж и перевал Мон-Сени, дальше – на пароходе «Монголия». В Суэце его ждал сыщик Фикс: он принял Фогга за грабителя Английского банка. Суэцкий канал открыли в 1869 году.",
+        "en": "Fogg went by train through Paris and over the Mont Cenis to Brindisi, then on the steamer Mongolia. At Suez Detective Fix was waiting: he took Fogg for the man who had robbed the Bank of England. The Suez Canal had opened in 1869."
+      },
+      "cite": {
+        "ru": "Гл. VII, пер. 1872 г.",
+        "en": "Ch. VII"
+      },
+      "image": "img/02.webp",
+      "day": 7,
+      "pt": 3
+    },
+    {
+      "km": 9250,
+      "title": {
+        "ru": "Бомбей",
+        "en": "Bombay"
+      },
+      "text": {
+        "ru": "«Таким образом, он нимало не думал об осмотре достопримечательностей Бомбея, ни его Городской думы, ни его великолепной библиотеки, ни фортов, ни доков, ни хлопкового рынка, ни базаров, ни мечетей, ни синагог, ни армянских церквей…»",
+        "en": "‘As for the wonders of Bombay—its famous city hall, its splendid library, its forts and docks, its bazaars, mosques, synagogues, its Armenian churches, and the noble pagoda on Malabar Hill, with its two polygonal towers—he cared not a straw to see them.’"
+      },
+      "note": {
+        "ru": "Фогг прибыл на два дня раньше срока. Зато Паспарту забрёл в храм на Малабарском холме, не сняв башмаков, и прибежал на вокзал босиком. Сейчас Бомбей называется Мумбаи.",
+        "en": "Fogg arrived two days ahead of time. Passepartout, meanwhile, walked into the temple on Malabar Hill without taking off his shoes, and ran to the station barefoot. Today Bombay is called Mumbai."
+      },
+      "cite": {
+        "ru": "Гл. X, пер. 1872 г.",
+        "en": "Ch. X"
+      },
+      "image": "img/03.webp",
+      "day": 18,
+      "pt": 5
+    },
+    {
+      "km": 10550,
+      "title": {
+        "ru": "Кольби, слон",
+        "en": "Kholby: the elephant"
+      },
+      "text": {
+        "ru": "«На две тысячи фунтов индиец согласился. – Клянусь моими туфлями, – воскликнул Паспарту, – дорого же он ценит мясо своего слона!»",
+        "en": "‘At two thousand pounds the Indian yielded. “What a price, good heavens!” cried Passepartout, “for an elephant.”’"
+      },
+      "note": {
+        "ru": "Газеты ошиблись: дорогу от деревушки Кольби до Аллахабада ещё не достроили, и пятьдесят миль пришлось ехать на слоне по имени Киуни.",
+        "en": "The papers were mistaken: the line from the hamlet of Kholby to Allahabad was not finished, and the fifty miles had to be crossed on an elephant called Kiouni."
+      },
+      "cite": {
+        "ru": "Гл. XI, пер. 1872 г.",
+        "en": "Ch. XI"
+      },
+      "image": "img/04.webp",
+      "day": 20,
+      "pt": 6
+    },
+    {
+      "km": 10630,
+      "title": {
+        "ru": "Аллахабад",
+        "en": "Allahabad"
+      },
+      "text": {
+        "ru": "«– Парсис, – сказал он проводнику, – ты был верен и услужлив. Я заплатил за твою службу, но не за твою преданность. Хочешь взять себе этого слона? Дарю его тебе».",
+        "en": "‘“Parsee,” said he to the guide, “you have been serviceable and devoted. I have paid for your service, but not for your devotion. Would you like to have this elephant? He is yours.”’"
+      },
+      "note": {
+        "ru": "По дороге, у храма Пилладжи, путники выручили молодую вдову Ауду, которую хотели принести в жертву, и теперь она едет с ними. Дальше поезд до Калькутты. Сейчас Аллахабад называется Праяградж; он стоит при слиянии Ганга и Джамны.",
+        "en": "On the way, at the pagoda of Pillaji, the travellers rescued a young widow, Aouda, who was to be sacrificed, and now she travels with them. Then the train to Calcutta. Today Allahabad is called Prayagraj; it stands where the Ganges meets the Yamuna."
+      },
+      "cite": {
+        "ru": "Гл. XIV, пер. 1872 г.",
+        "en": "Ch. XIV"
+      },
+      "image": "img/05.webp",
+      "day": 22,
+      "pt": 7
+    },
+    {
+      "km": 17200,
+      "title": {
+        "ru": "Гонконг",
+        "en": "Hong Kong"
+      },
+      "text": {
+        "ru": "«Доки, госпитали, верфи, складочные магазины, готический собор, здание местного управления, хорошо вымощенные улицы, – всё это может внушить пылкому воображению мысль, что один из торговых городов графства Кентского или Соррейского, поглощённый недрами земного шара, вдруг выступил на свет на этом пункте Китая».",
+        "en": "‘Docks, hospitals, wharves, a Gothic cathedral, a government house, macadamised streets, give to Hong Kong the appearance of a town in Kent or Surrey transferred by some strange magic to the antipodes.’"
+      },
+      "note": {
+        "ru": "Из Калькутты пароход шёл через Сингапур. Пароход в Иокогаму ушёл без Фогга, и он нанял лоцманскую шхуну «Танкадера», которая прошла сквозь шторм. В 1997 году Гонконг вернули Китаю.",
+        "en": "From Calcutta the steamer went by way of Singapore. The boat for Yokohama left without Fogg, so he hired the pilot-boat Tankadere, which came through a storm. In 1997 Hong Kong was returned to China."
+      },
+      "cite": {
+        "ru": "Гл. XIX, пер. 1872 г.",
+        "en": "Ch. XIX"
+      },
+      "image": "img/06.webp",
+      "day": 35,
+      "pt": 9
+    },
+    {
+      "km": 20600,
+      "title": {
+        "ru": "Иокогама",
+        "en": "Yokohama"
+      },
+      "text": {
+        "ru": "«…упал к ногам одного из зрителей с возгласом: – Это вы, вы, мой господин? – Вы, Паспарту? – Да, я. – В таком случае, мой любезный, пойдём вместе на пакетбот».",
+        "en": "‘…he fell at the feet of one of the spectators, crying, “Ah, my master! my master!” “You here?” “Myself.” “Very well; then let us go to the steamer, young man!”’"
+      },
+      "note": {
+        "ru": "Паспарту остался без гроша и нанялся в труппу акробатов «Длинные носы». Хозяина он увидел прямо со сцены – и развалил живую пирамиду. Иокогаму открыли для иностранцев в 1859 году.",
+        "en": "Penniless, Passepartout joined a troupe of acrobats, the Long Noses. He spotted his master from the stage – and brought the human pyramid down. Yokohama was opened to foreigners in 1859."
+      },
+      "cite": {
+        "ru": "Гл. XXIII, пер. 1872 г.",
+        "en": "Ch. XXIII"
+      },
+      "image": "img/07.webp",
+      "day": 43,
+      "pt": 11
+    },
+    {
+      "km": 29000,
+      "title": {
+        "ru": "Сан-Франциско",
+        "en": "San Francisco"
+      },
+      "text": {
+        "ru": "«Паспарту, в изъявление своей радости по случаю вступления на американскую почву, неистово выпрыгнул на набережную, причём поскользнулся на гнилом полу и упал. Смущённый неудачей, он вскрикнул так громко, что все бакланы и пеликаны… разлетелись в испуге».",
+        "en": "‘Passepartout, in his joy on reaching at last the American continent, thought he would manifest it by executing a perilous vault in fine style; but, tumbling upon some worm-eaten planks, he fell through them… he uttered a loud cry, which so frightened the innumerable cormorants and pelicans… that they flew noisily away.’"
+      },
+      "note": {
+        "ru": "Тихий океан пароход «Генерал Грант» пересёк за девятнадцать дней. Первую железную дорогу через всю Америку достроили в 1869 году, всего за три года до путешествия Фогга.",
+        "en": "The steamer General Grant crossed the Pacific in nineteen days. The first railway across America had been finished in 1869, only three years before Fogg's journey."
+      },
+      "cite": {
+        "ru": "Гл. XXV, пер. 1872 г.",
+        "en": "Ch. XXV"
+      },
+      "image": "img/08.webp",
+      "day": 62,
+      "pt": 13
+    },
+    {
+      "km": 31600,
+      "title": {
+        "ru": "Форт Карни",
+        "en": "Fort Kearney"
+      },
+      "text": {
+        "ru": "«– Мы погибли, если поезд не остановится через пять минут! – Он остановится, – сказал Филеас Фогг и хотел броситься из вагона. – Стойте! – воскликнул Паспарту. – Это моё дело».",
+        "en": "‘“Unless the train is stopped in five minutes, we are lost!” “It shall be stopped,” said Phileas Fogg, preparing to rush from the car. “Stay, monsieur,” cried Passepartout; “I will go.”’"
+      },
+      "note": {
+        "ru": "На поезд напали сиу. Паспарту пролез под вагонами и отцепил паровоз, но попал в плен; Фогг пошёл его выручать, хотя мог опоздать. До Омахи потом мчались на санях под парусом. Форт Карни в Небраске теперь исторический парк.",
+        "en": "The Sioux attacked the train. Passepartout crept under the cars and uncoupled the engine, but was captured; Fogg went to rescue him though it might cost him the wager. Then they raced to Omaha on a sledge with a sail. Fort Kearny in Nebraska is now a historical park."
+      },
+      "cite": {
+        "ru": "Гл. XXIX, пер. 1872 г.",
+        "en": "Ch. XXIX"
+      },
+      "image": "img/09.webp",
+      "pt": 15
+    },
+    {
+      "km": 34200,
+      "title": {
+        "ru": "Нью-Йорк",
+        "en": "New York"
+      },
+      "text": {
+        "ru": "«Мистер Фогг и его спутники бросились в фиакр, который примчался в несколько минут к пристани пакетботов линии Кюнарда… China, ливерпульский пароход, отплыл назад тому 45 минут».",
+        "en": "‘…the train stopped in the station on the right bank of the river, before the very pier of the Cunard line. The “China,” for Liverpool, had started three-quarters of an hour before!’"
+      },
+      "note": {
+        "ru": "Фогг нанял торговый пароход «Генриетта», а когда кончился уголь, купил его и сжёг в топках всё деревянное. Линия «Кунард» существует до сих пор.",
+        "en": "Fogg hired the trading steamer Henrietta, and when the coal ran out he bought her and burned all her woodwork in the furnaces. The Cunard Line still exists today."
+      },
+      "cite": {
+        "ru": "Гл. XXXI, пер. 1872 г.",
+        "en": "Ch. XXXI"
+      },
+      "image": "img/10.webp",
+      "day": 70,
+      "pt": 17
+    },
+    {
+      "km": 40200,
+      "title": {
+        "ru": "Снова Лондон",
+        "en": "London again"
+      },
+      "text": {
+        "ru": "«Филеас Фогг совершил путешествие вокруг света в 80 дней! Филеас Фогг выиграл пари в 20 000 фунтов!»",
+        "en": "‘Phileas Fogg had accomplished the journey round the world in eighty days! Phileas Fogg had won his wager of twenty thousand pounds!’"
+      },
+      "note": {
+        "ru": "В Ливерпуле Фикс по ошибке арестовал Фогга, и тот решил, что опоздал. Но, двигаясь на восток, он выиграл целые сутки: вернулся на 79-й день и успел в клуб в последнюю минуту. А ещё он женился на Ауде.",
+        "en": "At Liverpool Fix arrested Fogg by mistake, and Fogg believed he had lost. But travelling east he had gained a whole day: he was back on the 79th day and reached the club at the last minute. And he married Aouda."
+      },
+      "cite": {
+        "ru": "Гл. XXXVII, пер. 1872 г.",
+        "en": "Ch. XXXVII"
+      },
+      "image": "img/11.webp",
+      "day": 80,
+      "pt": 20
+    }
+  ]
+}

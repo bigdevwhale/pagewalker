@@ -1,0 +1,209 @@
+{
+  "format": 1,
+  "id": "kumano",
+  "kind": "guide",
+  "title": {
+    "ru": "Кумано-кодо, тропа Накахэти",
+    "en": "Kumano Kodo: the Nakahechi"
+  },
+  "author": {
+    "ru": "Япония, от Такидзири-одзи до Кумано-Нати",
+    "en": "Japan, Takijiri-oji to Kumano Nachi"
+  },
+  "about": {
+    "ru": "Тысячелетняя дорога паломников через горы полуострова Кии к трём великим храмам Кумано: от Такидзири через деревни Такахара и Тикацую к Хонгу-тайся, а потом через перевалы Когумотори и Огумотори к водопаду Нати. Около 68 километров, обычно четыре дня. Километры сложены из длин участков по данным туристического бюро Танабэ и округлены.",
+    "en": "A thousand-year-old pilgrim road over the mountains of the Kii Peninsula to the three grand shrines of Kumano: from Takijiri through the villages of Takahara and Chikatsuyu to Hongu Taisha, then over the Kogumotori and Ogumotori passes to the Nachi waterfall. About 68 kilometres, usually four days. The kilometres add up the section lengths published by the Tanabe tourism bureau, rounded."
+  },
+  "license": "own",
+  "source": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 68,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Обычный путник",
+    "en": "A usual walker"
+  },
+  "hero_days": 4,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.3, 0.9],
+      [0.34, 0.85],
+      [0.38, 0.79],
+      [0.44, 0.75],
+      [0.5, 0.69],
+      [0.54, 0.63],
+      [0.59, 0.57],
+      [0.61, 0.5],
+      [0.57, 0.44],
+      [0.52, 0.39],
+      [0.55, 0.33],
+      [0.61, 0.28],
+      [0.66, 0.23],
+      [0.7, 0.18],
+      [0.75, 0.13]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Такидзири-одзи",
+        "en": "Takijiri-oji"
+      },
+      "text": {
+        "ru": "Маленькое святилище у слияния двух рек, а прямо за ним тропа круто уходит в кедровый лес. Через четверть часа подъёма – щель между валунами: можно пролезть сквозь неё, как сквозь утробу горы, и выйти на свет заново рождённым.",
+        "en": "A small shrine where two rivers meet, and right behind it the path climbs steeply into the cedar forest. A quarter of an hour up there is a crack between boulders: you can crawl through it, as if through the mountain's womb, and come out into the light reborn."
+      },
+      "note": {
+        "ru": "Отсюда начинаются священные горы Кумано. Пещера между камнями называется Тайнай-кугури. Напротив святилища – центр паломников Кумано-кодо-кан. Тропы Кумано-кодо внесены в список Всемирного наследия ЮНЕСКО в 2004 году.",
+        "en": "The sacred mountains of Kumano begin here. The boulder cave is called Tainai-kuguri. Across the road stands the Kumano Kodo Kan pilgrimage centre. The Kumano Kodo routes became a UNESCO World Heritage Site in 2004."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 4,
+      "title": {
+        "ru": "Такахара",
+        "en": "Takahara"
+      },
+      "text": {
+        "ru": "Деревня на гребне, будто подвешенная над долинами. Утром внизу лежит туман, а за ним, волна за волной, синеют горы Хатэнаси. У старого храма шумят огромные камфорные деревья.",
+        "en": "A village on a ridge, as if hung above the valleys. In the morning mist lies below, and beyond it the Hatenashi mountains roll away, ridge after blue ridge. Huge camphor trees rustle by the old shrine."
+      },
+      "note": {
+        "ru": "От Такидзири около 4 км и 430 м подъёма. Храм Такахара-Кумано – одно из старейших зданий на этом участке пути.",
+        "en": "About 4 km and 430 m of climbing from Takijiri. Takahara Kumano Jinja is one of the oldest buildings on this part of the route."
+      },
+      "image": "img/02.webp",
+      "pt": 2
+    },
+    {
+      "km": 13,
+      "title": {
+        "ru": "Тикацую",
+        "en": "Chikatsuyu"
+      },
+      "text": {
+        "ru": "Тропа спускается из леса в долину реки Хики. Рисовые поля, деревянные дома, вечером пахнет дымом и горячей водой. Это первая ночь: в гостинице дают юкату и ужин из множества маленьких мисок.",
+        "en": "The path comes down out of the forest into the valley of the Hiki River. Rice fields, wooden houses, and in the evening the smell of smoke and hot water. This is the first night: the inn gives you a yukata and a supper of many small bowls."
+      },
+      "note": {
+        "ru": "От Такидзири до Тикацую около 13 км. Впереди самый длинный день: до Хонгу ещё около 24,5 км.",
+        "en": "Takijiri to Chikatsuyu is about 13 km. The longest day lies ahead: about 24.5 km more to Hongu."
+      },
+      "image": "img/03.webp",
+      "day": 1,
+      "pt": 4
+    },
+    {
+      "km": 31,
+      "title": {
+        "ru": "Хоссинмон-одзи",
+        "en": "Hosshinmon-oji"
+      },
+      "text": {
+        "ru": "Целый день – лес, перевалы, мох на каменных ступенях. «Врата пробуждения веры» – вход в священные земли Хонгу. Дальше тропа идёт мимо чайных плантаций и редких домов, где у дороги на полочках оставляют апельсины и честную кассу.",
+        "en": "A whole day of forest, passes and moss on the stone steps. The ‘gate of awakening faith’ marks the entrance to the sacred land of Hongu. Beyond it the path runs past tea fields and scattered houses, where oranges sit on roadside shelves beside an honesty box."
+      },
+      "note": {
+        "ru": "Отсюда до Хонгу-тайся около 7 км – это самый популярный короткий маршрут на Накахэти. На всём участке от Тикацую нет ни одного кафе: обед берут с собой.",
+        "en": "From here it is about 7 km to Hongu Taisha, the most popular short walk on the Nakahechi. There is not a single restaurant on the whole stretch from Chikatsuyu: walkers carry lunch."
+      },
+      "image": "img/04.webp",
+      "pt": 7
+    },
+    {
+      "km": 38,
+      "title": {
+        "ru": "Кумано-Хонгу-тайся",
+        "en": "Kumano Hongu Taisha"
+      },
+      "text": {
+        "ru": "Каменная лестница между кедрами, белые флаги, тёмные крыши из коры кипариса. Здесь тихо, слышно, как шуршит гравий под ногами. С фонарей и знамён смотрит трёхногий ворон Ятагарасу – проводник, который, по преданию, вёл первого императора через эти горы.",
+        "en": "A stone stairway between the cedars, white banners, dark roofs of cypress bark. It is quiet; you hear the gravel under your feet. The three-legged crow Yatagarasu looks down from lanterns and flags: the guide who, legend says, led the first emperor through these mountains."
+      },
+      "note": {
+        "ru": "Один из трёх великих храмов Кумано. От Тикацую сюда около 24,5 км, 1100 м подъёма и 1380 м спуска.",
+        "en": "One of the three grand shrines of Kumano. From Chikatsuyu it is about 24.5 km, with 1,100 m of climbing and 1,380 m of descent."
+      },
+      "image": "img/05.webp",
+      "day": 2,
+      "pt": 8
+    },
+    {
+      "km": 39,
+      "title": {
+        "ru": "Оюнохара",
+        "en": "Oyunohara"
+      },
+      "text": {
+        "ru": "Над рисовыми полями встают огромные тёмные ворота-тории. За ними – роща на речной отмели, где стоял прежний храм. Теперь там только трава, камни и ветер.",
+        "en": "A giant dark torii gate rises above the rice fields. Beyond it lies a grove on the river flat where the shrine once stood. Now there is only grass, stones and wind."
+      },
+      "note": {
+        "ru": "Храм стоял на этой отмели до наводнения 1889 года, потом уцелевшие здания перенесли на холм. Тории высотой 33,9 м поставили в 2000 году – одни из самых больших в мире.",
+        "en": "The shrine stood on this sandbank until the flood of 1889; the surviving buildings were then moved up to the hill. The 33.9-metre torii went up in 2000, one of the largest in the world."
+      },
+      "image": "img/06.webp",
+      "pt": 9
+    },
+    {
+      "km": 54,
+      "title": {
+        "ru": "Когути",
+        "en": "Koguchi"
+      },
+      "text": {
+        "ru": "Перевал Когумотори – тропа по склонам над долинами, с видом на бесконечные лесистые хребты. Вечером она спускается в крошечную деревню на дне ущелья. Тут всего несколько домов, речка и бывшая школа, где теперь ночуют путники.",
+        "en": "The Kogumotori pass: a path along the slopes above the valleys, with endless forested ridges in view. In the evening it drops into a tiny village at the bottom of a gorge: a few houses, a stream, and an old school where walkers now sleep."
+      },
+      "note": {
+        "ru": "Сам перевальный участок Когумотори-гоэ (от Укэгавы до Когути) – около 13 км и 670 м подъёма.",
+        "en": "The Kogumotori-goe section itself (Ukegawa to Koguchi) is about 13 km with 670 m of climbing."
+      },
+      "image": "img/07.webp",
+      "day": 3,
+      "pt": 11
+    },
+    {
+      "km": 59,
+      "title": {
+        "ru": "Перевал Огумотори",
+        "en": "The Ogumotori pass"
+      },
+      "text": {
+        "ru": "Сразу от деревни – «Склон, ломающий тело»: каменные ступени вверх, вверх и вверх через сумрачный лес. Потом гребень, остатки старых чайных домиков, а с перевала Фунами вдруг открывается море.",
+        "en": "Straight out of the village comes the ‘Body-breaking Slope’: stone steps up and up and up through a dim forest. Then the ridge, the ruins of old teahouses, and from the Funami pass the sea suddenly opens out."
+      },
+      "note": {
+        "ru": "Склон Догири-дзака набирает около 800 м за 5 км до перевала Этидзэн. Весь участок от Когути до Нати – около 14 км и 1260 м подъёма; это самый тяжёлый день на Накахэти.",
+        "en": "The Dogiri-zaka climbs about 800 m in 5 km to the Echizen pass. The whole Koguchi–Nachi section is about 14 km with 1,260 m of climbing: the hardest day on the Nakahechi."
+      },
+      "image": "img/08.webp",
+      "pt": 12
+    },
+    {
+      "km": 68,
+      "title": {
+        "ru": "Кумано-Нати-тайся",
+        "en": "Kumano Nachi Taisha"
+      },
+      "text": {
+        "ru": "Долгий спуск по каменной лестнице, и вот за деревьями – алая трёхъярусная пагода, а за ней белой нитью падает водопад Нати. Его шум слышен издалека. Можно сесть на ступени и просто смотреть.",
+        "en": "A long descent down a stone stairway, and there through the trees is a vermilion three-storey pagoda, with the Nachi waterfall falling behind it like a white thread. You hear its roar from far off. You can sit on the steps and just look."
+      },
+      "note": {
+        "ru": "Водопад Нати падает с высоты 133 м – это самый высокий водопад с одним каскадом в Японии. Рядом стоят храм Кумано-Нати-тайся и буддийский храм Сэйганто-дзи. Последние 4 км пути – каменные ступени вниз.",
+        "en": "The Nachi waterfall drops 133 m, the tallest single-drop waterfall in Japan. Beside it stand Kumano Nachi Taisha and the Buddhist temple Seiganto-ji. The last 4 km of the walk are stone steps going down."
+      },
+      "image": "img/09.webp",
+      "day": 4,
+      "pt": 14
+    }
+  ]
+}

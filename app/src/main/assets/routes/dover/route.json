@@ -1,0 +1,235 @@
+{
+  "format": 1,
+  "id": "dover",
+  "kind": "novel",
+  "title": {
+    "ru": "Дэвид Копперфилд: из Лондона в Дувр",
+    "en": "David Copperfield: London to Dover"
+  },
+  "author": {
+    "ru": "Чарльз Диккенс, глава XIII",
+    "en": "Charles Dickens, chapter XIII"
+  },
+  "about": {
+    "ru": "Десятилетний Дэвид сбегает с лондонской фабрики к тётушке в Дувр. У него украли сундучок и деньги, по дороге он продаёт жилет и куртку, спит под стогами и у пушки в Чатеме. До Дувра он дошёл за шесть дней. Цитаты из главы XIII в переводе для приложения.",
+    "en": "Ten-year-old David runs away from a London warehouse to his aunt in Dover. His box and money are stolen; on the road he sells his waistcoat and jacket, sleeps under haystacks and beside a cannon at Chatham. He reached Dover in six days. Quotes from chapter XIII."
+  },
+  "license": "public-domain",
+  "source": "https://www.gutenberg.org/ebooks/766",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 114,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Дэвид",
+    "en": "David"
+  },
+  "hero_days": 6,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.3, 0.82],
+      [0.37, 0.8],
+      [0.42, 0.79],
+      [0.47, 0.75],
+      [0.5, 0.69],
+      [0.54, 0.63],
+      [0.55, 0.57],
+      [0.52, 0.5],
+      [0.48, 0.46],
+      [0.46, 0.43],
+      [0.55, 0.43],
+      [0.62, 0.445],
+      [0.68, 0.41],
+      [0.7, 0.35],
+      [0.72, 0.28],
+      [0.77, 0.23],
+      [0.82, 0.19],
+      [0.85, 0.14],
+      [0.87, 0.1]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Олд-Кент-роуд",
+        "en": "The Old Kent Road"
+      },
+      "text": {
+        "ru": "«Я сел на порог, совсем выбившись из сил, и у меня едва хватало дыхания, чтобы оплакивать пропавший сундучок и полгинеи».",
+        "en": "‘Here I sat down on a doorstep, quite spent and exhausted with the efforts I had already made, and with hardly breath enough to cry for the loss of my box and half-guinea.’"
+      },
+      "note": {
+        "ru": "Олд-Кент-роуд идёт по старой римской дороге на Дувр. Сегодня это шумная улица на юге Лондона.",
+        "en": "The Old Kent Road follows the Roman road to Dover. Today it is a busy street in south London."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 2,
+      "title": {
+        "ru": "Лавка мистера Доллоби",
+        "en": "Mr Dolloby's shop"
+      },
+      "text": {
+        "ru": "«– Я бы обокрал свою семью, – сказал он, – если бы дал за него хоть девять пенсов».",
+        "en": "‘I should rob my family,’ he said, ‘if I was to offer ninepence for it.’"
+      },
+      "note": {
+        "ru": "Жилет ушёл за девять пенсов. Дальше Дэвид шёл в одной куртке.",
+        "en": "The waistcoat went for ninepence. David walked on in his jacket alone."
+      },
+      "image": "img/02.webp",
+      "day": 0,
+      "pt": 2
+    },
+    {
+      "km": 8,
+      "title": {
+        "ru": "Блэкхит",
+        "en": "Blackheath"
+      },
+      "text": {
+        "ru": "«Никогда не забуду, как одиноко было в первый раз лечь спать без крыши над головой!»",
+        "en": "‘Never shall I forget the lonely sensation of first lying down, without a roof above my head!’"
+      },
+      "note": {
+        "ru": "Блэкхит – пустошь на юго-востоке Лондона. В книге здесь стоит школа Салем-хаус, где учился Дэвид. Он ночевал у стога за школьной стеной.",
+        "en": "Blackheath is open heath in south-east London. In the book Salem House, David's old school, stands here; he slept by a haystack behind its wall."
+      },
+      "image": "img/03.webp",
+      "day": 0.3,
+      "pt": 4
+    },
+    {
+      "km": 25,
+      "title": {
+        "ru": "Воскресная дорога",
+        "en": "Sunday on the road"
+      },
+      "text": {
+        "ru": "«Я слышал колокольный звон, встречал людей, шедших в церковь, и проходил мимо церквей, откуда в солнечный день доносилось пение… Покой и отдых воскресного утра были во всём, кроме меня».",
+        "en": "‘In due time I heard the church-bells ringing, as I plodded on; and I met people who were going to church… But the peace and rest of the old Sunday morning were on everything, except me.’"
+      },
+      "note": {
+        "ru": "Дорога через Дартфорд и Грейвсенд – старый путь паломников в Кентербери.",
+        "en": "The road through Dartford and Gravesend is the old pilgrims' way to Canterbury."
+      },
+      "image": "img/04.webp",
+      "day": 0.7,
+      "pt": 6
+    },
+    {
+      "km": 46,
+      "title": {
+        "ru": "Мост в Рочестере",
+        "en": "Rochester bridge"
+      },
+      "text": {
+        "ru": "«В то воскресенье я прошёл по прямой дороге двадцать три мили… Я вижу, как под вечер вхожу на мост в Рочестере, со сбитыми ногами, усталый, и ем хлеб, купленный на ужин».",
+        "en": "‘I got, that Sunday, through three-and-twenty miles on the straight road… I see myself, as evening closes in, coming over the bridge at Rochester, footsore and tired, and eating bread that I had bought for supper.’"
+      },
+      "note": {
+        "ru": "Двадцать три мили – около 37 километров за один день. Для десятилетнего мальчика очень много. Замок и собор в Рочестере стоят и сейчас.",
+        "en": "Twenty-three miles is about 37 kilometres in one day – a great deal for a boy of ten. Rochester's castle and cathedral still stand."
+      },
+      "image": "img/05.webp",
+      "day": 1,
+      "pt": 9
+    },
+    {
+      "km": 48,
+      "title": {
+        "ru": "Батарея в Чатеме",
+        "en": "The battery at Chatham"
+      },
+      "text": {
+        "ru": "«Чатем в ту ночь казался сном из мела, подъёмных мостов и кораблей без мачт на мутной реке… Я лёг у пушки и, радуясь шагам часового, крепко проспал до утра».",
+        "en": "‘Chatham – which, in that night's aspect, is a mere dream of chalk, and drawbridges, and mastless ships in a muddy river… Here I lay down, near a cannon; and, happy in the society of the sentry's footsteps… slept soundly until morning.’"
+      },
+      "note": {
+        "ru": "Диккенс сам вырос в Чатеме: его отец служил здесь на военной верфи.",
+        "en": "Dickens grew up in Chatham himself: his father worked at the naval dockyard."
+      },
+      "image": "img/06.webp",
+      "day": 1.2,
+      "pt": 11
+    },
+    {
+      "km": 49,
+      "title": {
+        "ru": "Старьёвщик",
+        "en": "The old-clothes man"
+      },
+      "text": {
+        "ru": "«– Ох, лёгкие мои и печёнка, нет! Ох, глаза мои, нет! Ох, руки мои и ноги, нет! Восемнадцать пенсов. Гору!»",
+        "en": "‘Oh, my lungs and liver,’ cried the old man, ‘no! Oh, my eyes, no! Oh, my limbs, no! Eighteenpence. Goroo!’"
+      },
+      "note": {
+        "ru": "Дэвид просидел у лавки почти весь день и получил за куртку шиллинг и четыре пенса – мелочью, по полпенни.",
+        "en": "David sat outside the shop most of the day and got a shilling and fourpence for the jacket, paid out in halfpence."
+      },
+      "image": "img/07.webp",
+      "day": 2,
+      "pt": 12
+    },
+    {
+      "km": 75,
+      "title": {
+        "ru": "Хмельники",
+        "en": "The hop-grounds"
+      },
+      "text": {
+        "ru": "«Дорога шла через хмельники и фруктовые сады. Было уже довольно поздно, сады алели спелыми яблоками, а кое-где сборщики хмеля уже работали. Мне всё казалось необыкновенно красивым».",
+        "en": "‘I found that it lay through a succession of hop-grounds and orchards. It was sufficiently late in the year for the orchards to be ruddy with ripe apples; and in a few places the hop-pickers were already at work. I thought it all extremely beautiful.’"
+      },
+      "note": {
+        "ru": "Кент до сих пор называют «садом Англии». Хмель для пива здесь растят с XVI века.",
+        "en": "Kent is still called the Garden of England. Hops for beer have been grown here since the sixteenth century."
+      },
+      "image": "img/08.webp",
+      "day": 3,
+      "pt": 14
+    },
+    {
+      "km": 90,
+      "title": {
+        "ru": "Кентербери",
+        "en": "Canterbury"
+      },
+      "text": {
+        "ru": "«…солнечная улица Кентербери, дремлющая в жарком свете, её старые дома и ворота и величавый серый собор, вокруг башен которого кружат грачи».",
+        "en": "‘…the sunny street of Canterbury, dozing as it were in the hot light; and with the sight of its old houses and gateways, and the stately, grey Cathedral, with the rooks sailing round the towers.’"
+      },
+      "note": {
+        "ru": "Кентерберийский собор стоит и сегодня. До Дувра отсюда около 25 километров.",
+        "en": "Canterbury Cathedral still stands. Dover is about 25 kilometres away."
+      },
+      "image": "img/09.webp",
+      "day": 4.5,
+      "pt": 16
+    },
+    {
+      "km": 114,
+      "title": {
+        "ru": "Дувр",
+        "en": "Dover"
+      },
+      "text": {
+        "ru": "«Когда я наконец вышел на голые широкие холмы у Дувра… и ступил в самый город, на шестой день побега…»",
+        "en": "‘When I came, at last, upon the bare, wide downs near Dover… and actually set foot in the town itself, on the sixth day of my flight…’"
+      },
+      "note": {
+        "ru": "В Дувре жила тётушка Бетси Тротвуд. Она приняла Дэвида, но это уже следующая глава.",
+        "en": "Aunt Betsey Trotwood lived in Dover. She took David in – but that is the next chapter."
+      },
+      "image": "img/10.webp",
+      "day": 6,
+      "pt": 18
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "format": 1,
+  "id": "redcap",
+  "kind": "legend",
+  "title": {
+    "ru": "Красная Шапочка",
+    "en": "Little Red-Cap"
+  },
+  "author": {
+    "ru": "Братья Гримм, перевод П. Н. Полевого",
+    "en": "The Brothers Grimm"
+  },
+  "about": {
+    "ru": "Короткая прогулка для двоих – взрослого и ребёнка. Красная Шапочка несёт бабушке пирог и вино, встречает волка и сворачивает с тропинки за цветами. Бабушка жила «на полчаса ходьбы от деревни», а ещё полкилометра девочка набегала по лесу.",
+    "en": "A short walk for two – a grown-up and a child. Little Red-Cap takes cake and wine to her grandmother, meets the wolf and leaves the path for flowers. Grandmother lived “half a league from the village”, and the girl ran another half a kilometre about the wood."
+  },
+  "license": "public-domain",
+  "source": "https://ru.wikisource.org/wiki/Красная_Шапочка_(Гримм;_Полевой)",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 3.2,
+    "basis": "text"
+  },
+  "hero": {
+    "ru": "Красная Шапочка",
+    "en": "Red-Cap"
+  },
+  "hero_days": 0.1,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.52, 0.8],
+      [0.5, 0.7],
+      [0.42, 0.63],
+      [0.45, 0.55],
+      [0.55, 0.5],
+      [0.63, 0.44],
+      [0.6, 0.37],
+      [0.48, 0.33],
+      [0.4, 0.29],
+      [0.36, 0.22],
+      [0.33, 0.16],
+      [0.3, 0.12],
+      [0.22, 0.095]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Дом матушки",
+        "en": "Mother's house"
+      },
+      "text": {
+        "ru": "«Ну, Красная Шапочка, вот, возьми этот кусок пирога и бутылку вина, снеси бабушке; она и больна, и слаба, и это ей будет на пользу. Выходи из дома до наступления жары и, когда выйдешь, то ступай умненько и в сторону от дороги не забегай…»",
+        "en": "‘Come, Little Red-Cap, here is a piece of cake and a bottle of wine; take them to your grandmother, she is ill and weak, and they will do her good. Set out before it gets hot, and when you are going, walk nicely and quietly and do not run off the path…’"
+      },
+      "note": {
+        "ru": "Братья Гримм записали эту сказку в Касселе и напечатали в 1812 году. В их версии всё кончается хорошо.",
+        "en": "The Brothers Grimm wrote this tale down in Kassel and printed it in 1812. In their version it ends well."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 0.7,
+      "title": {
+        "ru": "Опушка",
+        "en": "The edge of the wood"
+      },
+      "text": {
+        "ru": "«А бабушка-то жила в самом лесу, на полчаса ходьбы от деревни. И чуть только Красная Шапочка вступила в лес, повстречалась она с волком. Девочка, однако же, не знала, что это был за лютый зверь, и ничуть его не испугалась».",
+        "en": "‘The grandmother lived out in the wood, half a league from the village, and just as Little Red-Cap entered the wood, a wolf met her. Red-Cap did not know what a wicked creature he was, and was not at all afraid of him.’"
+      },
+      "note": {
+        "ru": "Полчаса ходьбы – это около двух с половиной километров. Отсюда и длина маршрута.",
+        "en": "Half a league is about two and a half kilometres. That is where the length of this route comes from."
+      },
+      "image": "img/02.webp",
+      "pt": 3
+    },
+    {
+      "km": 1.5,
+      "title": {
+        "ru": "Цветы",
+        "en": "The flowers"
+      },
+      "text": {
+        "ru": "«Посмотри-ка ты на эти славные цветочки, что растут кругом – оглянись! Ты, пожалуй, и птичек-то не слышишь, как они распевают? Идёшь, словно в школу, никуда не оборачиваясь; а в лесу-то, поди-ка, как весело!»",
+        "en": "‘See, Little Red-Cap, how pretty the flowers are about here – why do you not look round? I believe, too, that you do not hear how sweetly the little birds are singing; you walk gravely along as if you were going to school, while everything else out here in the wood is merry.’"
+      },
+      "note": {
+        "ru": "Оглянитесь и вы: какие цветы растут вдоль вашей дороги?",
+        "en": "Look round too: what flowers grow along your way?"
+      },
+      "image": "img/03.webp",
+      "pt": 5
+    },
+    {
+      "km": 2.2,
+      "title": {
+        "ru": "В глубь леса",
+        "en": "Deeper into the wood"
+      },
+      "text": {
+        "ru": "«Чуть сорвёт один цветочек, как уж её другой манит, ещё лучше, и она за тем побежит, и так всё дальше да дальше уходила в глубь леса».",
+        "en": "‘And whenever she had picked one, she fancied that she saw a still prettier one farther on, and ran after it, and so got deeper and deeper into the wood.’"
+      },
+      "note": {
+        "ru": "Сойти с тропинки за цветами – единственное непослушание в этой сказке. Мы его тоже засчитали: лишние полкилометра.",
+        "en": "Leaving the path for flowers is the only disobedience in this tale. We counted it too: an extra half kilometre."
+      },
+      "image": "img/04.webp",
+      "pt": 8
+    },
+    {
+      "km": 2.9,
+      "title": {
+        "ru": "Под тремя дубами",
+        "en": "Under the three oaks"
+      },
+      "text": {
+        "ru": "«Она очень удивилась тому, что дверь была настежь отворена, и когда она вошла в комнату, то ей так всё там показалось странно…»",
+        "en": "‘She was surprised to find the cottage-door standing open, and when she went into the room, she had such a strange feeling…’"
+      },
+      "note": {
+        "ru": "Дом бабушки стоял под тремя старыми дубами, а вокруг была изгородь из орешника.",
+        "en": "Grandmother's house stood under three large oak trees, with a hazel hedge around it."
+      },
+      "image": "img/05.webp",
+      "pt": 11
+    },
+    {
+      "km": 3.2,
+      "title": {
+        "ru": "Пирог и вино",
+        "en": "Cake and wine"
+      },
+      "text": {
+        "ru": "«Бабушка поела пирога и попила винца, которое ей Красная Шапочка принесла, и это её окончательно подкрепило, а Красная Шапочка подумала: „Ну, уж теперь я никогда не стану в лесу убегать в сторону от большой дороги, не ослушаюсь больше матушкиного приказания“».",
+        "en": "‘The grandmother ate the cake and drank the wine which Red-Cap had brought, and revived, but Red-Cap thought to herself: “As long as I live, I will never by myself leave the path, to run into the wood, when my mother has forbidden me to do so.”’"
+      },
+      "note": {
+        "ru": "Волка прогнал охотник, бабушка спасена. Прогулка окончена – можно и вам съесть пирожок.",
+        "en": "The huntsman dealt with the wolf and grandmother is saved. The walk is over – you have earned a piece of cake too."
+      },
+      "image": "img/06.webp",
+      "pt": 12
+    }
+  ]
+}

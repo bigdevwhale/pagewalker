@@ -1,0 +1,299 @@
+{
+  "format": 1,
+  "id": "threemen",
+  "kind": "novel",
+  "title": {
+    "ru": "Трое в лодке, не считая собаки",
+    "en": "Three Men in a Boat"
+  },
+  "author": {
+    "ru": "Джером К. Джером",
+    "en": "Jerome K. Jerome"
+  },
+  "about": {
+    "ru": "Джей, Джордж и Гаррис решают, что им нужен отдых, берут лодку и с фокстерьером Монморенси идут на вёслах и бечеве вверх по Темзе от Кингстона до Оксфорда. Ночуют под парусиной, спорят с чайником и пароходами, плутают в лабиринте. Километры – по реке, около 92 миль. Цитаты в переводе для приложения.",
+    "en": "J., George and Harris decide they need a rest, hire a boat and, with Montmorency the fox-terrier, row and tow it up the Thames from Kingston to Oxford. They sleep under canvas, fight the kettle and the steam launches, and get lost in a maze. The kilometres are measured along the river, about 92 miles."
+  },
+  "license": "public-domain",
+  "source": "https://www.gutenberg.org/ebooks/308",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 148,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Джей, Джордж, Гаррис и Монморенси",
+    "en": "J., George, Harris and Montmorency"
+  },
+  "hero_days": 6.6,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.82, 0.88],
+      [0.76, 0.86],
+      [0.7, 0.83],
+      [0.64, 0.8],
+      [0.6, 0.75],
+      [0.62, 0.7],
+      [0.58, 0.65],
+      [0.52, 0.63],
+      [0.47, 0.6],
+      [0.42, 0.56],
+      [0.4, 0.51],
+      [0.44, 0.47],
+      [0.48, 0.44],
+      [0.45, 0.4],
+      [0.39, 0.38],
+      [0.33, 0.35],
+      [0.3, 0.3],
+      [0.33, 0.25],
+      [0.3, 0.2],
+      [0.24, 0.16],
+      [0.2, 0.11]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Кингстон",
+        "en": "Kingston"
+      },
+      "text": {
+        "ru": "«Лодка ждала нас в Кингстоне, чуть ниже моста… Гаррис сел на вёсла, я – на руль, Монморенси, несчастный и полный подозрений, – на нос, и мы вылетели на воду, которой предстояло на две недели стать нашим домом».",
+        "en": "‘Our boat was waiting for us at Kingston just below bridge… and with Harris at the sculls and I at the tiller-lines, and Montmorency, unhappy and deeply suspicious, in the prow, out we shot on to the waters which, for a fortnight, were to be our home.’"
+      },
+      "cite": {
+        "ru": "Гл. V, пер. для приложения",
+        "en": "Chapter V"
+      },
+      "note": {
+        "ru": "До Кингстона друзья добирались с Ватерлоо, долго выясняя, какой поезд туда идёт. Кингстон – старый город коронаций саксонских королей, сейчас это юго-западная окраина Лондона.",
+        "en": "The friends came from Waterloo after a long hunt for the right train. Kingston, where Saxon kings were crowned, is now on the south-west edge of London."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 5,
+      "title": {
+        "ru": "Хэмптон-Корт",
+        "en": "Hampton Court"
+      },
+      "text": {
+        "ru": "«– Зайдём, чтобы было что рассказать, но тут всё очень просто. Смешно даже называть это лабиринтом. Всё время сворачиваешь в первый поворот направо. Погуляем минут десять и пойдём обедать».",
+        "en": "‘We’ll just go in here, so that you can say you’ve been, but it’s very simple. It’s absurd to call it a maze. You keep on taking the first turning to the right. We’ll just walk round for ten minutes, and then go and get some lunch.’"
+      },
+      "cite": {
+        "ru": "Гл. VI, пер. для приложения",
+        "en": "Chapter VI"
+      },
+      "note": {
+        "ru": "Так Гаррис однажды повёл в лабиринт родственника из провинции и собрал за собой человек двадцать. Выбрались они, только когда сторож вернулся с обеда. Живой лабиринт посадили около 1690 года, он открыт и сейчас.",
+        "en": "So Harris once led a country cousin in and gathered some twenty followers; they got out only when the keeper came back from his dinner. The hedge maze was planted about 1690 and is still open."
+      },
+      "image": "img/02.webp",
+      "day": 0.1,
+      "pt": 1
+    },
+    {
+      "km": 28,
+      "title": {
+        "ru": "Остров Великой хартии",
+        "en": "Magna Charta Island"
+      },
+      "text": {
+        "ru": "«Мы переправились на остров Великой хартии и посмотрели на камень в тамошнем домике: говорят, на нём и подписали великую Хартию. Впрочем, подписали её там или, как считают некоторые, на другом берегу, в Раннимиде, – утверждать не берусь».",
+        "en": "‘We went over to Magna Charta Island, and had a look at the stone which stands in the cottage there and on which the great Charter is said to have been signed; though, as to whether it really was signed there, or, as some say, on the other bank at “Runningmede,” I decline to commit myself.’"
+      },
+      "cite": {
+        "ru": "Гл. XII, пер. для приложения",
+        "en": "Chapter XII"
+      },
+      "note": {
+        "ru": "Первую ночь трое провели в лодке под парусиной, которую долго не могли натянуть на дуги. Хартию скрепили печатью в 1215 году на лугу Раннимид – сейчас там памятники и тихие заливные луга.",
+        "en": "The first night they spent in the boat under the canvas they had fought to stretch over the hoops. The Charter was sealed in 1215 on Runnymede meadow, now quiet water-meadows with memorials."
+      },
+      "image": "img/03.webp",
+      "day": 0.8,
+      "pt": 4
+    },
+    {
+      "km": 31,
+      "title": {
+        "ru": "Олд-Виндзор",
+        "en": "Old Windsor"
+      },
+      "text": {
+        "ru": "«От Пикник-Пойнта до шлюза Олд-Виндзор – прелестный кусок реки. Вдоль берега, мимо хорошеньких домиков, тянется тенистая дорога к „Колоколам Оусли“ – живописной гостинице, где, по словам Гарриса, можно выпить отличного эля. А в таких делах Гаррису можно верить».",
+        "en": "‘From Picnic Point to Old Windsor Lock is a delightful bit of the river. A shady road, dotted here and there with dainty little cottages, runs by the bank up to the “Bells of Ouseley,” a picturesque inn… and a place where a very good glass of ale may be drunk—so Harris says; and on a matter of this kind you can take Harris’s word.’"
+      },
+      "cite": {
+        "ru": "Гл. XII, пер. для приложения",
+        "en": "Chapter XII"
+      },
+      "note": {
+        "ru": "Паб «Колокола Оусли» стоит у реки и сейчас. Выше по течению, километрах в семи, над Темзой поднимается Виндзорский замок.",
+        "en": "The Bells of Ouzeley pub still stands by the river. Some seven kilometres upstream, Windsor Castle rises over the Thames."
+      },
+      "image": "img/04.webp",
+      "day": 1.1,
+      "pt": 5
+    },
+    {
+      "km": 65,
+      "title": {
+        "ru": "Марлоу",
+        "en": "Marlow"
+      },
+      "text": {
+        "ru": "«Марлоу – одно из самых приятных мест на реке, какие я знаю. Это шумный, оживлённый городок; не слишком живописный, но в нём много уютных старинных уголков».",
+        "en": "‘Marlow is one of the pleasantest river centres I know of. It is a bustling, lively little town; not very picturesque on the whole, it is true, but there are many quaint nooks and corners to be found in it, nevertheless…’"
+      },
+      "cite": {
+        "ru": "Гл. XIII, пер. для приложения",
+        "en": "Chapter XIII"
+      },
+      "note": {
+        "ru": "В Марлоу оставили лодку у моста и ночевали в гостинице. Подвесной мост 1832 года построил Уильям Тирни Кларк – тот же инженер, что и Цепной мост в Будапеште.",
+        "en": "At Marlow they left the boat by the bridge and slept at an inn. The suspension bridge of 1832 is by William Tierney Clark, who also built the Chain Bridge in Budapest."
+      },
+      "image": "img/05.webp",
+      "day": 1.8,
+      "pt": 8
+    },
+    {
+      "km": 80,
+      "title": {
+        "ru": "Хенли",
+        "en": "Henley"
+      },
+      "text": {
+        "ru": "«В то утро паровые катера доставили нам немало хлопот. Шла неделя перед регатой в Хенли, и они поднимались по реке целыми стаями – одни сами по себе, другие с плавучими домами на буксире. Ненавижу паровые катера; думаю, их ненавидит каждый гребец».",
+        "en": "‘We had a good deal of trouble with steam launches that morning. It was just before the Henley week, and they were going up in large numbers; some by themselves, some towing houseboats. I do hate steam launches: I suppose every rowing man does.’"
+      },
+      "cite": {
+        "ru": "Гл. XIII, пер. для приложения",
+        "en": "Chapter XIII"
+      },
+      "note": {
+        "ru": "Королевскую регату в Хенли проводят с 1839 года, в начале июля. Тем же вечером Джей и Джордж пешком вернулись сюда из лагеря – погулять по городу перед регатой.",
+        "en": "Henley Royal Regatta has been held since 1839, in early July. That same evening J. and George walked back here from camp to see the town before the regatta."
+      },
+      "image": "img/06.webp",
+      "day": 2.3,
+      "pt": 10
+    },
+    {
+      "km": 94,
+      "title": {
+        "ru": "Сонинг",
+        "en": "Sonning"
+      },
+      "text": {
+        "ru": "«Мы вышли в Сонинге и прогулялись по деревне. Это самый сказочный уголок на всей реке – скорее театральная декорация, чем деревня из кирпича и извёстки. Каждый дом утопает в розах, а сейчас, в начале июня, они распускались облаками нежного великолепия».",
+        "en": "‘We got out at Sonning, and went for a walk round the village. It is the most fairy-like little nook on the whole river. It is more like a stage village than one built of bricks and mortar. Every house is smothered in roses, and now, in early June, they were bursting forth in clouds of dainty splendour.’"
+      },
+      "cite": {
+        "ru": "Гл. XIV, пер. для приложения",
+        "en": "Chapter XIV"
+      },
+      "note": {
+        "ru": "Джером советует остановиться в «Быке» за церковью – эта гостиница работает и сегодня. Кирпичный мост в Сонинге построен в XVIII веке. На ужин в тот вечер была знаменитая ирландская похлёбка.",
+        "en": "Jerome recommends the Bull behind the church, which is still an inn. Sonning's brick bridge dates from the eighteenth century. Supper that night was the famous Irish stew."
+      },
+      "image": "img/07.webp",
+      "day": 2.7,
+      "pt": 12
+    },
+    {
+      "km": 98,
+      "title": {
+        "ru": "Рединг",
+        "en": "Reading"
+      },
+      "text": {
+        "ru": "«Рединг показался около одиннадцати. Река здесь грязная и унылая. В окрестностях Рединга не задерживаются».",
+        "en": "‘We came in sight of Reading about eleven. The river is dirty and dismal here. One does not linger in the neighbourhood of Reading.’"
+      },
+      "cite": {
+        "ru": "Гл. XVI, пер. для приложения",
+        "en": "Chapter XVI"
+      },
+      "note": {
+        "ru": "Здесь в Темзу впадает Кеннет. В развалинах Редингского аббатства похоронен король Генрих I. Сегодня набережные куда чище, чем во времена Джерома.",
+        "en": "Here the Kennet flows into the Thames. King Henry I is buried in the ruins of Reading Abbey. The riverside is much cleaner today than in Jerome's time."
+      },
+      "image": "img/08.webp",
+      "day": 3.45,
+      "pt": 13
+    },
+    {
+      "km": 114,
+      "title": {
+        "ru": "Стритли и Горинг",
+        "en": "Streatley and Goring"
+      },
+      "text": {
+        "ru": "«Мы собирались в тот день дойти до Уоллингфорда, но милое, улыбчивое лицо реки здесь уговорило нас задержаться. Мы оставили лодку у моста, поднялись в Стритли и пообедали в „Быке“, к большому удовольствию Монморенси».",
+        "en": "‘We had intended to push on to Wallingford that day, but the sweet smiling face of the river here lured us to linger for a while; and so we left our boat at the bridge, and went up into Streatley, and lunched at the “Bull,” much to Montmorency’s satisfaction.’"
+      },
+      "cite": {
+        "ru": "Гл. XVI, пер. для приложения",
+        "en": "Chapter XVI"
+      },
+      "note": {
+        "ru": "Друзья прожили здесь два дня и отдали бельё в стирку. Темза тут прорезает меловые холмы между Чилтернскими холмами и Беркширскими даунсами.",
+        "en": "The friends stayed two days here and had their washing done. The Thames cuts through the chalk here, between the Chiltern Hills and the Berkshire Downs."
+      },
+      "image": "img/09.webp",
+      "day": 3.6,
+      "pt": 15
+    },
+    {
+      "km": 134,
+      "title": {
+        "ru": "Клифтон-Хэмпден",
+        "en": "Clifton Hampden"
+      },
+      "text": {
+        "ru": "«Если ночуете в Клифтоне на берегу, лучше „Ячменной скирды“ не найти. Это, пожалуй, самая причудливая и старомодная гостиница на всей реке… Низкие щипцы, соломенная крыша и решётчатые окна делают её похожей на дом из сказки».",
+        "en": "‘If you stay the night on land at Clifton, you cannot do better than put up at the “Barley Mow.” It is, without exception, I should say, the quaintest, most old-world inn up the river… Its low-pitched gables and thatched roof and latticed windows give it quite a story-book appearance.’"
+      },
+      "cite": {
+        "ru": "Гл. XVIII, пер. для приложения",
+        "en": "Chapter XVIII"
+      },
+      "note": {
+        "ru": "Паб «Barley Mow» под соломенной крышей стоит у моста и сейчас. Последнюю ночь перед Оксфордом трое провели в лодке и наутро прошли Клифтонский шлюз в половине девятого.",
+        "en": "The thatched Barley Mow still stands by the bridge. The three spent their last night before Oxford in the boat and were through Clifton Lock by half-past eight next morning."
+      },
+      "image": "img/10.webp",
+      "day": 5.8,
+      "pt": 18
+    },
+    {
+      "km": 148,
+      "title": {
+        "ru": "Оксфорд",
+        "en": "Oxford"
+      },
+      "text": {
+        "ru": "«В Оксфорде мы провели два очень приятных дня. Собак в Оксфорде полно. В первый день Монморенси подрался одиннадцать раз, во второй – четырнадцать, и, видимо, решил, что попал в рай».",
+        "en": "‘We spent two very pleasant days at Oxford. There are plenty of dogs in the town of Oxford. Montmorency had eleven fights on the first day, and fourteen on the second, and evidently thought he had got to heaven.’"
+      },
+      "cite": {
+        "ru": "Гл. XIX, пер. для приложения",
+        "en": "Chapter XIX"
+      },
+      "note": {
+        "ru": "Обратно трое пошли вниз по течению, но под проливным дождём сдались у Пэнгборна, сели на поезд и сбежали ужинать в Лондон.",
+        "en": "They started back downstream, but in pouring rain gave up at Pangbourne, took the train and fled to London for supper."
+      },
+      "image": "img/11.webp",
+      "day": 6.6,
+      "pt": 20
+    }
+  ]
+}

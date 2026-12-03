@@ -1,0 +1,226 @@
+{
+  "format": 1,
+  "id": "hansel",
+  "kind": "legend",
+  "title": {
+    "ru": "Гензель и Гретель",
+    "en": "Hansel and Gretel"
+  },
+  "author": {
+    "ru": "Братья Гримм, перевод П. Н. Полевого",
+    "en": "The Brothers Grimm"
+  },
+  "about": {
+    "ru": "Короткая прогулка для двоих – взрослого и ребёнка. Брат с сестрой уходят в лес, бросают на дорогу камешки и крошки, находят пряничную избушку, перехитрив ведьму, переправляются через воду на уточке и возвращаются домой. Вёрст в сказке нет: дети шли «всю ночь и ещё один день», а от избушки до воды – «два часа пути». Мы сделали из этого пять километров – по силам ребёнку.",
+    "en": "A short walk for two – a grown-up and a child. A brother and sister go into the forest, drop pebbles and crumbs on the way, find the gingerbread house, outwit the witch, cross the water on a duck and come home. The tale gives no distances: the children walked “the whole night and all the next day”, and from the little house to the water it was “two hours”. We made it a five-kilometre walk a child can manage."
+  },
+  "license": "public-domain",
+  "source": "https://ru.wikisource.org/wiki/Гензель_и_Гретель_(Гримм;_Полевой)",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 5,
+    "basis": "text"
+  },
+  "hero": {
+    "ru": "Гензель и Гретель",
+    "en": "Hansel and Gretel"
+  },
+  "hero_days": 30,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.5, 0.86],
+      [0.4, 0.8],
+      [0.31, 0.73],
+      [0.25, 0.64],
+      [0.22, 0.55],
+      [0.24, 0.45],
+      [0.28, 0.36],
+      [0.35, 0.28],
+      [0.44, 0.22],
+      [0.55, 0.18],
+      [0.65, 0.2],
+      [0.74, 0.28],
+      [0.79, 0.38],
+      [0.78, 0.48],
+      [0.74, 0.6],
+      [0.68, 0.71],
+      [0.6, 0.8]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Хижина дровосека",
+        "en": "The woodcutter's hut"
+      },
+      "text": {
+        "ru": "«Месяц светил ярко, и белые голыши, которых много валялось перед домом, блестели, словно монетки. Гензель наклонился и столько набрал их в карман своего платья, сколько влезть могло».",
+        "en": "‘The moon shone brightly, and the white pebbles which lay in front of the house glittered like real silver pennies. Hansel stooped and stuffed the little pocket of his coat with as many as he could get in.’"
+      },
+      "cite": {
+        "ru": "Сказка 15, пер. П. Н. Полевого",
+        "en": "Tale 15"
+      },
+      "note": {
+        "ru": "Братья Гримм напечатали эту сказку в 1812 году, в первом томе своих «Детских и семейных сказок». Возьмите и вы в карман пару камешков – на счастье.",
+        "en": "The Brothers Grimm printed this tale in 1812, in the first volume of their Children's and Household Tales. Put a couple of pebbles in your pocket too – for luck."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 0.4,
+      "title": {
+        "ru": "Белая кошечка",
+        "en": "The little white cat"
+      },
+      "text": {
+        "ru": "«– Ах, батюшка, – сказал Гензель, – я всё посматриваю на свою белую кошечку: сидит она там на крыше, словно со мною прощается. … А Гензель и не думал смотреть на кошечку, он всё только потихонечку выбрасывал на дорогу из своего кармана по камешку».",
+        "en": "‘“Ah, father,” said Hansel, “I am looking at my little white cat, which is sitting up on the roof, and wants to say goodbye to me.” … Hansel, however, had not been looking back at the cat, but had been constantly throwing one of the white pebble-stones out of his pocket on the road.’"
+      },
+      "cite": {
+        "ru": "Сказка 15, пер. П. Н. Полевого",
+        "en": "Tale 15"
+      },
+      "note": {
+        "ru": "Белая «кошечка» на крыше была просто трубой, блестевшей на утреннем солнце. Оглянитесь на свой дом: что блестит на его крыше?",
+        "en": "The white “cat” on the roof was only the chimney shining in the morning sun. Look back at your own home: what shines on its roof?"
+      },
+      "image": "img/02.webp",
+      "pt": 2
+    },
+    {
+      "km": 1.2,
+      "title": {
+        "ru": "Костёр в чаще",
+        "en": "The fire in the forest"
+      },
+      "text": {
+        "ru": "«Гензель и Гретель натаскали хворосту и навалили его гора-горой. … Гензель и Гретель сидели у огня, и когда наступил час обеда, они съели свои кусочки хлеба. А так как им слышны были удары топора, то они и подумали, что их отец где-нибудь тут же, недалеко».",
+        "en": "‘Hansel and Gretel gathered brushwood together, as high as a little hill. … Hansel and Gretel sat by the fire, and when noon came, each ate a little piece of bread, and as they heard the strokes of the wood-axe they believed that their father was near.’"
+      },
+      "cite": {
+        "ru": "Сказка 15, пер. П. Н. Полевого",
+        "en": "Tale 15"
+      },
+      "note": {
+        "ru": "В первый раз дети вернулись домой ночью, по камешкам, которые блестели при луне. Самое время и вам присесть и съесть свой кусочек хлеба.",
+        "en": "The first time, the children came home in the night, following the pebbles that shone in the moonlight. A good moment for you to sit down and eat your piece of bread too."
+      },
+      "image": "img/03.webp",
+      "pt": 4
+    },
+    {
+      "km": 1.9,
+      "title": {
+        "ru": "Хлебные крошки",
+        "en": "The breadcrumbs"
+      },
+      "text": {
+        "ru": "«Но вот и месяц взошёл, и собрались они в путь-дорогу, а не могли отыскать ни одной крошки, потому что тысячи птиц, порхающих в лесу и в поле, давно уже те крошки поклевали».",
+        "en": "‘When the moon came they set out, but they found no crumbs, for the many thousands of birds which fly about in the woods and fields had picked them all up.’"
+      },
+      "cite": {
+        "ru": "Сказка 15, пер. П. Н. Полевого",
+        "en": "Tale 15"
+      },
+      "note": {
+        "ru": "Во второй раз Гензель крошил хлеб, потому что дверь заперли и за камешками выйти не удалось. Птицы тоже были голодны.",
+        "en": "The second time Hansel crumbled his bread, because the door was locked and he could not go out for pebbles. The birds were hungry too."
+      },
+      "image": "img/04.webp",
+      "pt": 6
+    },
+    {
+      "km": 2.6,
+      "title": {
+        "ru": "Белая птичка",
+        "en": "The snow-white bird"
+      },
+      "text": {
+        "ru": "«В самый полдень увидели они перед собою прекрасную белоснежную птичку; сидела она на ветке и распевала так сладко, что они приостановились и стали к её пению прислушиваться».",
+        "en": "‘When it was mid-day, they saw a beautiful snow-white bird sitting on a bough, which sang so delightfully that they stood still and listened to it.’"
+      },
+      "cite": {
+        "ru": "Сказка 15, пер. П. Н. Полевого",
+        "en": "Tale 15"
+      },
+      "note": {
+        "ru": "Шло уже третье утро с тех пор, как дети ушли из дома. Остановитесь и послушайте: какие птицы поют рядом с вами?",
+        "en": "It was now the third morning since the children had left home. Stop and listen: which birds are singing near you?"
+      },
+      "image": "img/05.webp",
+      "day": 2,
+      "pt": 8
+    },
+    {
+      "km": 3,
+      "title": {
+        "ru": "Пряничная избушка",
+        "en": "The gingerbread house"
+      },
+      "text": {
+        "ru": "«Подойдя к избушке поближе, они увидели, что она вся из хлеба построена и печеньем покрыта, да окошки-то у неё были из чистого сахара».",
+        "en": "‘…when they approached the little house they saw that it was built of bread and covered with cakes, but that the windows were of clear sugar.’"
+      },
+      "cite": {
+        "ru": "Сказка 15, пер. П. Н. Полевого",
+        "en": "Tale 15"
+      },
+      "note": {
+        "ru": "В избушке жила злая ведьма. Почти месяц Гензель просидел у неё в клетке и вместо пальца показывал ей косточку, а Гретель перехитрила старуху у печки – и дети стали свободны.",
+        "en": "A wicked witch lived in the little house. For almost a month Hansel sat in her cage and showed her a little bone instead of his finger, and Gretel outwitted the old woman at the oven – and the children were free."
+      },
+      "image": "img/06.webp",
+      "day": 2,
+      "pt": 10
+    },
+    {
+      "km": 4.2,
+      "title": {
+        "ru": "Белая уточка",
+        "en": "The white duck"
+      },
+      "text": {
+        "ru": "«Уточка тотчас к ним подплыла, и Гензель сел к ней на спинку и стал звать сестру, чтобы та села с ним рядышком. „Нет, – отвечала Гретель, – уточке будет тяжело; она нас обоих перевезёт поочерёдно“».",
+        "en": "‘The duck came to them, and Hansel seated himself on its back, and told his sister to sit by him. “No,” replied Gretel, “that will be too heavy for the little duck; she shall take us across, one after the other.”’"
+      },
+      "cite": {
+        "ru": "Сказка 15, пер. П. Н. Полевого",
+        "en": "Tale 15"
+      },
+      "note": {
+        "ru": "Карманы у детей были полны жемчуга из ведьминых сундуков, а до большой воды они шли два часа. Гретель пожалела уточку – вот кто здесь самый добрый.",
+        "en": "The children's pockets were full of pearls from the witch's chests, and they walked two hours to the great water. Gretel took pity on the little duck – she is the kindest one here."
+      },
+      "image": "img/07.webp",
+      "day": 30,
+      "pt": 13
+    },
+    {
+      "km": 5,
+      "title": {
+        "ru": "Дом отца",
+        "en": "Father's house"
+      },
+      "text": {
+        "ru": "«Тогда они пустились бежать, добежали до дому, ворвались в него и бросились отцу на шею. … Тут уж о пропитании не надо было думать, и стали они жить да поживать, да радоваться».",
+        "en": "‘Then they began to run, rushed into the parlour, and threw themselves round their father’s neck. … Then all anxiety was at an end, and they lived together in perfect happiness.’"
+      },
+      "cite": {
+        "ru": "Сказка 15, пер. П. Н. Полевого",
+        "en": "Tale 15"
+      },
+      "note": {
+        "ru": "Отец ни часу не радовался с тех пор, как оставил детей в лесу. Гретель вытряхнула фартучек, и жемчуг раскатился по всей комнате. Вы дома – обнимите того, кто шёл рядом.",
+        "en": "Father had not known one happy hour since he left the children in the forest. Gretel emptied her pinafore and pearls ran all about the room. You are home – give a hug to the one who walked beside you."
+      },
+      "image": "img/08.webp",
+      "day": 30,
+      "pt": 16
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+package app.pagewalker.ui
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import app.pagewalker.app
+import app.pagewalker.domain.Engine
+import app.pagewalker.domain.Origin
+import app.pagewalker.domain.RunState
+import app.pagewalker.domain.Snapshot
+import app.pagewalker.domain.World
+import app.pagewalker.domain.dist
+import app.pagewalker.domain.distU
+import app.pagewalker.domain.stampDate
+import app.pagewalker.domain.tr
+import app.pagewalker.domain.unit
+import app.pagewalker.ui.kit.BookCover
+import app.pagewalker.ui.kit.Caption
+import app.pagewalker.ui.kit.Figure
+import app.pagewalker.ui.kit.Gap
+import app.pagewalker.ui.kit.Ink
+import app.pagewalker.ui.kit.MainButton
+import app.pagewalker.ui.kit.QuietButton
+import app.pagewalker.ui.kit.Stamp
+import app.pagewalker.ui.kit.Still
+import app.pagewalker.ui.kit.Type
+import app.pagewalker.ui.kit.TextAction
+import app.pagewalker.ui.kit.PaperSheet
+import androidx.compose.foundation.layout.navigationBarsPadding
+import kotlinx.coroutines.delay
+
+/** «В пути»: the route in hand on its endpaper, today's numbers, and the one thing to do next. */
+@Composable
+fun PathScreen(w: World, snap: Snapshot) {
+    val run = w.inHand
+    val s = snap.of(run?.id)
+    when {
+        s == null -> Choose(w, snap)
+        else -> OnTheWay(w, snap, s)
+    }
+}
+
+@Composable
+private fun OnTheWay(w: World, snap: Snapshot, s: RunState) {
+    val ctx = LocalContext.current
+    val store = ctx.app.store
+    val r = s.route
+    val opened = (w.opened[s.run.id] ?: 0)
+    val now = System.currentTimeMillis()
+    val hero = remember(s, now / 60_000) { Engine.heroKm(s, now) }
+
+    // «while you were away»: what was walked since the walker last looked
+    var away by remember { mutableStateOf<Double?>(null) }
+    LaunchedEffect(s.run.id, Ui.resumes) {
+        val seen = w.seenKm[s.run.id]
+        val d = if (seen == null) 0.0 else s.km - seen
+        store.seen(s.run.id, s.km)
+        if (d >= 0.05 && !Still.on) { away = d; delay(7000); away = null }
+    }
+    // the start page opens by itself the first time
+    LaunchedEffect(s.run.id) { if (opened == 0 && !Still.on) Ui.stage = s.run.id to 0 }
+
+    val hour = remember(now / 600_000) { Hour.now() }
+    val stats = remember(w) { app.pagewalker.domain.Stats.of(w, store.today()) }
+    Scene(r, placeImage(r, s.current), Modifier.fillMaxSize(), hour) {
+        // what is in hand, small at the top
+        Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start = 20.dp, end = 8.dp, top = 6.dp), verticalAlignment = Alignment.Top) {
+            Column(Modifier.weight(1f).clickable { Ui.book = r.id }.padding(vertical = 4.dp)) {
+                Caption(r.kind.one + " · " + r.grade.label + if (s.scale > 1) " · " + edition(s.scale) else "", color = Ink.ink.copy(alpha = 0.75f))
+                Text(r.title.text, style = Type.head.copy(fontSize = 19.sp, lineHeight = 23.sp, shadow = SHADOW), maxLines = 2, overflow = TextOverflow.Ellipsis)
+            }
+            // the map and the streak: lit pills, easy to find over the painting
+            Column(horizontalAlignment = Alignment.End, verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 4.dp)) {
+                app.pagewalker.ui.kit.Pill(tr("Карта", "Map"), glyph = app.pagewalker.ui.kit.Glyph.MAP) { Ui.map = s.run.id }
+                val lamp = remember { app.pagewalker.ui.kit.Art.get(ctx, if (stats.todayCounts) "lamp_on" else "lamp_off") }
+                app.pagewalker.ui.kit.Pill("${stats.streak} " + app.pagewalker.domain.daysWord(stats.streak), picture = lamp, color = if (stats.streak > 0) Ink.ribbon else Ink.ink) { Ui.diary = true }
+            }
+        }
+        app.pagewalker.ui.kit.Hint("path", tr("Это ваш путь. Каждый шаг с телефоном в кармане ведёт вас по маршруту. Дойдёте до этапа – откроется новая страница книги.",
+            "This is your road. Every step with the phone in your pocket walks the route. Reach a stage and a new page of the book opens."),
+            Modifier.align(Alignment.TopCenter).statusBarsPadding().padding(top = 104.dp, start = 16.dp, end = 16.dp))
+        away?.let { d ->
+            Text(
+                tr("Пока вас не было: +${distU(d)}", "While you were away: +${distU(d)}"),
+                Modifier.align(Alignment.TopCenter).statusBarsPadding().padding(top = 86.dp).background(Ink.veil.copy(alpha = 0.7f), RoundedCornerShape(18.dp))
+                    .border(1.dp, Ink.ribbon.copy(alpha = 0.5f), RoundedCornerShape(18.dp)).clickable { away = null }.padding(horizontal = 16.dp, vertical = 8.dp),
+                style = Type.body.copy(color = Ink.ink, fontSize = 15.sp),
+            )
+        }
+
+        Column(Modifier.align(Alignment.BottomCenter).fillMaxWidth().navigationBarsPadding().padding(bottom = TABS_H).padding(horizontal = 20.dp)) {
+            if (s.finished) Caption(tr("Маршрут пройден ${stampDate(s.finishedAt!!)}", "Walked to the end on ${stampDate(s.finishedAt!!)}"), color = Ink.ribbon)
+            else Caption(tr("Этап ${s.current} из ${r.stages.size - 1}", "Stage ${s.current} of ${r.stages.size - 1}"), color = Ink.ribbon)
+            Text(r.stages[s.current].title.text, style = Type.title.copy(fontSize = 32.sp, lineHeight = 37.sp, shadow = SHADOW), maxLines = 2, overflow = TextOverflow.Ellipsis)
+            // the hero's shadow, in words
+            hero?.let { hk ->
+                val who = r.hero.text.ifBlank { tr("Герой", "The hero") }
+                val d = hk - s.km
+                val line = when {
+                    s.finished -> null
+                    hk >= s.total -> tr("$who уже у цели. Догоняйте!", "$who is already there. Catch up!")
+                    d > 0.05 -> tr("$who впереди на ${distU(d)}", "$who is ${distU(d)} ahead")
+                    d < -0.05 -> tr("Вы обгоняете: $who позади на ${distU(-d)}", "You are ahead: $who is ${distU(-d)} behind")
+                    else -> tr("Вы идёте вровень: $who рядом", "You are level with $who")
+                }
+                if (line != null) Text(line, Modifier.padding(top = 2.dp), style = Type.small.copy(color = Ink.ink.copy(alpha = 0.8f)))
+            }
+            Trail(s, hero, Modifier.fillMaxWidth().height(40.dp).padding(top = 6.dp).clickable { Ui.formular = s.run.id })
+            Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+                Figure(app.pagewalker.domain.num(stats.todaySteps), tr("шагов сегодня", "steps today"), Modifier.weight(1f))
+                if (!s.finished) {
+                    val n = s.next!!
+                    Figure(dist(s.toNext), tr("${unit()} до «${r.stages[n].title.text}»", "${unit()} to “${r.stages[n].title.text}”"), Modifier.weight(1.4f), color = Ink.ribbon)
+                }
+                Figure(dist(s.km), tr("из ${distU(s.total)}", "of ${distU(s.total)}"), Modifier.weight(1f))
+            }
+            Gap(12.dp)
+            val unread = (opened until s.reached).firstOrNull()
+            when {
+                unread != null -> MainButton(
+                    if (unread == 0) tr("Открыть первую страницу", "Open the first page") else tr("Открыть этап «${r.stages[unread].title.text}»", "Open “${r.stages[unread].title.text}”"),
+                    Modifier.fillMaxWidth(),
+                ) { Ui.stage = s.run.id to unread }
+                s.finished -> MainButton(tr("Выбрать следующий маршрут", "Choose the next route"), Modifier.fillMaxWidth()) { Ui.tab = Tab.SHELF }
+                else -> QuietButton(tr("Перечитать «${r.stages[s.current].title.text}»", "Read “${r.stages[s.current].title.text}” again"), Modifier.fillMaxWidth()) { Ui.stage = s.run.id to s.current }
+            }
+            Gap(10.dp)
+        }
+        if (s.finished) Stamp(tr("ПРОЙДЕН", "WALKED"), stampDate(s.finishedAt!!), Modifier.align(Alignment.CenterEnd).padding(20.dp), size = 92.dp)
+    }
+}
+
+/** The endpaper map of the run, opened from «Карта». */
+@Composable
+fun MapSheet(s: RunState) {
+    val hero = remember(s) { Engine.heroKm(s, System.currentTimeMillis()) }
+    PaperSheet({ Ui.map = null }) {
+        Column(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 14.dp).padding(bottom = 16.dp)) {
+            Text(s.route.title.text, Modifier.padding(horizontal = 6.dp), style = Type.head)
+            Text(tr("Пройдено ${distU(s.km)} из ${distU(s.total)}", "${distU(s.km)} of ${distU(s.total)} walked"), Modifier.padding(horizontal = 6.dp), style = Type.small)
+            Gap(10.dp)
+            // the map as tall as the sheet allows: a sheet taller than the screen never settles and keeps jumping
+            val maxH = (androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp - 260).dp
+            Box(Modifier.align(Alignment.CenterHorizontally).heightIn(max = maxH).aspectRatio(0.5625f, matchHeightConstraintsFirst = true)) {
+            RoadMap(s, hero, Modifier.fillMaxSize()
+                .clip(RoundedCornerShape(10.dp))) { i ->
+                if (s.reachedAt[i] != null) { Ui.map = null; Ui.stage = s.run.id to i }
+                else Ui.say(tr("Этап «${s.route.stages[i].title.text}»: ещё ${distU(s.stageKm(i) - s.km)}", "“${s.route.stages[i].title.text}”: ${distU(s.stageKm(i) - s.km)} to go"))
+            }
+            app.pagewalker.ui.kit.Hint("map", tr("Фонари – это этапы. Пройденные горят: нажмите на фонарь, чтобы перечитать страницу. Светлая точка – это вы.",
+                "The lanterns are the stages. Reached ones are lit: tap one to read its page again. The bright dot is you."), Modifier.padding(8.dp))
+            }
+        }
+    }
+}
+
+val SHADOW = androidx.compose.ui.graphics.Shadow(androidx.compose.ui.graphics.Color(0xCC000000), androidx.compose.ui.geometry.Offset(0f, 2f), 10f)
+val TABS_H = 70.dp
+
+/** Nothing in hand: a few books to start with, and the way to the shelf. */
+@Composable
+private fun Choose(w: World, snap: Snapshot) {
+    val ctx = LocalContext.current
+    val routes = ctx.app.library.now()
+    val done = snap.runs.values.filter { it.finished }.map { it.route.id }.toSet()
+    val picks = routes.values.filter { it.origin != Origin.USER && it.id !in done }.sortedBy { it.km }.take(3)
+    Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding().padding(bottom = TABS_H).padding(horizontal = 20.dp), verticalArrangement = Arrangement.Center) {
+        Text(tr("Куда пойдём?", "Where shall we go?"), style = Type.title)
+        Gap(6.dp)
+        Text(
+            if (w.runs.isEmpty()) tr("Выберите книгу – и ваши шаги пойдут по её дороге.", "Pick a book, and your steps will walk its road.")
+            else tr("Сейчас у вас в руках ничего нет. Шаги идут только в общий счёт.", "Nothing is in hand now. Steps only go to your total."),
+            style = Type.body,
+        )
+        Gap(22.dp)
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            for (r in picks) {
+                Column(Modifier.weight(1f).clickable { Ui.book = r.id }) {
+                    BookCover(r, Modifier.fillMaxWidth().aspectRatio(0.7f))
+                    Gap(6.dp)
+                    Text(r.grade.label + " · " + distU(r.km), style = Type.small.copy(fontSize = 13.sp), maxLines = 1)
+                    Text(tr("≈ ${snap.daysFor(r.km)} ${app.pagewalker.domain.daysWord(snap.daysFor(r.km))}", "≈ ${snap.daysFor(r.km)} ${app.pagewalker.domain.daysWord(snap.daysFor(r.km))}"),
+                        style = Type.small.copy(fontSize = 13.sp, color = Ink.inkFaint))
+                }
+            }
+        }
+        Gap(22.dp)
+        QuietButton(tr("Все маршруты на полке", "All routes on the shelf"), Modifier.fillMaxWidth()) { Ui.tab = Tab.SHELF }
+        Gap(8.dp)
+        Text(tr("Сегодня: ${app.pagewalker.domain.num(w.steps(ctx.app.store.today()))} шагов · ${distU(snap.todayKm)}", "Today: ${app.pagewalker.domain.num(w.steps(ctx.app.store.today()))} steps · ${distU(snap.todayKm)}"), Modifier.fillMaxWidth(), style = Type.small.copy(textAlign = TextAlign.Center))
+    }
+}
+
+fun edition(scale: Int) = when (scale) {
+    10 -> tr("сокращённое 1:10", "abridged 1:10")
+    100 -> tr("карманное 1:100", "pocket 1:100")
+    else -> tr("полное", "complete")
+}
+

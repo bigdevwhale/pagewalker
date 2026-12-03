@@ -1,0 +1,350 @@
+{
+  "format": 1,
+  "id": "oz",
+  "kind": "legend",
+  "title": {
+    "ru": "Удивительный волшебник из страны Оз",
+    "en": "The Wonderful Wizard of Oz"
+  },
+  "author": {
+    "ru": "Л. Фрэнк Баум",
+    "en": "L. Frank Baum"
+  },
+  "about": {
+    "ru": "Ураган уносит Дороти и её пёсика Тото из Канзаса в волшебную страну Оз. По дороге из жёлтого кирпича она идёт в Изумрудный город, и по пути к ней пристают Пугало, Жестяной Дровосек и Трусливый Лев. Баум не называет расстояний: Дороти шла пять с половиной дней, по 20–25 км в день, – отсюда около 120 км. Цитаты в переводе для приложения.",
+    "en": "A cyclone carries Dorothy and her little dog Toto from Kansas to the magic Land of Oz. She follows the road of yellow brick to the Emerald City, and on the way the Scarecrow, the Tin Woodman and the Cowardly Lion join her. Baum gives no distances: Dorothy walked for five and a half days, 20–25 km a day – hence about 120 km."
+  },
+  "license": "public-domain",
+  "source": "https://www.gutenberg.org/ebooks/55",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 120,
+    "basis": "text"
+  },
+  "hero": {
+    "ru": "Дороти",
+    "en": "Dorothy"
+  },
+  "hero_days": 5.6,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [
+        0.42,
+        0.88
+      ],
+      [
+        0.5,
+        0.845
+      ],
+      [
+        0.58,
+        0.795
+      ],
+      [
+        0.62,
+        0.735
+      ],
+      [
+        0.58,
+        0.675
+      ],
+      [
+        0.5,
+        0.625
+      ],
+      [
+        0.44,
+        0.58
+      ],
+      [
+        0.4,
+        0.53
+      ],
+      [
+        0.42,
+        0.48
+      ],
+      [
+        0.48,
+        0.44
+      ],
+      [
+        0.55,
+        0.41
+      ],
+      [
+        0.62,
+        0.38
+      ],
+      [
+        0.68,
+        0.34
+      ],
+      [
+        0.66,
+        0.295
+      ],
+      [
+        0.6,
+        0.255
+      ],
+      [
+        0.54,
+        0.21
+      ],
+      [
+        0.5,
+        0.16
+      ],
+      [
+        0.5,
+        0.11
+      ]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Страна манчкинов",
+        "en": "The Munchkin country"
+      },
+      "text": {
+        "ru": "«Ураган опустил домик очень бережно – для урагана, конечно, – посреди удивительно красивой страны… Повсюду пестрели пышные цветы, а в деревьях и кустах пели и порхали птицы с редким, ярким оперением».",
+        "en": "‘The cyclone had set the house down very gently—for a cyclone—in the midst of a country of marvelous beauty… Banks of gorgeous flowers were on every hand, and birds with rare and brilliant plumage sang and fluttered in the trees and bushes.’"
+      },
+      "note": {
+        "ru": "Домик упал прямо на Злую Ведьму Востока: от неё остались только серебряные башмачки. Добрая Волшебница Севера отдала их Дороти и на прощание поцеловала её в лоб – с таким знаком никто не посмеет её обидеть.",
+        "en": "The house fell right on the Wicked Witch of the East: nothing was left of her but the silver shoes. The Good Witch of the North gave them to Dorothy and kissed her on the forehead – no one dares to harm a person with that mark."
+      },
+      "cite": {
+        "ru": "Гл. II, пер. для приложения",
+        "en": "Ch. II"
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 16,
+      "title": {
+        "ru": "Дом Бока",
+        "en": "Boq's house"
+      },
+      "text": {
+        "ru": "«Под вечер, когда Дороти устала от долгой дороги и начала думать, где бы переночевать, она подошла к дому побольше остальных. На зелёной лужайке перед ним танцевали мужчины и женщины. Пятеро маленьких скрипачей играли во всю мочь…»",
+        "en": "‘Toward evening, when Dorothy was tired with her long walk and began to wonder where she should pass the night, she came to a house rather larger than the rest. On the green lawn before it many men and women were dancing. Five little fiddlers played as loudly as possible…’"
+      },
+      "note": {
+        "ru": "Дома манчкинов круглые, с куполом вместо крыши, и все выкрашены в синий: на Востоке это любимый цвет. Хозяин, Бок, предупредил Дороти, что до Изумрудного города идти много дней.",
+        "en": "Munchkin houses are round, with a big dome for a roof, and all are painted blue: in the East it is the favourite colour. Boq, the master of the house, warned Dorothy that the Emerald City was many days away."
+      },
+      "cite": {
+        "ru": "Гл. III, пер. для приложения",
+        "en": "Ch. III"
+      },
+      "image": "img/02.webp",
+      "day": 0.4,
+      "pt": 2
+    },
+    {
+      "km": 24,
+      "title": {
+        "ru": "Кукурузное поле",
+        "en": "The cornfield"
+      },
+      "text": {
+        "ru": "«Дороти внимательно разглядывала чудное нарисованное лицо Пугала и вдруг, к своему удивлению, увидела, что один глаз медленно ей подмигнул… – Добрый день, – сказало Пугало довольно хриплым голосом».",
+        "en": "‘While Dorothy was looking earnestly into the queer, painted face of the Scarecrow, she was surprised to see one of the eyes slowly wink at her… “Good day,” said the Scarecrow, in a rather husky voice.’"
+      },
+      "note": {
+        "ru": "Пугало мечтает о мозгах и идёт с Дороти просить их у Оза. Солома не устаёт, поэтому шагать оно может хоть день и ночь.",
+        "en": "The Scarecrow longs for brains and goes with Dorothy to ask Oz for some. Straw never gets tired, so he can walk all day and all night."
+      },
+      "cite": {
+        "ru": "Гл. III, пер. для приложения",
+        "en": "Ch. III"
+      },
+      "image": "img/03.webp",
+      "day": 1.2,
+      "pt": 3
+    },
+    {
+      "km": 40,
+      "title": {
+        "ru": "Опушка леса",
+        "en": "The edge of the forest"
+      },
+      "text": {
+        "ru": "«– Раз дорога входит в лес, значит, из него и выходит, – сказало Пугало. – А Изумрудный город стоит в конце дороги, так что нам надо идти, куда она ведёт».",
+        "en": "‘“If this road goes in, it must come out,” said the Scarecrow, “and as the Emerald City is at the other end of the road, we must go wherever it leads us.”’"
+      },
+      "note": {
+        "ru": "Под деревьями было так темно, что Дороти держалась за руку Пугала: оно видит в темноте не хуже, чем днём. Ночевали в пустой хижине, на постели из сухих листьев.",
+        "en": "It was so dark under the trees that Dorothy held on to the Scarecrow's arm: he could see as well as by day. They spent the night in an empty cottage, on a bed of dried leaves."
+      },
+      "cite": {
+        "ru": "Гл. IV, пер. для приложения",
+        "en": "Ch. IV"
+      },
+      "image": "img/04.webp",
+      "day": 1.8,
+      "pt": 5
+    },
+    {
+      "km": 42,
+      "title": {
+        "ru": "Жестяной Дровосек",
+        "en": "The Tin Woodman"
+      },
+      "text": {
+        "ru": "«Одно большое дерево было подрублено до половины, а рядом, подняв топор, стоял человек, сделанный целиком из жести… – Я стону уже больше года, и никто ни разу меня не услышал и не пришёл на помощь».",
+        "en": "‘One of the big trees had been partly chopped through, and standing beside it, with an uplifted axe in his hands, was a man made entirely of tin… “I’ve been groaning for more than a year, and no one has ever heard me before or come to help me.”’"
+      },
+      "note": {
+        "ru": "Дровосека застал дождь, и он заржавел. Дороти смазала его суставы из маслёнки, и он пошёл с ними – просить у Оза сердце.",
+        "en": "The Woodman had been caught in the rain and rusted. Dorothy oiled his joints from his oil-can, and he came along to ask Oz for a heart."
+      },
+      "cite": {
+        "ru": "Гл. V, пер. для приложения",
+        "en": "Ch. V"
+      },
+      "image": "img/05.webp",
+      "day": 2.2,
+      "pt": 6
+    },
+    {
+      "km": 52,
+      "title": {
+        "ru": "Трусливый Лев",
+        "en": "The Cowardly Lion"
+      },
+      "text": {
+        "ru": "«– Ты просто большой трус. – Знаю, – сказал Лев, пристыженно опустив голову. – Я всегда это знал. Но что же мне делать?»",
+        "en": "‘“You are nothing but a big coward.” “I know it,” said the Lion, hanging his head in shame. “I’ve always known it. But how can I help it?”’"
+      },
+      "note": {
+        "ru": "Лев бросился было на путников, но Дороти шлёпнула его по носу – за то, что хотел укусить Тото. Теперь он идёт с ними: просить у Оза смелости.",
+        "en": "The Lion sprang at the travellers, but Dorothy slapped him on the nose for trying to bite Toto. Now he goes along with them to ask Oz for courage."
+      },
+      "cite": {
+        "ru": "Гл. VI, пер. для приложения",
+        "en": "Ch. VI"
+      },
+      "image": "img/06.webp",
+      "day": 2.5,
+      "pt": 8
+    },
+    {
+      "km": 64,
+      "title": {
+        "ru": "Ров калидахов",
+        "en": "The Kalidahs' ditch"
+      },
+      "text": {
+        "ru": "«– Вот большое дерево у самого рва. Если Жестяной Дровосек срубит его так, чтобы оно упало на ту сторону, мы легко перейдём. – Отличная мысль, – сказал Лев. – Можно подумать, что у тебя в голове мозги, а не солома».",
+        "en": "‘“Here is a great tree, standing close to the ditch. If the Tin Woodman can chop it down, so that it will fall to the other side, we can walk across it easily.” “That is a first-rate idea,” said the Lion. “One would almost suspect you had brains in your head, instead of straw.”’"
+      },
+      "note": {
+        "ru": "За путниками погнались калидахи – звери с телом медведя и головой тигра. Когда они уже бежали по дереву-мосту, Дровосек отрубил его конец, и ствол вместе с чудищами рухнул в пропасть.",
+        "en": "The travellers were chased by Kalidahs – beasts with bodies like bears and heads like tigers. As they ran across the tree-bridge, the Woodman chopped away its end, and the tree fell into the gulf, carrying them with it."
+      },
+      "cite": {
+        "ru": "Гл. VII, пер. для приложения",
+        "en": "Ch. VII"
+      },
+      "image": "img/07.webp",
+      "day": 3.3,
+      "pt": 10
+    },
+    {
+      "km": 72,
+      "title": {
+        "ru": "Река",
+        "en": "The river"
+      },
+      "text": {
+        "ru": "«…плот унесло, а бедное Пугало осталось висеть на шесте посреди реки. – Прощайте! – крикнуло оно им вслед, и всем было очень жаль его оставлять».",
+        "en": "‘…the raft was swept away, and the poor Scarecrow was left clinging to the pole in the middle of the river. “Good-bye!” he called after them, and they were very sorry to leave him.’"
+      },
+      "note": {
+        "ru": "Плот Дровосек строил до самой ночи и закончил только утром. Пугало потом выручил аист: подхватил его клювом и перенёс на берег.",
+        "en": "The Woodman worked on the raft until nightfall and finished it only in the morning. Later a Stork rescued the Scarecrow, carrying him to the bank in her claws."
+      },
+      "cite": {
+        "ru": "Гл. VIII, пер. для приложения",
+        "en": "Ch. VIII"
+      },
+      "image": "img/08.webp",
+      "day": 3.7,
+      "pt": 11
+    },
+    {
+      "km": 84,
+      "title": {
+        "ru": "Маковое поле",
+        "en": "The poppy field"
+      },
+      "text": {
+        "ru": "«– Правда, красивые? – спросила девочка. – Наверное, – ответило Пугало. – Когда у меня будут мозги, они мне, наверное, понравятся больше. – Будь у меня сердце, я бы их полюбил, – добавил Жестяной Дровосек».",
+        "en": "‘“Aren’t they beautiful?” the girl asked… “I suppose so,” answered the Scarecrow. “When I have brains, I shall probably like them better.” “If I only had a heart, I should love them,” added the Tin Woodman.’"
+      },
+      "note": {
+        "ru": "Запах маков усыпляет так крепко, что можно не проснуться. Дороти и Тото заснули; Пугало и Дровосек не дышат, поэтому вынесли их на руках. Льва, слишком тяжёлого, пришлось оставить среди цветов.",
+        "en": "The scent of the poppies puts you to sleep so deeply that you may never wake. Dorothy and Toto fell asleep; the Scarecrow and the Woodman do not breathe, so they carried them out. The Lion was too heavy and had to be left among the flowers."
+      },
+      "cite": {
+        "ru": "Гл. VIII, пер. для приложения",
+        "en": "Ch. VIII"
+      },
+      "image": "img/09.webp",
+      "day": 4.3,
+      "pt": 12
+    },
+    {
+      "km": 86,
+      "title": {
+        "ru": "Королева мышей",
+        "en": "The Queen of the Mice"
+      },
+      "text": {
+        "ru": "«– У меня нет сердца, поэтому я стараюсь помогать всем, кому нужен друг, даже если это всего лишь мышь. – Всего лишь мышь! – возмущённо пискнул зверёк. – Да я королева, королева всех полевых мышей!»",
+        "en": "‘“I have no heart, you know, so I am careful to help all those who may need a friend, even if it happens to be only a mouse.” “Only a mouse!” cried the little animal, indignantly. “Why, I am a Queen—the Queen of all the Field Mice!”’"
+      },
+      "note": {
+        "ru": "Дровосек спас королеву от дикой кошки. В благодарность тысячи мышей, каждая с ниточкой в зубах, впряглись в тележку и вывезли спящего Льва с макового поля.",
+        "en": "The Woodman saved the Queen from a wildcat. To thank him, thousands of mice, each with a string in its mouth, pulled a little truck and carried the sleeping Lion out of the poppies."
+      },
+      "cite": {
+        "ru": "Гл. IX, пер. для приложения",
+        "en": "Ch. IX"
+      },
+      "image": "img/10.webp",
+      "day": 4.5,
+      "pt": 13
+    },
+    {
+      "km": 120,
+      "title": {
+        "ru": "Изумрудный город",
+        "en": "The Emerald City"
+      },
+      "text": {
+        "ru": "«Перед ними, в самом конце дороги из жёлтого кирпича, высились большие ворота, сплошь усыпанные изумрудами. Они так сверкали на солнце, что даже нарисованные глаза Пугала зажмурились от их блеска».",
+        "en": "‘In front of them, and at the end of the road of yellow brick, was a big gate, all studded with emeralds that glittered so in the sun that even the painted eyes of the Scarecrow were dazzled by their brilliancy.’"
+      },
+      "note": {
+        "ru": "В город пускают только в зелёных очках, и их запирают на замочек – так велел Оз. Баум написал эту сказку в Чикаго, книга вышла в 1900 году.",
+        "en": "No one enters the city without green spectacles, locked on with a little key – Oz ordered it so. Baum wrote the story in Chicago; the book came out in 1900."
+      },
+      "cite": {
+        "ru": "Гл. X, пер. для приложения",
+        "en": "Ch. X"
+      },
+      "image": "img/11.webp",
+      "day": 5.6,
+      "pt": 17
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "format": 1,
+  "id": "willows",
+  "kind": "legend",
+  "title": {
+    "ru": "Ветер в ивах",
+    "en": "The Wind in the Willows"
+  },
+  "author": {
+    "ru": "Кеннет Грэм",
+    "en": "Kenneth Grahame"
+  },
+  "about": {
+    "ru": "Крот бросает весеннюю уборку и выходит к Реке. Дальше – лодка Крыса, фургон Жаба на большой дороге, зимний Дикий Лес и тёплая кухня Барсука, остров у плотины, побег Жаба на барже и возвращение в Жабье поместье. Места в книге выдуманные, хоть и списаны с берегов Темзы; тридцать километров мы сложили по главам. Цитаты – в переводе для приложения.",
+    "en": "Mole throws down his spring-cleaning and finds the River. Then come Ratty's boat, Toad's caravan on the open road, the Wild Wood in winter and Badger's warm kitchen, the island at the weir, Toad's escape by barge and the return to Toad Hall. The places are invented, though drawn from the banks of the Thames; we added up the thirty kilometres chapter by chapter."
+  },
+  "license": "public-domain",
+  "source": "https://www.gutenberg.org/ebooks/289",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 30,
+    "basis": "text"
+  },
+  "hero": {
+    "ru": "Крот",
+    "en": "Mole"
+  },
+  "hero_days": 540,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.2, 0.88],
+      [0.26, 0.82],
+      [0.32, 0.77],
+      [0.4, 0.74],
+      [0.48, 0.71],
+      [0.56, 0.69],
+      [0.65, 0.65],
+      [0.73, 0.6],
+      [0.72, 0.53],
+      [0.64, 0.48],
+      [0.55, 0.44],
+      [0.46, 0.4],
+      [0.37, 0.38],
+      [0.28, 0.35],
+      [0.21, 0.3],
+      [0.28, 0.24],
+      [0.4, 0.2],
+      [0.52, 0.16],
+      [0.64, 0.13],
+      [0.72, 0.11]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Кротовый дом",
+        "en": "Mole End"
+      },
+      "text": {
+        "ru": "«Крот всё утро трудился не покладая лап – наводил в своём домике весеннюю чистоту. … Неудивительно, что он вдруг швырнул кисть на пол, сказал: „Да ну её!“, и „Пропади оно всё!“, и ещё „К лешему эту уборку!“ – и выскочил из дому, даже не надев пиджака».",
+        "en": "‘The Mole had been working very hard all the morning, spring-cleaning his little home. … It was small wonder, then, that he suddenly flung down his brush on the floor, said “Bother!” and “O blow!” and also “Hang spring-cleaning!” and bolted out of the house without even waiting to put on his coat.’"
+      },
+      "cite": {
+        "ru": "Гл. 1, пер. для приложения",
+        "en": "Ch. 1"
+      },
+      "note": {
+        "ru": "Кеннет Грэм начинал эти истории как сказки на ночь для своего сына Аластера. Книга вышла в 1908 году.",
+        "en": "Kenneth Grahame began these stories as bedtime tales for his son Alastair. The book came out in 1908."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 1,
+      "title": {
+        "ru": "Река",
+        "en": "The River"
+      },
+      "text": {
+        "ru": "«Ни разу в жизни он ещё не видел реки – этого гладкого, гибкого, полнотелого зверя, который всё бежит и посмеивается, с бульканьем хватает что попало и со смехом отпускает…»",
+        "en": "‘Never in his life had he seen a river before—this sleek, sinuous, full-bodied animal, chasing and chuckling, gripping things with a gurgle and leaving them with a laugh…’"
+      },
+      "cite": {
+        "ru": "Гл. 1, пер. для приложения",
+        "en": "Ch. 1"
+      },
+      "note": {
+        "ru": "Река в книге – это Темза. Грэм вырос на её берегах, в деревне Кукем-Дин, и туда же вернулся, когда писал «Ветер в ивах». Здесь из норки на том берегу Кроту подмигнул Водяной Крыс.",
+        "en": "The River in the book is the Thames. Grahame grew up on its banks, at Cookham Dean, and came back there while writing The Wind in the Willows. Here the Water Rat winked at Mole from a hole in the far bank."
+      },
+      "image": "img/02.webp",
+      "pt": 2
+    },
+    {
+      "km": 4,
+      "title": {
+        "ru": "Пикник",
+        "en": "The picnic"
+      },
+      "text": {
+        "ru": "«– Хорошо? Да это единственное, что есть хорошего на свете! – торжественно сказал Водяной Крыс, налегая на вёсла. – Поверь мне, мой юный друг, нет ничего – совершенно ничего – и вполовину столь же стоящего, как просто возиться с лодками».",
+        "en": "‘“Nice? It’s the only thing,” said the Water Rat solemnly, as he leant forward for his stroke. “Believe me, my young friend, there is nothing—absolute nothing—half so much worth doing as simply messing about in boats.”’"
+      },
+      "cite": {
+        "ru": "Гл. 1, пер. для приложения",
+        "en": "Ch. 1"
+      },
+      "note": {
+        "ru": "В корзинке у Крыса были холодная курица, язык, ветчина, говядина, маринованные огурчики, салат, булочки, бутерброды с кресс-салатом, имбирное пиво, лимонад и содовая. Самое время и вам открыть свою.",
+        "en": "Ratty's basket held cold chicken, tongue, ham and beef, pickled gherkins, salad, French rolls, cress sandwiches, potted meat, ginger beer, lemonade and soda water. Time to open yours."
+      },
+      "image": "img/03.webp",
+      "pt": 5
+    },
+    {
+      "km": 10,
+      "title": {
+        "ru": "Большая дорога",
+        "en": "The open road"
+      },
+      "text": {
+        "ru": "«Стоял золотой послеполуденный час. Пыль, которую они поднимали, пахла густо и сытно; из тенистых садов по обе стороны дороги их весело окликали и пересвистывались птицы…»",
+        "en": "‘It was a golden afternoon. The smell of the dust they kicked up was rich and satisfying; out of thick orchards on either side the road, birds called and whistled to them cheerily…’"
+      },
+      "cite": {
+        "ru": "Гл. 2, пер. для приложения",
+        "en": "Ch. 2"
+      },
+      "note": {
+        "ru": "Фургон у Жаба был канареечно-жёлтый с зелёным, на красных колёсах. На третий день, на большой дороге, его опрокинул автомобиль – «Би-би!» – и Жаб, сидя в пыли, тут же влюбился в автомобили.",
+        "en": "Toad's caravan was canary-yellow picked out with green, with red wheels. On the third day, on the high-road, a motor-car – “Poop-poop!” – turned it over, and Toad, sitting in the dust, at once fell in love with motor-cars."
+      },
+      "image": "img/04.webp",
+      "pt": 7
+    },
+    {
+      "km": 14,
+      "title": {
+        "ru": "Дикий Лес",
+        "en": "The Wild Wood"
+      },
+      "text": {
+        "ru": "«…он двинулся к Дикому Лесу, который лежал перед ним, низкий и грозный, словно чёрный риф в тихом южном море. Сначала ничего страшного не было. Под лапами хрустели веточки, о брёвна он спотыкался, грибы на пнях походили на смешные рожицы…»",
+        "en": "‘…he pushed on towards the Wild Wood, which lay before him low and threatening, like a black reef in some still southern sea. There was nothing to alarm him at first entry. Twigs crackled under his feet, logs tripped him, funguses on stumps resembled caricatures…’"
+      },
+      "cite": {
+        "ru": "Гл. 3, пер. для приложения",
+        "en": "Ch. 3"
+      },
+      "note": {
+        "ru": "Был зимний день, и Крот заблудился в снегу, но Крыс отправился за ним и нашёл его. Прообразом Дикого Леса часто называют Кворри-Вуд – лес на холме у Кукема.",
+        "en": "It was a winter afternoon, and Mole got lost in the snow, but Ratty came after him and found him. The Wild Wood is often said to be modelled on Quarry Wood, on the hill near Cookham."
+      },
+      "image": "img/05.webp",
+      "pt": 9
+    },
+    {
+      "km": 15,
+      "title": {
+        "ru": "Дом Барсука",
+        "en": "Badger's house"
+      },
+      "text": {
+        "ru": "«Румяный кирпичный пол улыбался закопчённому потолку; дубовые скамьи, лоснящиеся от долгой службы, весело переглядывались; тарелки на полках скалились горшкам, и весёлый огонь мерцал и играл на всём без разбора».",
+        "en": "‘The ruddy brick floor smiled up at the smoky ceiling; the oaken settles, shiny with long wear, exchanged cheerful glances with each other; plates on the dresser grinned at pots on the shelf, and the merry firelight flickered and played over everything without distinction.’"
+      },
+      "cite": {
+        "ru": "Гл. 4, пер. для приложения",
+        "en": "Ch. 4"
+      },
+      "note": {
+        "ru": "Барсук живёт в самой середине Дикого Леса и не любит общества – но двум замёрзшим друзьям дал халаты, тапочки и горячий ужин. Он сам промыл Кроту ушибленную ногу.",
+        "en": "Badger lives in the very middle of the Wild Wood and cares little for Society – yet he gave the two frozen friends dressing-gowns, slippers and a hot supper. He bathed Mole's hurt shin himself."
+      },
+      "image": "img/06.webp",
+      "pt": 11
+    },
+    {
+      "km": 20,
+      "title": {
+        "ru": "Остров у плотины",
+        "en": "The island at the weir"
+      },
+      "text": {
+        "ru": "«Широким полукругом пены, бликов и блестящих зелёных водяных плеч большая плотина перегораживала заводь от берега до берега… Посреди потока, в мерцающих объятиях плотины, стоял на якоре маленький остров, плотно окаймлённый ивами, серебристыми берёзами и ольхой».",
+        "en": "‘A wide half-circle of foam and glinting lights and shining shoulders of green water, the great weir closed the backwater from bank to bank… In midmost of the stream, embraced in the weir’s shimmering arm-spread, a small island lay anchored, fringed close with willow and silver birch and alder.’"
+      },
+      "cite": {
+        "ru": "Гл. 7, пер. для приложения",
+        "en": "Ch. 7"
+      },
+      "note": {
+        "ru": "Всю летнюю ночь Крот и Крыс искали на лодке пропавшего сына Выдры, малыша Толстяка, и на рассвете нашли его здесь – он мирно спал. Тише: на этом острове слышна свирель.",
+        "en": "All through the summer night Mole and Rat rowed about looking for Otter's lost little son, Portly, and at dawn they found him here, peacefully asleep. Hush: on this island you can hear the pipes."
+      },
+      "image": "img/07.webp",
+      "pt": 14
+    },
+    {
+      "km": 26,
+      "title": {
+        "ru": "Канал и баржа",
+        "en": "The canal and the barge"
+      },
+      "text": {
+        "ru": "«Из-за поворота канала показалась одинокая лошадь, она брела, низко опустив голову, будто о чём-то тревожно думала. … С приятным плеском тихой воды у тупого носа баржа подплыла и поравнялась с ним…»",
+        "en": "‘Round a bend in the canal came plodding a solitary horse, stooping forward as if in anxious thought. … With a pleasant swirl of quiet water at its blunt bow the barge slid up alongside of him…’"
+      },
+      "cite": {
+        "ru": "Гл. 10, пер. для приложения",
+        "en": "Ch. 10"
+      },
+      "note": {
+        "ru": "Жаб бежал из тюрьмы, переодевшись прачкой, прокатился на паровозе и теперь пробирается домой. «Этот канал впадает в реку чуть выше Жабьего поместья», – сказала ему хозяйка баржи.",
+        "en": "Toad has escaped from prison dressed as a washerwoman, ridden on a steam engine, and is now making his way home. “This canal joins the river some miles further on, a little above Toad Hall,” the barge-woman told him."
+      },
+      "image": "img/08.webp",
+      "pt": 16
+    },
+    {
+      "km": 30,
+      "title": {
+        "ru": "Жабье поместье",
+        "en": "Toad Hall"
+      },
+      "text": {
+        "ru": "«Обогнув излучину, они увидели красивый величавый старый дом из потемневшего от времени красного кирпича, и ухоженные лужайки спускались от него к самой воде».",
+        "en": "‘Rounding a bend in the river, they came in sight of a handsome, dignified old house of mellowed red brick, with well-kept lawns reaching down to the water’s edge.’"
+      },
+      "cite": {
+        "ru": "Гл. 1, пер. для приложения",
+        "en": "Ch. 1"
+      },
+      "note": {
+        "ru": "Пока Жаба не было, поместье захватили ласки и горностаи. Барсук, Крыс, Крот и Жаб пробрались внутрь подземным ходом и вернули дом. Жаб обещал стать совсем другим Жабом – и почти сдержал слово.",
+        "en": "While Toad was away, the weasels and stoats took over the Hall. Badger, Rat, Mole and Toad crept in by the underground passage and won it back. Toad promised to be a very different Toad – and almost kept his word."
+      },
+      "image": "img/09.webp",
+      "pt": 19
+    }
+  ]
+}

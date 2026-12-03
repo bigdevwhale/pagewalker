@@ -1,0 +1,204 @@
+{
+  "format": 1,
+  "id": "heidi",
+  "kind": "novel",
+  "title": {
+    "ru": "Хайди",
+    "en": "Heidi"
+  },
+  "author": {
+    "ru": "Йоханна Спири, глава I–III",
+    "en": "Johanna Spyri, chapters I–III"
+  },
+  "about": {
+    "ru": "Пятилетнюю Хайди тётя Дета ведёт из Майенфельда в горы, к деду, которого все зовут Альм-Дядей. По дороге девочка скидывает лишнюю одежду и убегает с козами пастушка Петера, а на следующий вечер видит, как «горят» горы. Путь настоящий: от вокзала Майенфельда до Хайдидорфа около двух километров, оттуда до Хайдиальпа ещё 4,4 км и 450 метров подъёма. Цитаты – в переводе для приложения.",
+    "en": "Five-year-old Heidi is taken by her aunt Dete from Maienfeld up the mountain to her grandfather, whom everyone calls Alm-Uncle. On the way she throws off her extra clothes and runs off with Peter's goats, and the next evening she sees the mountains “on fire”. The path is real: about two kilometres from Maienfeld station to Heididorf, then 4.4 km and 450 metres of climbing to the Heidialp."
+  },
+  "license": "public-domain",
+  "source": "https://www.gutenberg.org/ebooks/1448",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 6.5,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Хайди",
+    "en": "Heidi"
+  },
+  "hero_days": 1,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.3, 0.88],
+      [0.38, 0.83],
+      [0.47, 0.79],
+      [0.56, 0.74],
+      [0.62, 0.67],
+      [0.6, 0.6],
+      [0.53, 0.54],
+      [0.47, 0.48],
+      [0.46, 0.41],
+      [0.52, 0.35],
+      [0.6, 0.3],
+      [0.65, 0.24],
+      [0.6, 0.18],
+      [0.52, 0.13]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Майенфельд",
+        "en": "Maienfeld"
+      },
+      "text": {
+        "ru": "«От старого, привольно раскинувшегося селения Майенфельд тропинка вьётся по зелёным тенистым лугам к подножию гор, которые с этой стороны сурово глядят со своей высоты в долину».",
+        "en": "‘From the old and pleasantly situated village of Mayenfeld, a footpath winds through green and shady meadows to the foot of the mountains, which on this side look down from their stern and lofty heights upon the valley below.’"
+      },
+      "cite": {
+        "ru": "Гл. I, пер. для приложения",
+        "en": "Ch. I"
+      },
+      "note": {
+        "ru": "Майенфельд – настоящий городок в швейцарском кантоне Граубюнден. От вокзала дорога идёт мимо замка через старые улочки, где у фонтанов можно набрать питьевой воды.",
+        "en": "Maienfeld is a real little town in the Swiss canton of Graubünden. From the station the way passes the castle and runs through old lanes, where the fountains give drinking water."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 1,
+      "title": {
+        "ru": "Виноградники",
+        "en": "The vineyards"
+      },
+      "text": {
+        "ru": "«Ясным солнечным июньским утром по узкой горной тропинке поднимались двое: высокая крепкая девушка и девочка, которую она вела за руку. … Несмотря на жаркое июньское солнце, девочка была одета так, будто собралась в лютый мороз».",
+        "en": "‘On a clear sunny morning in June two figures might be seen climbing the narrow mountain path; one, a tall strong-looking girl, the other a child whom she was leading by the hand… in spite of the hot June sun the child was clothed as if to keep off the bitterest frost.’"
+      },
+      "cite": {
+        "ru": "Гл. I, пер. для приложения",
+        "en": "Ch. I"
+      },
+      "note": {
+        "ru": "На Хайди было два платья, одно поверх другого, и толстый красный платок: так тёте Дете было проще нести вещи. Сегодня между городком и деревней Рофельс по обе стороны дороги тянутся виноградники.",
+        "en": "Heidi wore two frocks, one over the other, and a thick red shawl: that way Aunt Dete had less to carry. Today vineyards line the road between the town and the village of Rofels."
+      },
+      "image": "img/02.webp",
+      "day": 0,
+      "pt": 2
+    },
+    {
+      "km": 2,
+      "title": {
+        "ru": "Дёрфли",
+        "en": "Dörfli"
+      },
+      "text": {
+        "ru": "«Они ушли из долины уже на добрый час ходьбы, когда добрались до деревушки Дёрфли, что лежит на полпути в гору. … – Устала, Хайди? – спросила её спутница. – Нет, мне жарко, – ответила девочка».",
+        "en": "‘The two must have left the valley a good hour’s walk behind them, when they came to the hamlet known as Dorfli, which is situated half-way up the mountain. … “Are you tired, Heidi?” asked her companion. “No, I am hot,” answered the child.’"
+      },
+      "cite": {
+        "ru": "Гл. I, пер. для приложения",
+        "en": "Ch. I"
+      },
+      "note": {
+        "ru": "Над Рофельсом теперь стоит Хайдидорф – «деревня Хайди». В Доме Хайди музей, рядом держат коз, а в деревенской школе можно посмотреть, как учились дети в те времена.",
+        "en": "Above Rofels now stands Heididorf, “Heidi's village”. Heidi House is a museum, goats are kept close by, and the village school shows how children learned in Heidi's day."
+      },
+      "image": "img/03.webp",
+      "day": 0,
+      "pt": 4
+    },
+    {
+      "km": 3,
+      "title": {
+        "ru": "Козы Петера",
+        "en": "Peter's goats"
+      },
+      "text": {
+        "ru": "«…она встала, размотала жаркий красный платок, отбросила его и принялась расстёгивать платье. … И вот девочка стояла в одной лёгкой рубашонке с короткими рукавами и радостно раскидывала голые ручки».",
+        "en": "‘…she rose, unwound the hot red shawl and threw it away, and then proceeded to undo her frock. … and now the child stood up, clad only in her light short-sleeved under garment, stretching out her little bare arms with glee.’"
+      },
+      "cite": {
+        "ru": "Гл. I, пер. для приложения",
+        "en": "Ch. I"
+      },
+      "note": {
+        "ru": "Хайди убежала с одиннадцатилетним пастушком Петером и его козами, а одежду аккуратно сложила кучкой в траве. От Хайдидорфа начинается подъём к Хайдиальпу: первые метры круче, дальше дорога идёт ровно, а по пути есть места для отдыха и кострища.",
+        "en": "Heidi ran off with Peter, the eleven-year-old goatherd, and his goats, leaving her clothes in a tidy heap in the grass. From Heididorf the climb to the Heidialp begins: the first stretch is steeper, then the path rises evenly, with resting places and fire pits along the way."
+      },
+      "image": "img/04.webp",
+      "day": 0,
+      "pt": 6
+    },
+    {
+      "km": 4.5,
+      "title": {
+        "ru": "Подъём",
+        "en": "The climb"
+      },
+      "text": {
+        "ru": "«Петер шёл за ней босиком, обхватив узелок левой рукой и размахивая пастушьим посохом в правой, а Хайди и козы весело скакали рядом. Карабкались они больше трёх четвертей часа и наконец вышли на самый верх Альма».",
+        "en": "‘Peter… followed after her on his bare feet, with his left arm round the bundle and the right swinging his goatherd’s stick, while Heidi and the goats went skipping and jumping joyfully beside him. After a climb of more than three-quarters of an hour they reached the top of the Alm mountain.’"
+      },
+      "cite": {
+        "ru": "Гл. I, пер. для приложения",
+        "en": "Ch. I"
+      },
+      "note": {
+        "ru": "От вокзала Майенфельда (около 500 метров над морем) до Хайдиальпа (1110 метров) тропа набирает больше шестисот метров. Не спешите и шагайте, как Хайди, – вприпрыжку.",
+        "en": "From Maienfeld station (about 500 metres above the sea) to the Heidialp (1,110 metres) the path climbs more than six hundred metres. Don't hurry – skip along like Heidi."
+      },
+      "image": "img/05.webp",
+      "day": 0,
+      "pt": 9
+    },
+    {
+      "km": 6.2,
+      "title": {
+        "ru": "Хижина деда",
+        "en": "Grandfather's hut"
+      },
+      "text": {
+        "ru": "«Хижина дяди стояла на выступе скалы – открытая всем ветрам, зато и каждому солнечному лучу, и оттуда видна была вся долина внизу. За хижиной росли три старые ели с длинными густыми ветвями. … Хайди поднялась первой. Она подошла прямо к старику, протянула руку и сказала: – Добрый вечер, дедушка!»",
+        "en": "‘Uncle’s hut stood on a projection of the rock, exposed indeed to the winds, but where every ray of sun could rest upon it, and a full view could be had of the valley beneath. Behind the hut stood three old fir trees, with long, thick, unlopped branches. … Heidi was at the top first. She went straight up to the old man, put out her hand, and said, “Good-evening, Grandfather.”’"
+      },
+      "cite": {
+        "ru": "Гл. I, пер. для приложения",
+        "en": "Ch. I"
+      },
+      "note": {
+        "ru": "В первую ночь Хайди спала на сеновале, в душистом сене, и в круглое окошко видела всю долину. Хижина на Хайдиальпе (её ещё зовут Оксенберг) жилая и сегодня: летом там живёт пастух, смотрит за коровами и кормит путников местной едой.",
+        "en": "On her first night Heidi slept in the hayloft, on sweet-smelling hay, and through the round window she could see right down the valley. The hut on the Heidialp (also called Ochsenberg) is lived in today: a herder looks after the cattle there and serves walkers local food."
+      },
+      "image": "img/06.webp",
+      "day": 0,
+      "pt": 11
+    },
+    {
+      "km": 6.5,
+      "title": {
+        "ru": "Горы горят",
+        "en": "The mountains on fire"
+      },
+      "text": {
+        "ru": "«Вдруг она вскочила: – Петер! Петер! Всё горит! Горят все скалы, и большая снежная гора, и небо! … – Так всегда бывает, – невозмутимо сказал Петер, продолжая строгать свою палку, – только это не настоящий огонь».",
+        "en": "‘All at once she sprang to her feet, “Peter! Peter! everything is on fire! All the rocks are burning, and the great snow mountain and the sky!” … “It is always like that,” said Peter composedly, continuing to peel his stick; “but it is not really fire.”’"
+      },
+      "cite": {
+        "ru": "Гл. III, пер. для приложения",
+        "en": "Ch. III"
+      },
+      "note": {
+        "ru": "Это альпийское зарево: на закате снег и скалы ненадолго становятся розовыми и алыми. Назад – той же тропой; туда и обратно от вокзала выходит около 12 километров.",
+        "en": "This is the alpenglow: at sunset snow and rocks turn pink and crimson for a little while. Back down the same way; there and back from the station is about 12 kilometres."
+      },
+      "image": "img/07.webp",
+      "day": 1,
+      "pt": 13
+    }
+  ]
+}

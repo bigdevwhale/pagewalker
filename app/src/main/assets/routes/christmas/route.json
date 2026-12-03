@@ -1,0 +1,365 @@
+{
+  "format": 1,
+  "id": "christmas",
+  "kind": "legend",
+  "title": {
+    "ru": "Ночь перед Рождеством",
+    "en": "Christmas Eve"
+  },
+  "author": {
+    "ru": "Николай Гоголь, «Вечера на хуторе близ Диканьки»",
+    "en": "Nikolai Gogol, Evenings on a Farm near Dikanka"
+  },
+  "about": {
+    "ru": "Красавица Оксана обещает выйти за кузнеца Вакулу, если он достанет ей черевички, какие носит сама царица. Вакула седлает чёрта, за одну ночь летит из Диканьки в Петербург, попадает во дворец и к первым петухам возвращается домой. Чёрт летит напрямик: от Диканьки до Петербурга по прямой около 1156 километров, туда и обратно – больше 2300.",
+    "en": "The village beauty Oksana promises to marry Vakula the blacksmith if he brings her slippers like the ones the Tsaritsa herself wears. Vakula rides the devil from Dikanka to St Petersburg in a single night, gets into the palace and is home again by cockcrow. The devil flies straight: Dikanka to Petersburg is about 1,156 kilometres as the crow flies, over 2,300 there and back. English quotes are from George Tolstoy's translation of 1860."
+  },
+  "license": "public-domain",
+  "source": "https://ru.wikisource.org/wiki/Ночь_перед_Рождеством_(Гоголь)",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 2313,
+    "basis": "text"
+  },
+  "hero": {
+    "ru": "Кузнец Вакула",
+    "en": "Vakula the smith"
+  },
+  "hero_days": 0.5,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [
+        0.42,
+        0.86
+      ],
+      [
+        0.37,
+        0.82
+      ],
+      [
+        0.32,
+        0.76
+      ],
+      [
+        0.27,
+        0.68
+      ],
+      [
+        0.24,
+        0.6
+      ],
+      [
+        0.23,
+        0.52
+      ],
+      [
+        0.25,
+        0.44
+      ],
+      [
+        0.28,
+        0.36
+      ],
+      [
+        0.33,
+        0.28
+      ],
+      [
+        0.39,
+        0.21
+      ],
+      [
+        0.46,
+        0.15
+      ],
+      [
+        0.51,
+        0.12
+      ],
+      [
+        0.56,
+        0.115
+      ],
+      [
+        0.61,
+        0.13
+      ],
+      [
+        0.66,
+        0.19
+      ],
+      [
+        0.71,
+        0.27
+      ],
+      [
+        0.74,
+        0.36
+      ],
+      [
+        0.76,
+        0.45
+      ],
+      [
+        0.75,
+        0.55
+      ],
+      [
+        0.72,
+        0.64
+      ],
+      [
+        0.66,
+        0.73
+      ],
+      [
+        0.59,
+        0.8
+      ],
+      [
+        0.53,
+        0.85
+      ],
+      [
+        0.48,
+        0.88
+      ]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Диканька",
+        "en": "Dikanka"
+      },
+      "text": {
+        "ru": "«– Да! – продолжала гордо красавица. – Будьте все вы свидетельницы, если кузнец Вакула принесет те самые черевики, которые носит царица, то, вот мое слово, что выйду тот же час за него замуж».",
+        "en": "‘“Yes!” haughtily continued the beauty, “I call all of you to witness, that if the blacksmith Vakoola brings me the very boots which the Czarina wears, I pledge him my word instantly to marry him.”’"
+      },
+      "note": {
+        "ru": "Диканька – настоящее село под Полтавой. Гоголь вырос в Полтавской губернии и напечатал «Вечера на хуторе близ Диканьки» в 1831–1832 годах.",
+        "en": "Dikanka is a real village near Poltava. Gogol grew up in the Poltava province and published Evenings on a Farm near Dikanka in 1831–1832."
+      },
+      "cite": {
+        "ru": "«Вечера на хуторе близ Диканьки»",
+        "en": "tr. George Tolstoy, 1860"
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 1,
+      "title": {
+        "ru": "Хата Пацюка",
+        "en": "Patsyuk's hut"
+      },
+      "text": {
+        "ru": "«– А, вот каким голосом запел, немец проклятый! Теперь я знаю, что делать. Вези меня сей же час на себе! слышишь, неси как птица!»",
+        "en": "‘“Ah! that is the strain thou singest now, cursed German that thou art! I know now what to do! Take me a ride on thy back directly, and harkee! a pretty ride must I have!”’"
+      },
+      "note": {
+        "ru": "Чёрт выскочил из мешка и хотел купить душу кузнеца, но Вакула поймал его за хвост и перекрестил. Было около девяти вечера.",
+        "en": "The devil jumped out of the sack and tried to buy the smith's soul, but Vakula caught him by the tail and made the sign of the cross. It was about nine in the evening."
+      },
+      "cite": {
+        "ru": "«Вечера на хуторе близ Диканьки»",
+        "en": "tr. George Tolstoy, 1860"
+      },
+      "image": "img/02.webp",
+      "pt": 1
+    },
+    {
+      "km": 250,
+      "title": {
+        "ru": "Под самым месяцем",
+        "en": "Under the moon"
+      },
+      "text": {
+        "ru": "«Сначала страшно показалось Вакуле, когда поднялся он от земли на такую высоту, что ничего уже не мог видеть внизу, и пролетел, как муха, под самым месяцем так, что если бы не наклонился немного, то зацепил бы его шапкою».",
+        "en": "‘At first, Vakoola could not help feeling afraid at rising to such a height, that he could distinguish nothing upon the earth, and at coming so near the moon, that if he had not bent down, he would certainly have touched it with his cap.’"
+      },
+      "note": {
+        "ru": "Тот самый месяц, который чёрт в начале повести украл с неба и спрятал в карман. Месяц выбрался через трубу Солохиной хаты и вернулся на небо.",
+        "en": "This is the very moon the devil stole from the sky at the start of the story and hid in his pocket. It escaped up the chimney of Solokha's hut and went back to the sky."
+      },
+      "cite": {
+        "ru": "«Вечера на хуторе близ Диканьки»",
+        "en": "tr. George Tolstoy, 1860"
+      },
+      "image": "img/03.webp",
+      "pt": 4
+    },
+    {
+      "km": 650,
+      "title": {
+        "ru": "В серебряном тумане",
+        "en": "In the silver mist"
+      },
+      "text": {
+        "ru": "«Все было светло в вышине. Воздух, в легком серебряном тумане, был прозрачен. Все было видно, и даже можно было заметить, как вихрем пронесся мимо их, сидя в горшке, колдун; как звезды, собравшись в кучу, играли в жмурки…»",
+        "en": "‘All was bright in the sky. A light silvery mist covered the transparent air. Everything was distinctly visible; and the blacksmith even noticed how a wizard flew past him, sitting in a pot; how some stars, gathered in a group, played at blind man's buff…’"
+      },
+      "note": {
+        "ru": "Где-то внизу – заснеженные леса, Десна и верхний Днепр. Гоголь не называет мест: чёрт летит так высоко, что внизу ничего не видно.",
+        "en": "Somewhere below are snowy forests, the Desna and the upper Dnieper. Gogol names no places: the devil flies so high that nothing below can be seen."
+      },
+      "cite": {
+        "ru": "«Вечера на хуторе близ Диканьки»",
+        "en": "tr. George Tolstoy, 1860"
+      },
+      "image": "img/04.webp",
+      "pt": 7
+    },
+    {
+      "km": 1156,
+      "title": {
+        "ru": "Петербург в огнях",
+        "en": "Petersburg ablaze"
+      },
+      "text": {
+        "ru": "«…кузнец все летел, и вдруг заблестел перед ним Петербург весь в огне. (Тогда была по какому-то случаю иллюминация.) Черт, перелетев через шлахбаум, оборотился в коня, и кузнец увидел себя на лихом бегуне середи улицы».",
+        "en": "‘The blacksmith went on flying, and suddenly he saw Petersburgh all in a blaze. (There must have been an illumination that day.) Flying past the town gate, the devil changed into a horse, and the blacksmith saw himself riding a high stepping steed, in the middle of the street.’"
+      },
+      "note": {
+        "ru": "От Диканьки до Петербурга по прямой около 1156 километров.",
+        "en": "From Dikanka to Petersburg is about 1,156 kilometres in a straight line."
+      },
+      "cite": {
+        "ru": "«Вечера на хуторе близ Диканьки»",
+        "en": "tr. George Tolstoy, 1860"
+      },
+      "image": "img/05.webp",
+      "pt": 10
+    },
+    {
+      "km": 1159,
+      "title": {
+        "ru": "Улицы столицы",
+        "en": "The capital's streets"
+      },
+      "text": {
+        "ru": "«Боже мой! стук, гром, блеск; по обеим сторонам громоздятся четырехэтажные стены; копыт коня, звук колеса отзывались громом и отдавались с четырех сторон; домы росли, и будто подымались из земли, на каждом шагу; мосты дрожали; кареты летали…»",
+        "en": "‘“Good Heavens! What a noise, what a clatter, what a blaze!” On either side rose houses, several stories high; from every quarter the clatter of horses' hoofs, and of wheels, arose like thunder; at every step arose tall houses, as if starting from beneath the ground; bridges quivered under flying carriages…’"
+      },
+      "note": {
+        "ru": "Чёрт залез к Вакуле в карман и привёл его к запорожцам, которые осенью проезжали через Диканьку, а теперь ехали к царице с бумагами из Сечи.",
+        "en": "The devil crept into Vakula's pocket and led him to the Zaporozhian Cossacks who had passed through Dikanka in the autumn and were now in the capital with petitions for the Tsaritsa."
+      },
+      "cite": {
+        "ru": "«Вечера на хуторе близ Диканьки»",
+        "en": "tr. George Tolstoy, 1860"
+      },
+      "image": "img/06.webp",
+      "pt": 11
+    },
+    {
+      "km": 1162,
+      "title": {
+        "ru": "Дворцовая лестница",
+        "en": "The palace staircase"
+      },
+      "text": {
+        "ru": "«„Что за лестница! – шептал про себя кузнец, – жаль ногами топтать. Экие украшения! вот говорят: лгут сказки! кой черт лгут! Боже ты мой, что за перила! какая работа! тут одного железа рублей на пятьдесят пошло!“»",
+        "en": "‘“What a staircase!” thought the blacksmith; “it is a pity to walk upon it. What ornaments! And they say that fairy-tales are so many lies; they are plain truth! My heavens! what a balustrade! what workmanship! The iron alone must have cost not less than some fifty roubles!”’"
+      },
+      "note": {
+        "ru": "Вакула пришёл во дворец вместе с запорожцами, переодетый в зелёный запорожский жупан. Царицей была Екатерина II, рядом стоял Потёмкин.",
+        "en": "Vakula went into the palace with the Cossacks, dressed in a green Zaporozhian coat. The Tsaritsa was Catherine the Great, with Potemkin beside her."
+      },
+      "cite": {
+        "ru": "«Вечера на хуторе близ Диканьки»",
+        "en": "tr. George Tolstoy, 1860"
+      },
+      "image": "img/07.webp",
+      "pt": 12
+    },
+    {
+      "km": 1162.5,
+      "title": {
+        "ru": "Черевички царицы",
+        "en": "The Tsaritsa's slippers"
+      },
+      "text": {
+        "ru": "«В это время кузнецу принесли башмаки. „Боже ты мой, что за украшение! – вскрикнул он радостно, ухватив башмаки. – …какие ж должны быть самые ножки? думаю, по малой мере из чистого сахара“».",
+        "en": "‘At this moment the shoes were brought to the blacksmith. “Gracious Lord! what ornaments!” cried he, overpowered with joy, grasping the shoes… “what, then, must thy feet be like? – whiter than sugar, at the least, I should think!”’"
+      },
+      "note": {
+        "ru": "Царица засмеялась простодушию кузнеца и велела принести ему самые дорогие башмаки, с золотом. А Вакула шепнул чёрту: «Выноси меня отсюда скорее!»",
+        "en": "The Tsaritsa laughed at the smith's simplicity and had her richest gold-embroidered shoes brought for him. Then Vakula whispered to the devil to carry him out of there at once."
+      },
+      "cite": {
+        "ru": "«Вечера на хуторе близ Диканьки»",
+        "en": "tr. George Tolstoy, 1860"
+      },
+      "image": "img/08.webp",
+      "pt": 13
+    },
+    {
+      "km": 1740,
+      "title": {
+        "ru": "Назад, в Диканьку",
+        "en": "Back to Dikanka"
+      },
+      "text": {
+        "ru": "«Еще быстрее в остальное время ночи несся черт с кузнецом назад».",
+        "en": "‘The devil, with the blacksmith on his back, had flown with still greater speed during the remainder of the night.’"
+      },
+      "note": {
+        "ru": "А в Диканьке тем временем бабы спорили, утонул кузнец в проруби или повесился, и Оксана всю ночь не могла заснуть, жалея о своих капризах.",
+        "en": "Meanwhile in Dikanka the women argued over whether the smith had drowned in an ice-hole or hanged himself, and Oksana lay awake all night, sorry for her whims."
+      },
+      "cite": {
+        "ru": "«Вечера на хуторе близ Диканьки»",
+        "en": "tr. George Tolstoy, 1860"
+      },
+      "image": "img/09.webp",
+      "pt": 17
+    },
+    {
+      "km": 2312,
+      "title": {
+        "ru": "Первые петухи",
+        "en": "Cockcrow"
+      },
+      "text": {
+        "ru": "«И мигом очутился Вакула около своей хаты. В это время пропел петух. „Куда? – закричал он, ухватя за хвост хотевшего убежать черта, – постой, приятель, еще не все: я еще не поблагодарил тебя“».",
+        "en": "‘Vakoola soon reached his cottage. At the very moment he heard the crow of a cock. “Whither away?” cried he, seeing the devil in the act of sneaking off; and he caught him by his tail. “Wait a bit my dear fellow; I have not done with thee; thou must get thy reward!”’"
+      },
+      "note": {
+        "ru": "Вакула отвесил чёрту три удара хворостиной, зарылся в сено и проспал до обеда – и заутреню, и обедню.",
+        "en": "Vakula gave the devil three strokes with a switch, buried himself in the hay and slept till noon, missing both matins and mass."
+      },
+      "cite": {
+        "ru": "«Вечера на хуторе близ Диканьки»",
+        "en": "tr. George Tolstoy, 1860"
+      },
+      "image": "img/10.webp",
+      "day": 0.4,
+      "pt": 22
+    },
+    {
+      "km": 2313,
+      "title": {
+        "ru": "Оксана",
+        "en": "Oksana"
+      },
+      "text": {
+        "ru": "«– Погляди, какие я тебе принес черевики! – сказал Вакула, – те самые, которые носит царица. – Нет! нет! мне не нужно черевиков! – говорила она, махая руками и не сводя с него очей, – я и без черевиков…»",
+        "en": "‘“Look at the boots I have brought thee!” said Vakoola; “they are the very boots which the Czarina wears.” “No, no, I do not want the boots!” said Oxana, and she waved her hands, never taking her eyes off him; “it will do without the boots.”’"
+      },
+      "note": {
+        "ru": "Чуб велел присылать сватов. А потом Вакула намалевал в диканьской церкви чёрта в аду – такого гадкого, что все плевали, проходя мимо.",
+        "en": "Chub told him to send the matchmakers. Later Vakula painted a devil in hell on the wall of the Dikanka church, so ugly that everyone spat as they passed it."
+      },
+      "cite": {
+        "ru": "«Вечера на хуторе близ Диканьки»",
+        "en": "tr. George Tolstoy, 1860"
+      },
+      "image": "img/11.webp",
+      "pt": 23
+    }
+  ]
+}

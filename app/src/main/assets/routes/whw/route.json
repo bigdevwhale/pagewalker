@@ -1,0 +1,270 @@
+{
+  "format": 1,
+  "id": "whw",
+  "kind": "guide",
+  "title": {
+    "ru": "Вест-Хайленд-уэй",
+    "en": "The West Highland Way"
+  },
+  "author": {
+    "ru": "Шотландия, от Милнгави до Форт-Уильяма",
+    "en": "Scotland, Milngavie to Fort William"
+  },
+  "about": {
+    "ru": "Самая известная пешая тропа Шотландии: 154 километра от пригорода Глазго до подножия Бен-Невиса. Вдоль озера Лох-Ломонд, через пустошь Раннох-Мур и по Чёртовой лестнице. Обычно её проходят за семь дней.",
+    "en": "Scotland's best-known long walk: 154 kilometres from the edge of Glasgow to the foot of Ben Nevis. Along Loch Lomond, across Rannoch Moor and up the Devil's Staircase. Most walkers take seven days."
+  },
+  "license": "own",
+  "source": "https://www.westhighlandway.org",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 154,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Обычный путник",
+    "en": "A typical walker"
+  },
+  "hero_days": 7,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.5, 0.94],
+      [0.48, 0.89],
+      [0.46, 0.83],
+      [0.58, 0.8],
+      [0.68, 0.75],
+      [0.76, 0.71],
+      [0.68, 0.66],
+      [0.58, 0.6],
+      [0.52, 0.54],
+      [0.46, 0.47],
+      [0.47, 0.42],
+      [0.52, 0.385],
+      [0.55, 0.32],
+      [0.58, 0.265],
+      [0.64, 0.23],
+      [0.66, 0.2],
+      [0.55, 0.21],
+      [0.44, 0.22],
+      [0.4, 0.18],
+      [0.41, 0.135],
+      [0.5, 0.11],
+      [0.58, 0.1]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Милнгави",
+        "en": "Milngavie"
+      },
+      "text": {
+        "ru": "Тропа начинается у гранитного обелиска на главной улице городка. Отсюда до Форт-Уильяма – 96 миль. Первые километры идут вдоль ручья, через тихий лес Магдок.",
+        "en": "The Way starts at a granite obelisk on the town's main street: 96 miles to Fort William. The first miles follow a burn through the quiet Mugdock Wood."
+      },
+      "note": {
+        "ru": "Тропу открыли в 1980 году. Это первая официальная дальняя тропа Шотландии.",
+        "en": "The Way opened in 1980 as Scotland's first official long-distance route."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 19,
+      "title": {
+        "ru": "Драймен",
+        "en": "Drymen"
+      },
+      "text": {
+        "ru": "Холмистые фермерские поля, каменные ограды без раствора, овцы. Тропа идёт по старой железнодорожной насыпи, а впереди уже видны горы. Деревня Драймен – обычный ночлег после первого дня.",
+        "en": "Rolling farmland, drystone dykes and sheep. The Way follows an old railway line, with the hills showing ahead. The village of Drymen is the usual first night."
+      },
+      "note": {
+        "ru": "В пабе «Клачан» в Драймене наливают с 1734 года – говорят, это старейший паб Шотландии.",
+        "en": "The Clachan in Drymen has served since 1734 – said to be the oldest pub in Scotland."
+      },
+      "image": "img/02.webp",
+      "day": 1,
+      "pt": 2
+    },
+    {
+      "km": 31,
+      "title": {
+        "ru": "Коник-Хилл",
+        "en": "Conic Hill"
+      },
+      "text": {
+        "ru": "Первый настоящий подъём. С гребня открывается Лох-Ломонд с лесистыми островами, вытянутыми в линию: по этому холму проходит разлом между Лоулендом и Хайлендом.",
+        "en": "The first real climb. From the ridge Loch Lomond opens out, its wooded islands strung in a line: the Highland Boundary Fault runs right through this hill."
+      },
+      "note": {
+        "ru": "Ниже, в Балмахе, начинается берег озера.",
+        "en": "Below, at Balmaha, the loch shore begins."
+      },
+      "image": "img/03.webp",
+      "pt": 5
+    },
+    {
+      "km": 42,
+      "title": {
+        "ru": "Роуарденнан",
+        "en": "Rowardennan"
+      },
+      "text": {
+        "ru": "Дубы спускаются к самой воде, у пристани белеет гостиница. Над ней поднимается Бен-Ломонд – самая южная гора выше 3000 футов в Шотландии.",
+        "en": "Oaks run down to the water and a white hotel stands by the jetty. Above it rises Ben Lomond, the most southerly Munro in Scotland."
+      },
+      "note": {
+        "ru": "Горы выше 3000 футов (914 м) шотландцы называют «манро». Их 282.",
+        "en": "Scots call hills over 3,000 feet (914 m) Munros. There are 282 of them."
+      },
+      "image": "img/04.webp",
+      "day": 2,
+      "pt": 7
+    },
+    {
+      "km": 53,
+      "title": {
+        "ru": "Инверснейд",
+        "en": "Inversnaid"
+      },
+      "text": {
+        "ru": "Водопад падает между камней прямо в озеро. Поэт Джерард Мэнли Хопкинс написал здесь в 1881 году: «Что станет с миром, если лишить его сырости и дикости? Пусть они останутся, пусть останутся – дикость и сырость; да здравствуют сорные травы и глушь!»",
+        "en": "A waterfall drops between the rocks straight into the loch. Gerard Manley Hopkins wrote here in 1881: “What would the world be, once bereft / Of wet and of wildness? Let them be left, / O let them be left, wildness and wet; / Long live the weeds and the wilderness yet.”"
+      },
+      "note": {
+        "ru": "Дальше по берегу – пещера, где, по преданию, прятался Роб Рой.",
+        "en": "Further along the shore is the cave where Rob Roy is said to have hidden."
+      },
+      "image": "img/05.webp",
+      "pt": 9
+    },
+    {
+      "km": 63,
+      "title": {
+        "ru": "Инверарнан",
+        "en": "Inverarnan"
+      },
+      "text": {
+        "ru": "Каменистая тропа вдоль северного конца озера – самый медленный участок пути. В конце ждёт старый постоялый двор погонщиков скота: в этой долине когда-то перегоняли стада на ярмарки.",
+        "en": "The rough path along the top of the loch is the slowest stretch of the Way. At the end stands the old Drovers Inn: cattle were once driven through this glen to the markets."
+      },
+      "note": {
+        "ru": "Постоялый двор «Дроверс-инн» стоит с 1705 года.",
+        "en": "The Drovers Inn has stood here since 1705."
+      },
+      "image": "img/06.webp",
+      "day": 3,
+      "pt": 11
+    },
+    {
+      "km": 82,
+      "title": {
+        "ru": "Тиндрум",
+        "en": "Tyndrum"
+      },
+      "text": {
+        "ru": "Долина становится шире, тропа идёт по старой военной дороге XVIII века. Тиндрум – маленькая деревня у железной дороги, где путники пополняют запасы.",
+        "en": "The glen widens and the Way joins the old eighteenth-century military road. Tyndrum is a small village on the railway where walkers stock up."
+      },
+      "note": {
+        "ru": "Военные дороги строили после восстаний якобитов, чтобы войска быстрее проходили в горы.",
+        "en": "The military roads were built after the Jacobite risings, to move troops into the Highlands."
+      },
+      "image": "img/07.webp",
+      "day": 4,
+      "pt": 12
+    },
+    {
+      "km": 93,
+      "title": {
+        "ru": "Бридж-оф-Орки",
+        "en": "Bridge of Orchy"
+      },
+      "text": {
+        "ru": "Каменный мост через порожистую речку, станция и гостиница у подножия голых гор. Отсюда начинается самый пустынный участок пути.",
+        "en": "A stone bridge over a rocky river, a station and a hotel at the foot of bare hills. The emptiest stretch of the Way begins here."
+      },
+      "note": {
+        "ru": "Мост построили в 1751 году для той же военной дороги.",
+        "en": "The bridge was built in 1751 for the same military road."
+      },
+      "image": "img/08.webp",
+      "pt": 13
+    },
+    {
+      "km": 103,
+      "title": {
+        "ru": "Раннох-Мур",
+        "en": "Rannoch Moor"
+      },
+      "text": {
+        "ru": "«Туман поднялся и растаял, и перед нами открылась земля, пустынная, как море; только куропатки и чибисы кричали над ней, а далеко на востоке, точками, двигалось стадо оленей». Р. Л. Стивенсон, «Похищенный».",
+        "en": "“The mist rose and died away, and showed us that country lying as waste as the sea; only the moorfowl and the pewees crying upon it, and far over to the east, a herd of deer, moving like dots.” R. L. Stevenson, Kidnapped."
+      },
+      "note": {
+        "ru": "Здесь, по книге, бежали от солдат Дэвид Бэлфур и Алан Брек. Пустошь занимает около 130 квадратных километров.",
+        "en": "In the book David Balfour and Alan Breck flee the redcoats across this moor. It covers some 50 square miles."
+      },
+      "image": "img/09.webp",
+      "pt": 15
+    },
+    {
+      "km": 111,
+      "title": {
+        "ru": "Кингсхаус и Глен-Ко",
+        "en": "Kingshouse and Glen Coe"
+      },
+      "text": {
+        "ru": "Одинокая гостиница у входа в Глен-Ко, вокруг бродят благородные олени. Отсюда тропа поднимается зигзагами по Чёртовой лестнице – это самая высокая точка пути, 548 метров.",
+        "en": "A lonely inn at the head of Glen Coe, with red deer wandering round it. From here the Way zigzags up the Devil's Staircase to its highest point, 548 metres."
+      },
+      "note": {
+        "ru": "Лестницу так прозвали солдаты, строившие военную дорогу.",
+        "en": "The soldiers who built the military road gave the Staircase its name."
+      },
+      "image": "img/10.webp",
+      "day": 5,
+      "pt": 17
+    },
+    {
+      "km": 125,
+      "image": "img/12.webp",
+      "title": {
+        "ru": "Кинлохливен",
+        "en": "Kinlochleven"
+      },
+      "text": {
+        "ru": "Долгий спуск к морскому заливу. Кинлохливен вырос вокруг алюминиевого завода: в 1907 году он стал одной из первых деревень в мире, где в каждом доме было электричество.",
+        "en": "A long descent to the sea loch. Kinlochleven grew round an aluminium smelter: in 1907 it was one of the first villages in the world with electricity in every house."
+      },
+      "note": {
+        "ru": "До Форт-Уильяма остаётся последний длинный день.",
+        "en": "One last long day to Fort William."
+      },
+      "day": 6,
+      "pt": 19
+    },
+    {
+      "km": 154,
+      "title": {
+        "ru": "Форт-Уильям",
+        "en": "Fort William"
+      },
+      "text": {
+        "ru": "Последние километры идут через лес по склону Глен-Невиса, под громадой Бен-Невиса – самой высокой горы Британии, 1345 метров. Тропа кончается на главной улице, у статуи уставшего путника.",
+        "en": "The last miles run through forest along Glen Nevis, under the bulk of Ben Nevis – Britain's highest mountain at 1,345 metres. The Way ends on the high street, by a statue of a footsore walker."
+      },
+      "note": {
+        "ru": "Многие, дойдя сюда, на следующий день поднимаются ещё и на Бен-Невис.",
+        "en": "Many walkers climb Ben Nevis the next day as well."
+      },
+      "image": "img/11.webp",
+      "day": 7,
+      "pt": 21
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "format": 1,
+  "id": "basho",
+  "kind": "chronicle",
+  "title": {
+    "ru": "По тропинкам Севера",
+    "en": "The Narrow Road to the Deep North"
+  },
+  "author": {
+    "ru": "Мацуо Басё",
+    "en": "Matsuo Bashō"
+  },
+  "about": {
+    "ru": "Весной 1689 года поэт Мацуо Басё и его ученик Сора уходят пешком из Эдо на север – к старинным заставам и местам, воспетым поэтами. Через 140 дней Басё приходит в Огаки. Весь путь по традиции оценивают в 600 ри – около 2400 км с петлями; расстояния между остановками мы взяли по карте и соразмерили с этой цифрой. Проза и хокку в переводе для приложения.",
+    "en": "In the spring of 1689 the poet Matsuo Bashō and his pupil Sora set out on foot from Edo to the north – to old barrier gates and places sung by poets. After 140 days Bashō reaches Ōgaki. The whole walk is traditionally reckoned at 600 ri – about 2,400 km with its loops; we took the distances between stops from the map and scaled them to that figure."
+  },
+  "license": "public-domain",
+  "source": "https://ja.wikisource.org/wiki/おくのほそ道",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 2400,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Басё и Сора",
+    "en": "Bashō and Sora"
+  },
+  "hero_days": 140,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [
+        0.662,
+        0.834
+      ],
+      [
+        0.655,
+        0.725
+      ],
+      [
+        0.633,
+        0.611
+      ],
+      [
+        0.698,
+        0.586
+      ],
+      [
+        0.72,
+        0.532
+      ],
+      [
+        0.749,
+        0.403
+      ],
+      [
+        0.847,
+        0.275
+      ],
+      [
+        0.88,
+        0.262
+      ],
+      [
+        0.854,
+        0.146
+      ],
+      [
+        0.786,
+        0.206
+      ],
+      [
+        0.754,
+        0.287
+      ],
+      [
+        0.72,
+        0.196
+      ],
+      [
+        0.688,
+        0.206
+      ],
+      [
+        0.668,
+        0.162
+      ],
+      [
+        0.677,
+        0.1
+      ],
+      [
+        0.589,
+        0.31
+      ],
+      [
+        0.502,
+        0.449
+      ],
+      [
+        0.354,
+        0.565
+      ],
+      [
+        0.206,
+        0.651
+      ],
+      [
+        0.139,
+        0.755
+      ],
+      [
+        0.12,
+        0.84
+      ],
+      [
+        0.197,
+        0.9
+      ]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Эдо, Сэндзю",
+        "en": "Edo, Senju"
+      },
+      "text": {
+        "ru": "«Луны и дни – вечные странники, и сменяющие друг друга годы – тоже путники… В местечке Сэндзю мы сошли с лодки; мысль о трёх тысячах ри впереди стеснила грудь, и на перепутье этого призрачного мира я пролил слёзы разлуки. Уходит весна. / Плачут птицы, и у рыб / в глазах слёзы».",
+        "en": "‘The months and days are wayfarers of a hundred ages, and the years that come and go are travellers too… At a place called Senju we left the boat; the thought of three thousand ri ahead weighed on my heart, and at this crossroads of a dream-like world I shed tears of parting. Spring is leaving – / the birds cry, and in the eyes / of the fish are tears.’"
+      },
+      "note": {
+        "ru": "Басё продал свою хижину в Фукагаве и вышел в путь 27-го дня третьей луны 1689 года – по нашему календарю 16 мая. Друзья проводили его на лодке вверх по реке до Сэндзю. Сейчас это район Токио.",
+        "en": "Bashō sold his hut in Fukagawa and set out on the 27th day of the third moon of 1689 – 16 May by our calendar. Friends saw him off by boat up the river to Senju. Today it is a district of Tokyo."
+      },
+      "cite": {
+        "ru": "Пер. для приложения",
+        "en": "Translated for the app"
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 190,
+      "title": {
+        "ru": "Никко",
+        "en": "Nikkō"
+      },
+      "text": {
+        "ru": "«В первый день четвёртой луны мы поднялись поклониться святой горе… Как свято! / На юной зелёной листве / сияние солнца».",
+        "en": "‘On the first day of the fourth moon we climbed to pay our respects at the holy mountain… How holy! / On the green leaves, the young leaves, / the light of the sun.’"
+      },
+      "note": {
+        "ru": "Никко значит «солнечный свет», и хокку играет с этим именем. Здесь стоят святилище Тосё-гу и храмы, с 1999 года они под охраной ЮНЕСКО. Сора перед дорогой обрил голову и надел чёрную рясу; здесь, у горы Курокамияма – «Черноволосой», – он сложил об этом хокку.",
+        "en": "Nikkō means “sunlight”, and the haiku plays on the name. The Tōshō-gū shrine and the temples here have been a UNESCO World Heritage Site since 1999. Sora had shaved his head and put on a black robe before setting out; here, by Kurokamiyama – “Black-Hair Mountain” – he wrote a haiku about it."
+      },
+      "cite": {
+        "ru": "Пер. для приложения",
+        "en": "Translated for the app"
+      },
+      "image": "img/02.webp",
+      "day": 4,
+      "pt": 2
+    },
+    {
+      "km": 360,
+      "title": {
+        "ru": "Застава Сиракава",
+        "en": "The Shirakawa Barrier"
+      },
+      "text": {
+        "ru": "«Тревожные дни шли один за другим, но у заставы Сиракава душа странника наконец успокоилась… Белели цветы унохана, рядом цвёл шиповник, и казалось, будто идёшь сквозь снег».",
+        "en": "‘Uneasy days had piled up one upon another, but when we reached the Shirakawa Barrier my traveller's heart at last grew settled… The white of the deutzia, with wild roses blooming beside it, made it feel as if we were crossing through snow.’"
+      },
+      "note": {
+        "ru": "С древности Сиракава была воротами на дальний Север, Митиноку, и о ней писали многие поэты. Саму заставу разобрали задолго до Басё; сейчас на её месте небольшое святилище в лесу.",
+        "en": "Since ancient times Shirakawa was the gate to the Deep North, Michinoku, and many poets wrote of it. The barrier itself was gone long before Bashō; today a small shrine in the woods marks the place."
+      },
+      "cite": {
+        "ru": "Пер. для приложения",
+        "en": "Translated for the app"
+      },
+      "image": "img/03.webp",
+      "day": 23,
+      "pt": 4
+    },
+    {
+      "km": 600,
+      "title": {
+        "ru": "Мацусима",
+        "en": "Matsushima"
+      },
+      "text": {
+        "ru": "«Об этом говорили уже не раз, но Мацусима – прекраснейший вид в Японии… Островов не счесть: одни встают и указывают в небо, другие ползут по волнам… одни несут других на спине, другие держат в объятиях, словно ласкают детей и внуков».",
+        "en": "‘It has been said often enough, but Matsushima is the most beautiful view in all Japan… Islands beyond counting: some rise and point at the sky, some lie down and crawl upon the waves… some carry others on their backs, some hold them in their arms, as if caressing children and grandchildren.’"
+      },
+      "note": {
+        "ru": "Своего хокку о Мацусиме Басё в книге не оставил: «я сомкнул уста и хотел уснуть, но не мог». В заливе около 260 островков, поросших соснами; это один из трёх знаменитых видов Японии.",
+        "en": "Bashō left no haiku of his own about Matsushima in the book: “I closed my mouth and tried to sleep, but could not.” The bay holds some 260 pine-covered islets; it is one of the Three Views of Japan."
+      },
+      "cite": {
+        "ru": "Пер. для приложения",
+        "en": "Translated for the app"
+      },
+      "image": "img/04.webp",
+      "day": 41,
+      "pt": 6
+    },
+    {
+      "km": 730,
+      "title": {
+        "ru": "Хираидзуми",
+        "en": "Hiraizumi"
+      },
+      "text": {
+        "ru": "«Слава трёх поколений промелькнула, как один сон… „Страна разрушена, а горы и реки остались; весна пришла в крепость, и трава зеленеет“. Я подстелил шляпу и плакал, пока не ушло время. Летние травы – / вот всё, что осталось / от снов воинов».",
+        "en": "‘The glory of three generations passed like a single sleep… “The country is broken, the mountains and rivers remain; spring comes to the castle and the grass is green.” I spread my hat on the ground and wept until the hours had passed. Summer grasses – / all that is left / of warriors' dreams.’"
+      },
+      "note": {
+        "ru": "Здесь сто лет правил род Фудзивара, а в 1189 году погиб герой Ёсицунэ – ровно за пятьсот лет до прихода Басё. Строки в кавычках – из Ду Фу. Золотой зал храма Тюсон-дзи стоит и сейчас; Хираидзуми под охраной ЮНЕСКО.",
+        "en": "The Fujiwara ruled here for a hundred years, and the hero Yoshitsune died here in 1189 – exactly five hundred years before Bashō came. The quoted lines are Du Fu's. The Golden Hall of Chūson-ji still stands; Hiraizumi is a UNESCO site."
+      },
+      "cite": {
+        "ru": "Пер. для приложения",
+        "en": "Translated for the app"
+      },
+      "image": "img/05.webp",
+      "day": 45,
+      "pt": 8
+    },
+    {
+      "km": 940,
+      "title": {
+        "ru": "Ямадэра",
+        "en": "Yamadera"
+      },
+      "text": {
+        "ru": "«Скала громоздится на скалу, образуя гору; сосны и кипарисы стары, земля и камни поросли гладким мхом. Двери храмов на скалах закрыты, и не слышно ни звука… Тишина. / В камни впитывается / звон цикад».",
+        "en": "‘Crag piled on crag makes up the mountain; the pines and cypresses are old, earth and stones are aged and smooth with moss. The doors of the temples on the rocks were shut and not a sound was heard… Stillness – / seeping into the rocks, / the voice of the cicadas.’"
+      },
+      "note": {
+        "ru": "Храм Риссяку-дзи основал монах Эннин в IX веке. Басё свернул сюда из Обанадзавы, крюк в семь ри. К верхним храмам и сейчас ведут больше тысячи каменных ступеней.",
+        "en": "The Risshaku-ji temple was founded by the monk Ennin in the ninth century. Bashō made a detour of seven ri from Obanazawa to see it. Over a thousand stone steps still lead to the upper halls."
+      },
+      "cite": {
+        "ru": "Пер. для приложения",
+        "en": "Translated for the app"
+      },
+      "image": "img/06.webp",
+      "day": 59,
+      "pt": 10
+    },
+    {
+      "km": 990,
+      "title": {
+        "ru": "Река Могами",
+        "en": "The Mogami River"
+      },
+      "text": {
+        "ru": "«Река Могами берёт начало в Митиноку, верховья её у Ямагаты… Водопад Сираито падает в просветах зелёной листвы, на берегу стоит часовня Сэннин-до. Вода поднялась, и лодке было опасно. Собрав в себя / дожди пятой луны, / как быстра Могами!»",
+        "en": "‘The Mogami River rises in Michinoku; its upper waters are at Yamagata… The White Thread Falls drop through gaps in the green leaves, and the Sennin-dō hall stands on the bank. The water ran high and the boat was in danger. Gathering up / the rains of the fifth moon – / how swift the Mogami!’"
+      },
+      "note": {
+        "ru": "После реки Басё поднялся на три священные горы Дэва. На вершине Гассана, почти два километра над морем, он ночевал на подстилке из бамбуковых листьев. По Могами и сейчас ходят лодки.",
+        "en": "After the river Bashō climbed the three holy mountains of Dewa. On the summit of Gassan, almost two kilometres high, he slept on a bed of bamboo grass. Boats still go down the Mogami today."
+      },
+      "cite": {
+        "ru": "Пер. для приложения",
+        "en": "Translated for the app"
+      },
+      "image": "img/07.webp",
+      "day": 64,
+      "pt": 11
+    },
+    {
+      "km": 1240,
+      "title": {
+        "ru": "Кисаката",
+        "en": "Kisakata"
+      },
+      "text": {
+        "ru": "«Мацусима словно смеётся, Кисаката словно горюет. К одиночеству прибавилась печаль, и сама земля будто томит душу. Кисаката. / Под дождём, как Си Ши, / дремлет шёлковая акация».",
+        "en": "‘Matsushima seems to laugh, Kisakata seems to grieve. Loneliness has sorrow added to it, and the land itself seems to trouble the soul. Kisakata – / in the rain, like Xi Shi, / the silk tree drowsing in bloom.’"
+      },
+      "note": {
+        "ru": "Си Ши – китайская красавица древности. В 1804 году землетрясение подняло дно залива; лагуна стала рисовыми полями, а острова – холмами среди них. Над ними по-прежнему стоит гора Тёкай.",
+        "en": "Xi Shi was a beauty of ancient China. In 1804 an earthquake lifted the floor of the bay: the lagoon became rice fields, and its islands are now hills among them. Mount Chōkai still rises above."
+      },
+      "cite": {
+        "ru": "Пер. для приложения",
+        "en": "Translated for the app"
+      },
+      "image": "img/08.webp",
+      "day": 77,
+      "pt": 14
+    },
+    {
+      "km": 1630,
+      "title": {
+        "ru": "Берег Этиго",
+        "en": "The Echigo coast"
+      },
+      "text": {
+        "ru": "«…эти девять дней зной и сырость изнуряли дух, я занемог и ничего не записывал. Бурное море. / До острова Садо протянулась / Небесная река».",
+        "en": "‘…for these nine days the strain of heat and damp wore on my spirit, I fell ill, and wrote nothing down. A rough sea – / stretching out to Sado Island, / the River of Heaven.’"
+      },
+      "note": {
+        "ru": "Небесная река – так в Японии называют Млечный Путь. Хокку сложено в дни праздника Танабата, когда влюблённые звёзды встречаются над этой рекой. Садо издавна был островом ссыльных.",
+        "en": "The River of Heaven is the Japanese name for the Milky Way. The haiku was written around Tanabata, when two lovers among the stars meet across that river. Sado was long an island of exile."
+      },
+      "cite": {
+        "ru": "Пер. для приложения",
+        "en": "Translated for the app"
+      },
+      "image": "img/09.webp",
+      "day": 94,
+      "pt": 16
+    },
+    {
+      "km": 2010,
+      "title": {
+        "ru": "Канадзава",
+        "en": "Kanazawa"
+      },
+      "text": {
+        "ru": "«Жил здесь человек по имени Иссё, о его любви к нашему Пути шла добрая слава… но прошлой зимой он умер молодым, и старший брат устроил поминки. Дрогни, могильный холм! / Мой плач – / это осенний ветер».",
+        "en": "‘There was a man named Isshō whose love of this Way was known far and wide… but he had died young the winter before, and his elder brother held a gathering in his memory. Shake, O grave mound! / My weeping voice / is the autumn wind.’"
+      },
+      "note": {
+        "ru": "Басё пришёл в Канадзаву в 15-й день седьмой луны – уже осенью по старому календарю. Город был столицей богатого княжества Кага. Отсюда с Басё пошёл местный поэт Хокуси и проводил его до самого храма Тэнрю-дзи в Этидзэне.",
+        "en": "Bashō reached Kanazawa on the 15th day of the seventh moon – already autumn by the old calendar. The town was the capital of the rich domain of Kaga. A local poet, Hokushi, joined Bashō here and walked with him all the way to the Tenryū-ji temple in Echizen."
+      },
+      "cite": {
+        "ru": "Пер. для приложения",
+        "en": "Translated for the app"
+      },
+      "image": "img/10.webp",
+      "day": 105,
+      "pt": 18
+    },
+    {
+      "km": 2400,
+      "title": {
+        "ru": "Огаки",
+        "en": "Ōgaki"
+      },
+      "text": {
+        "ru": "«Конь помог мне добраться до Огаки; Сора тоже пришёл из Исэ… меня встретили с радостью и заботой, словно воскресшего из мёртвых. Дорожная усталость ещё не прошла, но в шестой день девятой луны я снова сел в лодку – в Исэ. Створки ракушки / расстаются – еду в Футами. / Уходит осень».",
+        "en": "‘Helped along by a horse I came into Ōgaki, and Sora came from Ise to meet me… They welcomed me with joy and kindness, as if I had come back from the dead. The weariness of the road had not yet left me, but on the sixth day of the ninth moon I took a boat again, for Ise. Like a clam / parting from its shell, I leave for Futami – / autumn is going.’"
+      },
+      "note": {
+        "ru": "Сора заболел ещё в Яманаке и ушёл вперёд, в Нагасиму. Басё вернулся в Эдо в 1691 году и умер в 1694-м; книга вышла в 1702-м. В Огаки есть музей «Конец тропинок Севера».",
+        "en": "Sora fell ill at Yamanaka and went on ahead to Nagashima. Bashō returned to Edo in 1691 and died in 1694; the book came out in 1702. Ōgaki has a museum marking the end of the Narrow Road."
+      },
+      "cite": {
+        "ru": "Пер. для приложения",
+        "en": "Translated for the app"
+      },
+      "image": "img/11.webp",
+      "day": 140,
+      "pt": 21
+    }
+  ]
+}

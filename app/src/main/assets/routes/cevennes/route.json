@@ -1,0 +1,300 @@
+{
+  "format": 1,
+  "id": "cevennes",
+  "kind": "chronicle",
+  "title": {
+    "ru": "Путешествие с ослом по Севеннам",
+    "en": "Travels with a Donkey in the Cévennes"
+  },
+  "author": {
+    "ru": "Роберт Льюис Стивенсон",
+    "en": "Robert Louis Stevenson"
+  },
+  "about": {
+    "ru": "Осенью 1878 года молодой Стивенсон покупает маленькую ослицу Модестину и за двенадцать дней проходит с ней через горы юга Франции – от Велэ до страны камизаров. Ночует в трактирах, у траппистов и под соснами в спальном мешке. Километры – по его маршруту, который теперь стал тропой GR70: около 220 км. Цитаты в переводе для приложения.",
+    "en": "In the autumn of 1878 young Stevenson buys a small she-donkey, Modestine, and in twelve days walks her across the hills of southern France, from the Velay to the land of the Camisards. He sleeps in inns, with Trappist monks and under the pines in his sleeping-sack. The kilometres follow his route, now the GR70 trail: about 220 km."
+  },
+  "license": "public-domain",
+  "source": "https://www.gutenberg.org/ebooks/535",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 220,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Стивенсон и ослица Модестина",
+    "en": "Stevenson and Modestine"
+  },
+  "hero_days": 12,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.62, 0.09],
+      [0.57, 0.13],
+      [0.52, 0.17],
+      [0.47, 0.21],
+      [0.42, 0.26],
+      [0.4, 0.31],
+      [0.43, 0.35],
+      [0.46, 0.4],
+      [0.45, 0.45],
+      [0.49, 0.49],
+      [0.53, 0.52],
+      [0.57, 0.55],
+      [0.58, 0.59],
+      [0.56, 0.63],
+      [0.5, 0.66],
+      [0.44, 0.69],
+      [0.47, 0.73],
+      [0.52, 0.76],
+      [0.57, 0.79],
+      [0.61, 0.83],
+      [0.66, 0.87],
+      [0.7, 0.9]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Ле-Монастье",
+        "en": "Le Monastier"
+      },
+      "text": {
+        "ru": "«…крошечная ослица, чуть больше собаки, мышиного цвета, с добрым глазом и упрямой нижней челюстью… В конце концов она перешла ко мне на службу за шестьдесят пять франков и стакан бренди».",
+        "en": "‘…a diminutive she-ass, not much bigger than a dog, the colour of a mouse, with a kindly eye and a determined under-jaw… At length she passed into my service for the consideration of sixty-five francs and a glass of brandy.’"
+      },
+      "cite": {
+        "ru": "«Ослица, вьюк и вьючное седло», пер. для приложения",
+        "en": "The Donkey, the Pack, and the Pack-saddle"
+      },
+      "note": {
+        "ru": "Стивенсон прожил в этом горном городке около месяца и вышел в воскресенье, 22 сентября 1878 года. Модестиной он назвал ослицу сразу, на рыночной площади.",
+        "en": "Stevenson spent about a month in this hill town and set out on Sunday, 22 September 1878. He named the donkey Modestine on the spot, in the market-place."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 22,
+      "title": {
+        "ru": "Ле-Буше-Сен-Николя",
+        "en": "Le Bouchet-Saint-Nicolas"
+      },
+      "text": {
+        "ru": "«Благословен будь тот, кто изобрёл стрекало! Благословен трактирщик из Буше-Сен-Николя, который научил меня им пользоваться!.. С этой минуты Модестина стала моей рабыней. Укол – и она проходила мимо самой заманчивой двери конюшни».",
+        "en": "‘Blessed be the man who invented goads! Blessed the innkeeper of Bouchet St. Nicolas, who introduced me to their use!… Thenceforward Modestine was my slave. A prick, and she passed the most inviting stable door.’"
+      },
+      "cite": {
+        "ru": "«Мне дают стрекало», пер. для приложения",
+        "en": "I Have a Goad"
+      },
+      "note": {
+        "ru": "Весь первый день ослица шла как хотела, и к деревне Стивенсон добрался уже в темноте. Рядом лежит озеро Буше в кратере старого вулкана.",
+        "en": "All the first day the donkey went as she pleased, and Stevenson reached the village after dark. Nearby lies Lac du Bouchet, in the crater of an old volcano."
+      },
+      "image": "img/02.webp",
+      "day": 0.8,
+      "pt": 2
+    },
+    {
+      "km": 47,
+      "title": {
+        "ru": "Лангонь",
+        "en": "Langogne"
+      },
+      "text": {
+        "ru": "«У самого моста в Лангони, когда наконец пошёл давно обещанный дождь, девчушка лет семи-восьми окликнула меня положенным вопросом: „Откуда путь держите?“ Спросила она так важно, что я рассмеялся, и это её смертельно обидело».",
+        "en": "‘Just at the bridge of Langogne, as the long-promised rain was beginning to fall, a lassie of some seven or eight addressed me in the sacramental phrase, “D’ou’st-ce-que vous venez?” She did it with so high an air that she set me laughing; and this cut her to the quick.’"
+      },
+      "cite": {
+        "ru": "«Мне дают стрекало», пер. для приложения",
+        "en": "I Have a Goad"
+      },
+      "note": {
+        "ru": "По дороге Стивенсон прошёл Праделль с чудотворной деревянной Богоматерью. За мостом через Алье начинается Жеводан – край, где в XVIII веке ходила легенда о звере-людоеде.",
+        "en": "On the way he passed Pradelles and its wonder-working wooden Madonna. Across the Allier bridge begins the Gévaudan, the land of the eighteenth-century legend of the man-eating beast."
+      },
+      "image": "img/03.webp",
+      "day": 1.6,
+      "pt": 5
+    },
+    {
+      "km": 58,
+      "title": {
+        "ru": "Ночлег в темноте",
+        "en": "A camp in the dark"
+      },
+      "text": {
+        "ru": "«Я привязал Модестину поудобнее для неё и разломил ей на ужин половину чёрного хлеба, а другую половину оставил на утро. Потом собрал под рукой всё, что могло понадобиться, снял мокрые башмаки и гетры… и застегнулся в мешке, как младенец в пелёнках».",
+        "en": "‘I tied Modestine more conveniently for herself, and broke up half the black bread for her supper, reserving the other half against the morning. Then I gathered what I should want within reach, took off my wet boots and gaiters… and buckled myself in like a bambino.’"
+      },
+      "cite": {
+        "ru": "«Ночлег в темноте», пер. для приложения",
+        "en": "A Camp in the Dark"
+      },
+      "note": {
+        "ru": "В дождь и ветер Стивенсон заблудился между хуторами Фузилик и Фузилак и заночевал в лесу у дороги. Спальный мешок – зелёный брезент снаружи, овчина внутри – он придумал сам и заказал в Ле-Пюи.",
+        "en": "In wind and rain Stevenson lost his way between the hamlets of Fouzilhic and Fouzilhac and camped in a wood by the road. He had designed the sleeping-sack himself, green waterproof outside and sheepskin within, and had it made in Le Puy."
+      },
+      "image": "img/04.webp",
+      "day": 2.8,
+      "pt": 6
+    },
+    {
+      "km": 90,
+      "title": {
+        "ru": "Нотр-Дам-де-Неж",
+        "en": "Our Lady of the Snows"
+      },
+      "text": {
+        "ru": "«Сам я путешествую не для того, чтобы куда-то попасть, а чтобы идти. Я путешествую ради путешествия. Главное – двигаться; острее чувствовать нужды и трудности жизни; слезть с перины цивилизации и почувствовать под ногами гранит земли, усыпанный острыми кремнями».",
+        "en": "‘For my part, I travel not to go anywhere, but to go. I travel for travel’s sake. The great affair is to move; to feel the needs and hitches of our life more nearly; to come down off this feather-bed of civilisation, and find the globe granite underfoot and strewn with cutting flints.’"
+      },
+      "cite": {
+        "ru": "«Шейлар и Люк», пер. для приложения",
+        "en": "Cheylard and Luc"
+      },
+      "note": {
+        "ru": "Эти слова написаны по дороге через Шейлар и Люк. Наутро, 26 сентября, Стивенсон пришёл к траппистам Нотр-Дам-де-Неж и прожил у них два дня. Монастырь стоит и сегодня.",
+        "en": "These lines were written on the road through Cheylard and Luc. Next morning, 26 September, Stevenson reached the Trappists of Our Lady of the Snows and stayed two nights. The abbey still stands."
+      },
+      "image": "img/05.webp",
+      "day": 4.6,
+      "pt": 8
+    },
+    {
+      "km": 120,
+      "title": {
+        "ru": "Сосны над Ле-Блемаром",
+        "en": "The pines above Le Bleymard"
+      },
+      "text": {
+        "ru": "«Под крышей ночь – мёртвое, однообразное время, но под открытым небом она проходит легко, со своими звёздами, росой и запахами, а часы отмечены переменами в лице Природы».",
+        "en": "‘Night is a dead monotonous period under a roof; but in the open world it passes lightly, with its stars and dews and perfumes, and the hours are marked by changes in the face of Nature.’"
+      },
+      "cite": {
+        "ru": "«Ночь среди сосен», пер. для приложения",
+        "en": "A Night among the Pines"
+      },
+      "note": {
+        "ru": "Через перевал Гуле и Шассерад Стивенсон пришёл в Ле-Блемар, пообедал и в тот же вечер, 28 сентября, поднялся на склон Лозера. Ночевал он на зелёной поляне среди сосен, у родника.",
+        "en": "Over the Goulet and through Chasseradès Stevenson reached Le Bleymard, dined, and that evening, 28 September, climbed onto the slope of the Lozère. He slept in a green glade among the pines, by a spring."
+      },
+      "image": "img/06.webp",
+      "day": 6.7,
+      "pt": 11
+    },
+    {
+      "km": 130,
+      "title": {
+        "ru": "Мон-Лозер",
+        "en": "Mont Lozère"
+      },
+      "text": {
+        "ru": "«…и, „как бесстрашный Кортес, когда он орлиным взором впервые окинул Тихий океан“, я взял во владение, от своего имени, новую четверть мира. Вместо грубого дернового вала, на который я так долго карабкался, – вид в туманную небесную даль и под ногами – край запутанных синих холмов».",
+        "en": "‘…and, “like stout Cortez when, with eagle eyes, he stared on the Pacific,” I took possession, in my own name, of a new quarter of the world. For behold, instead of the gross turf rampart I had been mounting for so long, a view into the hazy air of heaven, and a land of intricate blue hills below my feet.’"
+      },
+      "cite": {
+        "ru": "«Через Лозер», пер. для приложения",
+        "en": "Across the Lozère"
+      },
+      "note": {
+        "ru": "Пик Финьель, 1699 метров, – самая высокая точка маршрута. Строчка про Кортеса – из сонета Китса. Отсюда начинается страна камизаров.",
+        "en": "The Pic de Finiels, 1,699 metres, is the highest point of the route. The Cortez line is from a sonnet by Keats. From here on lies the country of the Camisards."
+      },
+      "image": "img/07.webp",
+      "day": 7.2,
+      "pt": 12
+    },
+    {
+      "km": 140,
+      "title": {
+        "ru": "Ле-Пон-де-Монвер",
+        "en": "Le Pont-de-Montvert"
+      },
+      "text": {
+        "ru": "«Река на дне долины то пенилась на отчаянных порогах, то лежала в заводях чудесного цвета морской волны с водянистыми бурыми отливами. Сколько я ни странствовал, не видел реки такого переменчивого и нежного цвета».",
+        "en": "‘The river in the bottom… here foamed a while in desperate rapids, and there lay in pools of the most enchanting sea-green shot with watery browns. As far as I have gone, I have never seen a river of so changeful and delicate a hue.’"
+      },
+      "cite": {
+        "ru": "«Через Лозер», пер. для приложения",
+        "en": "Across the Lozère"
+      },
+      "note": {
+        "ru": "Ручей сбегает с Лозера в Тарн прямо у старого горбатого моста. Здесь в 1702 году началось восстание камизаров – протестантов Севенн.",
+        "en": "The stream runs off the Lozère into the Tarn right by the old humped bridge. Here, in 1702, began the rising of the Camisards, the Protestants of the Cévennes."
+      },
+      "image": "img/08.webp",
+      "day": 7.5,
+      "pt": 13
+    },
+    {
+      "km": 165,
+      "title": {
+        "ru": "Флорак",
+        "en": "Florac"
+      },
+      "text": {
+        "ru": "«На притоке Тарна стоит Флорак – центр подпрефектуры, со старым замком, платановой аллеей, множеством причудливых уголков и живым источником, бьющим из склона холма».",
+        "en": "‘On a branch of the Tarn stands Florac, the seat of a sub-prefecture, with an old castle, an alley of planes, many quaint street-corners, and a live fountain welling from the hill.’"
+      },
+      "cite": {
+        "ru": "«Флорак», пер. для приложения",
+        "en": "Florac"
+      },
+      "note": {
+        "ru": "После обеда в кафе весь город советовал Стивенсону дорогу над картой из подпрефектуры. Сейчас в замке Флорака – управление национального парка Севенны.",
+        "en": "All afternoon in the café people advised him on his road over the sub-prefecture's map. Today Florac castle houses the Cévennes National Park."
+      },
+      "image": "img/09.webp",
+      "day": 8.6,
+      "pt": 15
+    },
+    {
+      "km": 175,
+      "title": {
+        "ru": "Долина Миманты",
+        "en": "The valley of the Mimente"
+      },
+      "text": {
+        "ru": "«Во вторник, 1 октября, мы вышли из Флорака поздно днём – усталый осёл и усталый погонщик. Чуть выше по Тарнону крытый деревянный мост привёл нас в долину Миманты. Над рекой нависали крутые красные скалы, на склонах росли могучие дубы и каштаны».",
+        "en": "‘On Tuesday, 1st October, we left Florac late in the afternoon, a tired donkey and tired donkey-driver. A little way up the Tarnon, a covered bridge of wood introduced us into the valley of the Mimente. Steep rocky red mountains overhung the stream; great oaks and chestnuts grew upon the slopes.’"
+      },
+      "cite": {
+        "ru": "«В долине Миманты», пер. для приложения",
+        "en": "In the Valley of the Mimente"
+      },
+      "note": {
+        "ru": "Последнюю ночь под открытым небом Стивенсон провёл под большим дубом у реки. Дальше путь шёл через Кассаньяс и Сен-Жермен-де-Кальбер, по каштановым террасам.",
+        "en": "Stevenson spent his last night in the open under a great oak by the river. The way then led through Cassagnas and Saint-Germain-de-Calberte, over chestnut terraces."
+      },
+      "image": "img/10.webp",
+      "day": 9.8,
+      "pt": 16
+    },
+    {
+      "km": 220,
+      "title": {
+        "ru": "Сен-Жан-дю-Гар",
+        "en": "Saint-Jean-du-Gard"
+      },
+      "text": {
+        "ru": "«Я потерял Модестину. До этой минуты я думал, что ненавижу её… Двенадцать дней мы были неразлучными товарищами; мы прошли больше ста двадцати миль, перевалили через несколько солидных хребтов и протрусили на наших шести ногах по множеству каменистых и топких тропинок».",
+        "en": "‘I had lost Modestine. Up to that moment I had thought I hated her… For twelve days we had been fast companions; we had travelled upwards of a hundred and twenty miles, crossed several respectable ridges, and jogged along with our six legs by many a rocky and many a boggy by-road.’"
+      },
+      "cite": {
+        "ru": "«Прощай, Модестина!», пер. для приложения",
+        "en": "Farewell, Modestine!"
+      },
+      "note": {
+        "ru": "Модестину продали за тридцать пять франков – купил её Стивенсон за шестьдесят пять. Сам он уехал дилижансом в Але. Его «сто двадцать миль» – около 190 км по прямым дорогам; по нынешней тропе выходит около 220.",
+        "en": "Modestine was sold for thirty-five francs; Stevenson had paid sixty-five. He left by stage-coach for Alès. His ‘hundred and twenty miles’ is about 190 km; along today's trail it comes to about 220."
+      },
+      "image": "img/11.webp",
+      "day": 11.5,
+      "pt": 21
+    }
+  ]
+}

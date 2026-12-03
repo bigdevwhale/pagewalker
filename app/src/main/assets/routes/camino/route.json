@@ -1,0 +1,254 @@
+{
+  "format": 1,
+  "id": "camino",
+  "kind": "guide",
+  "title": {
+    "ru": "Путь Святого Иакова",
+    "en": "The Way of Saint James"
+  },
+  "author": {
+    "ru": "Французский путь: от Сен-Жан-Пье-де-Пора до Сантьяго-де-Компостелы",
+    "en": "The Camino Francés: Saint-Jean-Pied-de-Port to Santiago de Compostela"
+  },
+  "about": {
+    "ru": "Главная паломническая дорога Европы: через Пиренеи, виноградники Риохи, пустую высокую равнину Месету, горы Леона и зелёную Галисию к гробнице апостола Иакова. Около 780 километров; обычно идут пять недель, чаще всего за 33 дня. Километры – по стандартным этапам пути, округлённо (по разным подсчётам 770–800 км).",
+    "en": "Europe's great pilgrim road: over the Pyrenees, through the vineyards of La Rioja, across the empty high plain of the Meseta and the mountains of León into green Galicia, to the tomb of the Apostle James. About 780 kilometres; walkers usually take five weeks, most often 33 days. The kilometres follow the standard stages, rounded (counts vary from 770 to 800 km)."
+  },
+  "license": "own",
+  "source": "https://whc.unesco.org/en/list/669/",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 780,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Обычный путник",
+    "en": "A usual walker"
+  },
+  "hero_days": 33,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.85, 0.89],
+      [0.79, 0.86],
+      [0.74, 0.81],
+      [0.76, 0.75],
+      [0.7, 0.71],
+      [0.63, 0.72],
+      [0.57, 0.68],
+      [0.55, 0.62],
+      [0.5, 0.58],
+      [0.44, 0.59],
+      [0.39, 0.55],
+      [0.38, 0.49],
+      [0.42, 0.44],
+      [0.38, 0.39],
+      [0.32, 0.37],
+      [0.27, 0.33],
+      [0.26, 0.27],
+      [0.22, 0.23],
+      [0.24, 0.18],
+      [0.19, 0.14],
+      [0.14, 0.11]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Сен-Жан-Пье-де-Пор",
+        "en": "Saint-Jean-Pied-de-Port"
+      },
+      "text": {
+        "ru": "Баскский городок из розового камня у подножия Пиренеев. По крутой мощёной улице с рюкзаками поднимаются люди со всего света, у каждого на рюкзаке – раковина гребешка. В бюро паломников ставят первую печать в паспорт пилигрима.",
+        "en": "A Basque town of pink stone at the foot of the Pyrenees. People from all over the world climb its steep cobbled street, each with a scallop shell on the pack. At the pilgrims' office the first stamp goes into the pilgrim's passport."
+      },
+      "note": {
+        "ru": "Раковина – древний знак паломника в Сантьяго. Путь Святого Иакова внесён в список Всемирного наследия ЮНЕСКО в 1993 году.",
+        "en": "The scallop shell is the age-old sign of a pilgrim to Santiago. The Way of Saint James became a UNESCO World Heritage Site in 1993."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 25,
+      "title": {
+        "ru": "Ронсесвальес",
+        "en": "Roncesvalles"
+      },
+      "text": {
+        "ru": "Первый день – сразу через Пиренеи: туман, грифы над гребнем, дикие лошади на склонах, а потом буковый лес. Внизу ждут серые стены старого монастыря и большая общая спальня, где все засыпают мгновенно.",
+        "en": "The first day goes straight over the Pyrenees: mist, vultures over the ridge, wild horses on the slopes, then beech woods. Below wait the grey walls of an old abbey and a huge shared dormitory where everyone falls asleep at once."
+      },
+      "note": {
+        "ru": "Высшая точка перехода – перевал Лепоэдер, около 1430 м. В Ронсевальском ущелье в 778 году погиб арьергард войска Карла Великого – об этом поётся в «Песни о Роланде».",
+        "en": "The high point of the crossing is the Col de Lepoeder, about 1,430 m. In the Roncevaux pass in 778 Charlemagne's rearguard was destroyed – the story told in the Song of Roland."
+      },
+      "image": "img/02.webp",
+      "day": 1,
+      "pt": 1
+    },
+    {
+      "km": 68,
+      "title": {
+        "ru": "Памплона",
+        "en": "Pamplona"
+      },
+      "text": {
+        "ru": "Через подъёмный мост – в старый город за крепостными стенами. Узкие улицы, балконы, бары с пинчос на стойке. По этим же улицам в июле бегут быки.",
+        "en": "Over a drawbridge into the old town within its walls. Narrow streets, balconies, bars with pintxos on the counter. In July the bulls run through these same streets."
+      },
+      "note": {
+        "ru": "Праздник Сан-Фермин проходит с 6 по 14 июля; его прославил Хемингуэй в романе «Фиеста». Сразу за городом – гребень Пердон с железными фигурами паломников и ветряками.",
+        "en": "The San Fermín festival runs from 6 to 14 July; Hemingway made it famous in The Sun Also Rises. Just past the city is the Alto del Perdón ridge, with its iron pilgrim figures and wind turbines."
+      },
+      "image": "img/03.webp",
+      "day": 3,
+      "pt": 3
+    },
+    {
+      "km": 160,
+      "title": {
+        "ru": "Логроньо",
+        "en": "Logroño"
+      },
+      "text": {
+        "ru": "Дорога бежит между виноградниками и красной землёй, мимо средневековых мостов и сонных городков. Через Эбро – в столицу Риохи, где вечером вся улица превращается в один длинный бар.",
+        "en": "The road runs between vineyards and red earth, past medieval bridges and sleepy towns. Over the Ebro into the capital of La Rioja, where in the evening a whole street turns into one long bar."
+      },
+      "note": {
+        "ru": "Улица Лаурель в Логроньо знаменита тапас-барами. Риоха – самый известный винный край Испании.",
+        "en": "Calle del Laurel in Logroño is famous for its tapas bars. La Rioja is Spain's best-known wine region."
+      },
+      "image": "img/04.webp",
+      "day": 7,
+      "pt": 5
+    },
+    {
+      "km": 280,
+      "title": {
+        "ru": "Бургос",
+        "en": "Burgos"
+      },
+      "text": {
+        "ru": "Долгий вход через промышленные окраины, а потом вдруг над старым городом встаёт собор: белые каменные шпили, тонкие, как кружево. Внутри прохладно и полутемно.",
+        "en": "A long walk in through industrial suburbs, and then suddenly the cathedral rises over the old town: white stone spires, fine as lace. Inside it is cool and dim."
+      },
+      "note": {
+        "ru": "Готический собор начали строить в 1221 году; он внесён в список ЮНЕСКО. В нём похоронен Сид Кампеадор – герой испанского эпоса.",
+        "en": "The Gothic cathedral was begun in 1221 and is a UNESCO World Heritage Site. El Cid, the hero of Spain's great epic, is buried inside."
+      },
+      "image": "img/05.webp",
+      "day": 12,
+      "pt": 7
+    },
+    {
+      "km": 320,
+      "title": {
+        "ru": "Месета",
+        "en": "The Meseta"
+      },
+      "text": {
+        "ru": "Пшеничные поля до самого горизонта, огромное небо, ни дерева, ни тени. Дорога белой полосой уходит вперёд, и кажется, что ты стоишь на месте. Здесь у многих наконец затихают мысли.",
+        "en": "Wheat fields to the horizon, a huge sky, not a tree, not a patch of shade. The road runs ahead in a white strip and you seem to stand still. This is where, for many, the mind finally goes quiet."
+      },
+      "note": {
+        "ru": "Высокая равнина Кастилии тянется примерно от Бургоса до Леона. Над городком Кастрохерис на холме стоят руины замка.",
+        "en": "The high plain of Castile stretches roughly from Burgos to León. Above the little town of Castrojeriz the ruins of a castle crown the hill."
+      },
+      "image": "img/06.webp",
+      "day": 14,
+      "pt": 9
+    },
+    {
+      "km": 460,
+      "title": {
+        "ru": "Леон",
+        "en": "León"
+      },
+      "text": {
+        "ru": "Большой город после недель равнины. В соборе стены будто сделаны из света: днём в высоких окнах горит синее, красное и золотое стекло, и цветные пятна лежат на каменном полу.",
+        "en": "A big city after weeks of plain. In the cathedral the walls seem made of light: by day the tall windows blaze blue, red and gold, and patches of colour lie on the stone floor."
+      },
+      "note": {
+        "ru": "Витражи собора занимают почти 1800 квадратных метров. В Леоне есть и работа Гауди – дом Ботинес.",
+        "en": "The cathedral's stained glass covers nearly 1,800 square metres. León also has a building by Gaudí, the Casa Botines."
+      },
+      "image": "img/07.webp",
+      "day": 19,
+      "pt": 12
+    },
+    {
+      "km": 537,
+      "title": {
+        "ru": "Железный крест",
+        "en": "Cruz de Ferro"
+      },
+      "text": {
+        "ru": "После Асторги дорога уходит в горы, через пустые каменные деревни. На перевале стоит деревянный столб с железным крестиком, а под ним – гора камней. Каждый кладёт сюда камень, принесённый из дома, и вместе с ним то, что нёс внутри.",
+        "en": "After Astorga the road climbs into the mountains through empty stone villages. On the pass stands a wooden pole with a small iron cross, and under it a mound of stones. Each pilgrim lays down a stone brought from home, and with it whatever they were carrying inside."
+      },
+      "note": {
+        "ru": "Около 1500 м – самая высокая точка всего пути. В Асторге стоит Епископский дворец работы Гауди.",
+        "en": "At about 1,500 m this is the highest point of the whole Way. In Astorga stands the Episcopal Palace designed by Gaudí."
+      },
+      "image": "img/08.webp",
+      "pt": 14
+    },
+    {
+      "km": 625,
+      "title": {
+        "ru": "О-Себрейро",
+        "en": "O Cebreiro"
+      },
+      "text": {
+        "ru": "Крутой подъём через каштановые рощи – и вот Галисия: деревня на гребне, круглые каменные хижины под соломенными крышами, туман, запах дыма. Здесь часто идёт дождь, и всё вокруг зелёное.",
+        "en": "A steep climb through chestnut groves, and here is Galicia: a village on a ridge, round stone huts with thatched roofs, mist, the smell of smoke. It rains a lot here, and everything is green."
+      },
+      "note": {
+        "ru": "Деревня стоит на высоте около 1300 м. Круглые дома с соломенными крышами называются паллосас; церковь Санта-Мария – одна из старейших на всём пути.",
+        "en": "The village stands at about 1,300 m. The round thatched houses are called pallozas; the church of Santa María is one of the oldest on the whole Way."
+      },
+      "image": "img/09.webp",
+      "day": 26,
+      "pt": 16
+    },
+    {
+      "km": 665,
+      "title": {
+        "ru": "Саррия",
+        "en": "Sarria"
+      },
+      "text": {
+        "ru": "Отсюда паломников вдруг становится много: начинаются последние сто с лишним километров. Тропа петляет между каменными оградами, мшистыми дубами и коровниками, на столбиках отсчитываются километры до Сантьяго.",
+        "en": "Suddenly there are many more pilgrims: the last hundred-odd kilometres begin here. The path winds between stone walls, mossy oaks and cowsheds, and stone posts count down the kilometres to Santiago."
+      },
+      "note": {
+        "ru": "Чтобы получить «Компостелу» – грамоту паломника, нужно пройти пешком хотя бы последние 100 км. Поэтому многие начинают путь в Саррии.",
+        "en": "To receive the Compostela, the pilgrim's certificate, you must walk at least the last 100 km. So many people start their Camino at Sarria."
+      },
+      "image": "img/10.webp",
+      "day": 28,
+      "pt": 18
+    },
+    {
+      "km": 780,
+      "title": {
+        "ru": "Сантьяго-де-Компостела",
+        "en": "Santiago de Compostela"
+      },
+      "text": {
+        "ru": "Узкие улицы, под аркой играет волынка – и ты выходишь на огромную площадь перед собором. Люди сидят и лежат на камнях, обнимаются, плачут, молча смотрят на башни. Ты дошёл.",
+        "en": "Narrow streets, a bagpipe playing under an arch, and you come out onto the great square before the cathedral. People sit and lie on the flagstones, hug, cry, look silently at the towers. You have arrived."
+      },
+      "note": {
+        "ru": "По преданию, в соборе покоятся мощи апостола Иакова. На некоторых службах над головами раскачивают огромную кадильницу – ботафумейро.",
+        "en": "Tradition holds that the cathedral keeps the relics of the Apostle James. At some services a giant censer, the botafumeiro, swings high over the congregation."
+      },
+      "image": "img/11.webp",
+      "day": 33,
+      "pt": 20
+    }
+  ]
+}

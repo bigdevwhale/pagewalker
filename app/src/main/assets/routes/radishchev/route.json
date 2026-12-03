@@ -1,0 +1,329 @@
+{
+  "format": 1,
+  "id": "radishchev",
+  "kind": "chronicle",
+  "title": {
+    "ru": "Путешествие из Петербурга в Москву",
+    "en": "A Journey from St Petersburg to Moscow"
+  },
+  "author": {
+    "ru": "Александр Радищев",
+    "en": "Alexander Radishchev"
+  },
+  "about": {
+    "ru": "Путешественник едет в кибитке по почтовому тракту из Петербурга в Москву. Главы книги названы по станциям, и на каждой он видит то, о чём в 1790 году писать было нельзя: пахаря, который шесть дней в неделю работает на барина, рекрутский набор, продажу крепостных с торгов. Километры – по нынешней трассе М10, которая почти повторяет старый тракт. Сколько дней ехал путешественник, Радищев не пишет; тень едет неделю.",
+    "en": "A traveller rides in a kibitka along the post road from St Petersburg to Moscow. The chapters are named after the post stations, and at each one he sees what could not be written about in 1790: a ploughman who works six days a week for his master, a recruit levy, serfs sold at auction. The kilometres follow today's M10 highway, which keeps close to the old post road. Radishchev does not say how many days the journey took; the ghost takes a week. English quotes are translated for the app."
+  },
+  "license": "public-domain",
+  "source": "https://ru.wikisource.org/wiki/Путешествие_из_Петербурга_в_Москву_(Радищев)",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 725,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Путешественник",
+    "en": "The traveller"
+  },
+  "hero_days": 7,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [
+        0.14,
+        0.1
+      ],
+      [
+        0.2,
+        0.14
+      ],
+      [
+        0.24,
+        0.2
+      ],
+      [
+        0.26,
+        0.27
+      ],
+      [
+        0.25,
+        0.34
+      ],
+      [
+        0.3,
+        0.39
+      ],
+      [
+        0.36,
+        0.42
+      ],
+      [
+        0.42,
+        0.44
+      ],
+      [
+        0.47,
+        0.47
+      ],
+      [
+        0.51,
+        0.51
+      ],
+      [
+        0.54,
+        0.55
+      ],
+      [
+        0.58,
+        0.58
+      ],
+      [
+        0.62,
+        0.61
+      ],
+      [
+        0.64,
+        0.66
+      ],
+      [
+        0.66,
+        0.7
+      ],
+      [
+        0.7,
+        0.73
+      ],
+      [
+        0.74,
+        0.76
+      ],
+      [
+        0.77,
+        0.8
+      ],
+      [
+        0.81,
+        0.84
+      ],
+      [
+        0.85,
+        0.89
+      ]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Петербург",
+        "en": "St Petersburg"
+      },
+      "text": {
+        "ru": "«Отужинав с моими друзьями, я лег в кибитку. Ямщик, по обыкновению своему, поскакал во всю лошадиную мочь, и в несколько минут я был уже за городом».",
+        "en": "‘Having supped with my friends, I lay down in the kibitka. The driver, as is his custom, set off at the horses' full gallop, and in a few minutes I was already out of town.’"
+      },
+      "note": {
+        "ru": "Радищев напечатал книгу в 1790 году в своей домашней типографии. Вскоре его арестовали и приговорили к смерти; казнь заменили ссылкой в Сибирь, в Илимский острог.",
+        "en": "Radishchev printed the book in 1790 on his own home press. He was soon arrested and sentenced to death; the sentence was commuted to exile in Siberia, at the Ilimsk fort."
+      },
+      "cite": {
+        "ru": "Глава «Выезд»",
+        "en": "“Departure”, translated for the app"
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 85,
+      "title": {
+        "ru": "Любани",
+        "en": "Lyubani"
+      },
+      "text": {
+        "ru": "«Бревешками вымощенная дорога замучила мои бока; я вылез из кибитки и пошел пешком… В нескольких шагах от дороги увидел я пашущего ниву крестьянина. Время было жаркое. Посмотрел я на часы. Первого сорок минут. Я выехал в субботу. Сегодня праздник».",
+        "en": "‘The road paved with logs had worn out my sides; I climbed out of the kibitka and went on foot… A few steps from the road I saw a peasant ploughing his field. It was hot. I looked at my watch: twenty minutes to one. I had set out on Saturday. Today is a holiday.’"
+      },
+      "note": {
+        "ru": "Пахарь объясняет: шесть дней в неделю он ходит на барщину, а свою ниву пашет по праздникам и ночами. Сегодня Любань – небольшой город в Ленинградской области.",
+        "en": "The ploughman explains: six days a week he works on his master's land, and he ploughs his own field on holidays and at night. Today Lyuban is a small town in the Leningrad region."
+      },
+      "cite": {
+        "ru": "Глава «Любани»",
+        "en": "“Lyubani”, translated for the app"
+      },
+      "image": "img/02.webp",
+      "day": 0.7,
+      "pt": 2
+    },
+    {
+      "km": 185,
+      "title": {
+        "ru": "Новгород",
+        "en": "Novgorod"
+      },
+      "text": {
+        "ru": "«В таковых размышлениях подъезжал я к Новугороду, смотря на множество монастырей, вокруг оного лежащих… Известно по летописям, что Новгород имел народное правление… Народ в собрании своем на вече был истинный государь».",
+        "en": "‘In such reflections I drove up to Novgorod, looking at the many monasteries that lie around it… The chronicles tell us that Novgorod had a popular government… The people in their assembly, the veche, were the true sovereign.’"
+      },
+      "note": {
+        "ru": "Сегодня это Великий Новгород. На берегу Волхова стоит кремль – Детинец, а в нём памятник «Тысячелетие России» 1862 года.",
+        "en": "Today it is Veliky Novgorod. Its kremlin, the Detinets, stands on the bank of the Volkhov, with the Millennium of Russia monument of 1862 inside."
+      },
+      "cite": {
+        "ru": "Глава «Новгород»",
+        "en": "“Novgorod”, translated for the app"
+      },
+      "image": "img/03.webp",
+      "pt": 4
+    },
+    {
+      "km": 270,
+      "title": {
+        "ru": "Крестцы",
+        "en": "Kresttsy"
+      },
+      "text": {
+        "ru": "«В Крестьцах я был свидетелем расстания у отца с детьми, которое меня тем чувствительнее тронуло, что я сам отец и скоро, может быть, с детьми расставаться буду».",
+        "en": "‘At Kresttsy I witnessed a father parting from his children, which touched me all the more because I am a father myself and may soon have to part with my own.’"
+      },
+      "note": {
+        "ru": "Здешний дворянин отправляет двух сыновей на службу и долго наставляет их на прощанье. Крестцы – посёлок на реке Холове, в 86 километрах от Новгорода.",
+        "en": "A local nobleman is sending his two sons off to state service and gives them long parting advice. Kresttsy is a small town on the Kholova river, 86 kilometres from Novgorod."
+      },
+      "cite": {
+        "ru": "Глава «Крестцы»",
+        "en": "“Kresttsy”, translated for the app"
+      },
+      "image": "img/04.webp",
+      "pt": 6
+    },
+    {
+      "km": 335,
+      "title": {
+        "ru": "Валдай",
+        "en": "Valdai"
+      },
+      "text": {
+        "ru": "«Новый сей городок, сказывают, населен при царе Алексее Михайловиче взятыми в плен поляками… Кто не бывал в Валдаях, кто не знает валдайских баранок…»",
+        "en": "‘This new little town, they say, was settled in the reign of Tsar Alexei Mikhailovich with captured Poles… Who has not been to Valdai, who does not know the Valdai bread-rings…’"
+      },
+      "note": {
+        "ru": "Валдай стоит на берегу Валдайского озера, на острове – Иверский монастырь. Город славился и колокольчиками для ямских троек; сегодня здесь музей колоколов.",
+        "en": "Valdai stands on Lake Valdai, with the Iversky Monastery on an island. The town was also famous for the little bells hung on post troikas; today it has a museum of bells."
+      },
+      "cite": {
+        "ru": "Глава «Валдай»",
+        "en": "“Valdai”, translated for the app"
+      },
+      "image": "img/05.webp",
+      "pt": 8
+    },
+    {
+      "km": 365,
+      "title": {
+        "ru": "Едрово",
+        "en": "Yedrovo"
+      },
+      "text": {
+        "ru": "«Покуда я глядел на моющих платье деревенских нимф, кибитка моя от меня уехала… – Меня зовут Анною, а ноша моя не тяжела. Хотя бы и тяжела была, я бы тебя, барин, не попросила мне пособить».",
+        "en": "‘While I was watching the village nymphs washing their clothes, my kibitka drove off without me… “My name is Anna, and my load is not heavy. And even if it were, I would not ask you to help me, sir.”’"
+      },
+      "note": {
+        "ru": "Мать Анюты не взяла у путешественника сто рублей на приданое: побоялась, что люди подумают худое. Село Едрово и сегодня тянется вдоль трассы у озера Едрово.",
+        "en": "Anyuta's mother would not take the traveller's hundred roubles for a dowry, fearing what people might think. The village of Yedrovo still stretches along the highway by Lake Yedrovo."
+      },
+      "cite": {
+        "ru": "Глава «Едрово»",
+        "en": "“Yedrovo”, translated for the app"
+      },
+      "image": "img/06.webp",
+      "pt": 10
+    },
+    {
+      "km": 430,
+      "title": {
+        "ru": "Вышний Волочок",
+        "en": "Vyshny Volochok"
+      },
+      "text": {
+        "ru": "«Никогда не проезжал я сего нового города, чтобы не посмотреть здешних шлюзов… Немало увеселительным было для меня зрелище вышневолоцкий канал, наполненный барками, хлебом и другим товаром нагруженными и приуготовляющимися к прохождению сквозь шлюз для дальнейшего плавания до Петербурга».",
+        "en": "‘I never passed through this new town without going to look at its locks… It was a great pleasure to see the Vyshny Volochok canal full of barges loaded with grain and other goods, getting ready to pass through the lock and sail on to Petersburg.’"
+      },
+      "note": {
+        "ru": "Вышневолоцкую водную систему начали строить при Петре I. Каналы и шлюзы соединили Волгу с Балтикой, и баржи с хлебом шли до самого Петербурга.",
+        "en": "The Vyshny Volochok waterway was begun under Peter the Great. Its canals and locks joined the Volga to the Baltic, and grain barges sailed all the way to Petersburg."
+      },
+      "cite": {
+        "ru": "Глава «Вышний Волочок»",
+        "en": "“Vyshny Volochok”, translated for the app"
+      },
+      "image": "img/07.webp",
+      "pt": 12
+    },
+    {
+      "km": 535,
+      "title": {
+        "ru": "Медное",
+        "en": "Mednoye"
+      },
+      "text": {
+        "ru": "«„Во поле береза стояла, во поле кудрявая стояла, ой люли, люли, люли, люли…“ Хоровод молодых баб и девок; пляшут; подойдем поближе, – говорил я сам себе…»",
+        "en": "‘“In the field a birch tree stood, in the field a curly birch tree stood, oi lyuli, lyuli, lyuli, lyuli…” A round dance of young women and girls; they are dancing; let us go closer, I said to myself…’"
+      },
+      "note": {
+        "ru": "Но до хоровода путешественник не дошёл: он читает записки друга о том, как крепостных продают с торгов. Медное стоит на реке Тверце, в 28 километрах от Твери.",
+        "en": "But the traveller never reaches the dance: he is reading his friend's notes on serfs being sold at auction. Mednoye stands on the Tvertsa river, 28 kilometres from Tver."
+      },
+      "cite": {
+        "ru": "Глава «Медное»",
+        "en": "“Mednoye”, translated for the app"
+      },
+      "image": "img/08.webp",
+      "pt": 15
+    },
+    {
+      "km": 645,
+      "title": {
+        "ru": "Клин",
+        "en": "Klin"
+      },
+      "text": {
+        "ru": "«– „Как было во городе во Риме, там жил да был Евфимиам князь…“ Поющий сию народную песнь, называемую „Алексеем божиим человеком“, был слепой старик, седящий у ворот почтового двора, окруженный толпою по большей части ребят и юношей».",
+        "en": "‘“As it was in the city of Rome, there lived a prince Euphemian…” The singer of this folk song, called “Alexis the Man of God”, was a blind old man sitting at the gate of the post station, surrounded by a crowd, mostly of children and young people.’"
+      },
+      "note": {
+        "ru": "Слепой певец вернул путешественнику рубль – из-за него кто-нибудь мог бы пойти на кражу – и попросил вместо него старый платок, повязать больное горло. Сегодня в Клину дом-музей Чайковского.",
+        "en": "The blind singer gave back the traveller's rouble, since it might tempt someone to steal, and asked instead for an old kerchief to wrap round his sore throat. Today Klin is home to the Tchaikovsky house-museum."
+      },
+      "cite": {
+        "ru": "Глава «Клин»",
+        "en": "“Klin”, translated for the app"
+      },
+      "image": "img/09.webp",
+      "pt": 17
+    },
+    {
+      "km": 725,
+      "title": {
+        "ru": "Москва",
+        "en": "Moscow"
+      },
+      "text": {
+        "ru": "«Но, любезный читатель, я с тобою закалякался… Вот уже Всесвятское… Если я тебе не наскучил, то подожди меня у околицы, мы повидаемся на возвратном пути. Теперь прости. – Ямщик, погоняй. МОСКВА! МОСКВА!!!..»",
+        "en": "‘But, dear reader, I have been chattering with you too long… Here is Vsesvyatskoye already… If I have not bored you, wait for me at the edge of the village; we shall meet on the way back. Farewell for now. – Driver, go on! MOSCOW! MOSCOW!!!…’"
+      },
+      "note": {
+        "ru": "Всесвятское – село у самой Москвы; сегодня это район Сокол, где стоит церковь Всех Святых. Последняя глава книги – «Слово о Ломоносове».",
+        "en": "Vsesvyatskoye was a village just outside Moscow; today it is the Sokol district, where the Church of All Saints still stands. The book's last chapter is a eulogy of Lomonosov."
+      },
+      "cite": {
+        "ru": "«Слово о Ломоносове»",
+        "en": "“A Discourse on Lomonosov”, translated for the app"
+      },
+      "image": "img/10.webp",
+      "day": 7,
+      "pt": 19
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "format": 1,
+  "id": "kidnapped",
+  "kind": "novel",
+  "title": {
+    "ru": "Похищенный",
+    "en": "Kidnapped"
+  },
+  "author": {
+    "ru": "Роберт Льюис Стивенсон",
+    "en": "Robert Louis Stevenson"
+  },
+  "about": {
+    "ru": "1751 год. Юного Дэвида Бэлфура похитил собственный дядя, бриг разбился у Малла, и Дэвиду приходится пробираться домой через всё Нагорье – вместе с якобитом Аланом Бреком, за которым охотятся солдаты. Километры – оценка по линии их бегства, около 460 км; размеченная тропа Stevenson Way с обходами – около 500. Дни примерно по хронологии книги. Цитаты в переводе для приложения.",
+    "en": "1751. Young David Balfour has been kidnapped by his own uncle; the brig is wrecked off Mull, and David must make his way home across the whole Highlands with Alan Breck, a Jacobite hunted by the redcoats. The kilometres are an estimate along the line of their flight, about 460 km; the waymarked Stevenson Way, with its detours, is about 500. Days follow the book's chronology roughly."
+  },
+  "license": "public-domain",
+  "source": "https://www.gutenberg.org/ebooks/421",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 460,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "Дэвид Бэлфур",
+    "en": "David Balfour"
+  },
+  "hero_days": 59.5,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [0.1, 0.62],
+      [0.14, 0.56],
+      [0.19, 0.52],
+      [0.24, 0.47],
+      [0.29, 0.41],
+      [0.34, 0.36],
+      [0.39, 0.32],
+      [0.44, 0.3],
+      [0.49, 0.27],
+      [0.54, 0.25],
+      [0.59, 0.22],
+      [0.63, 0.19],
+      [0.64, 0.26],
+      [0.62, 0.33],
+      [0.6, 0.41],
+      [0.63, 0.48],
+      [0.67, 0.54],
+      [0.72, 0.57],
+      [0.77, 0.59],
+      [0.81, 0.63],
+      [0.84, 0.67],
+      [0.89, 0.71]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Островок Эррейд",
+        "en": "The islet of Earraid"
+      },
+      "text": {
+        "ru": "«Ступив на берег, я начал самую несчастную часть своих приключений. Было половина первого ночи… Ни людей, ни скотины; ни один петух не пропел, хотя был как раз их час; только вдалеке разбивался прибой».",
+        "en": "‘With my stepping ashore I began the most unhappy part of my adventures. It was half-past twelve in the morning… There was no sound of man or cattle; not a cock crew, though it was about the hour of their first waking; only the surf broke outside in the distance.’"
+      },
+      "cite": {
+        "ru": "Гл. XIV, пер. для приложения",
+        "en": "Chapter XIV"
+      },
+      "note": {
+        "ru": "Почти сто часов Дэвид голодал на «необитаемом острове», а Эррейд – приливный островок: в отлив до Малла можно дойти посуху. Стивенсон знал это место: здесь стояла береговая база маяка, который строила его семья.",
+        "en": "For nearly a hundred hours David starved on his ‘desert island’ – yet Earraid is a tidal islet you can walk off at low water. Stevenson knew it: it was the shore base for a lighthouse his family built."
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 80,
+      "title": {
+        "ru": "Торосей, Малл",
+        "en": "Torosay, Mull"
+      },
+      "text": {
+        "ru": "«…я прошёл большую часть этого огромного и кривого острова Малл, от Эррейда до Торосея, пятьдесят миль по прямой, а с моими блужданиями – куда ближе к сотне, за четыре дня и почти без усталости».",
+        "en": "‘…having travelled the greater part of that big and crooked Island of Mull, from Earraid to Torosay, fifty miles as the crow flies, and (with my wanderings) much nearer a hundred, in four days and with little fatigue.’"
+      },
+      "cite": {
+        "ru": "Гл. XV, пер. для приложения",
+        "en": "Chapter XV"
+      },
+      "note": {
+        "ru": "Торосей – нынешние окрестности Крейгнура, откуда и сейчас ходит паром на большую землю. Алан, спасшийся с брига, передал Дэвиду: идти за ним в его края, через Торосей. Знаком дружбы была серебряная пуговица с его камзола.",
+        "en": "Torosay is the country round today's Craignure, where the ferry still leaves for the mainland. Alan, who had also survived the wreck, sent word to follow him to his country by Torosay; Alan's silver button was the token between them."
+      },
+      "image": "img/02.webp",
+      "day": 8,
+      "pt": 3
+    },
+    {
+      "km": 165,
+      "title": {
+        "ru": "Аппин, лес Леттермор",
+        "en": "Appin, the wood of Lettermore"
+      },
+      "text": {
+        "ru": "«– А что тебе нужно в Ахарне? – спросил Колин Рой Кэмпбелл из Гленура, тот, кого звали Рыжим Лисом: это его я и остановил. – Человек, который там живёт, – ответил я. – Джеймс Глен, – задумчиво сказал Гленур…»",
+        "en": "‘“And what seek ye in Aucharn?” said Colin Roy Campbell of Glenure, him they called the Red Fox; for he it was that I had stopped. “The man that lives there,” said I. “James of the Glens,” says Glenure, musingly…’"
+      },
+      "cite": {
+        "ru": "Гл. XVII, пер. для приложения",
+        "en": "Chapter XVII"
+      },
+      "note": {
+        "ru": "Через минуту Рыжего Лиса застрелят, и Дэвида с Аланом объявят убийцами. Это настоящее «аппинское убийство» 1752 года: за него повесили Джеймса Глена, хотя стрелка так и не нашли. У дороги стоит памятный камень.",
+        "en": "A minute later the Red Fox is shot, and David and Alan are named as the murderers. It is the real Appin Murder of 1752: James of the Glens was hanged for it, though the gunman was never found. A cairn marks the spot."
+      },
+      "image": "img/03.webp",
+      "day": 10,
+      "pt": 6
+    },
+    {
+      "km": 190,
+      "title": {
+        "ru": "Гленко",
+        "en": "Glencoe"
+      },
+      "text": {
+        "ru": "«Рассвет застал нас в огромной долине, усеянной камнями, где бежала пенистая река. Вокруг стояли дикие горы, не росло ни травы, ни деревьев; и мне потом не раз думалось, что это могла быть долина Гленко, где была резня во времена короля Вильгельма».",
+        "en": "‘It found us in a prodigious valley, strewn with rocks and where ran a foaming river. Wild mountains stood around it; there grew there neither grass nor trees; and I have sometimes thought since then, that it may have been the valley called Glencoe, where the massacre was in the time of King William.’"
+      },
+      "cite": {
+        "ru": "Гл. XX, пер. для приложения",
+        "en": "Chapter XX"
+      },
+      "note": {
+        "ru": "Весь день беглецы пролежали на плоской макушке раскалённого камня, «как лепёшки на сковороде», а внизу ходили солдаты. Резня в Гленко случилась в 1692 году.",
+        "en": "The fugitives spent the whole day on the flat top of a sun-baked rock, ‘like scones upon a girdle’, while soldiers patrolled below. The Massacre of Glencoe took place in 1692."
+      },
+      "image": "img/04.webp",
+      "day": 11,
+      "pt": 7
+    },
+    {
+      "km": 230,
+      "title": {
+        "ru": "Раннох-Мур",
+        "en": "Rannoch Moor"
+      },
+      "text": {
+        "ru": "«Большая часть её краснела вереском, остальное было изрыто трясинами, торфяными ямами и бочагами; кое-где земля почернела после пала, а в одном месте стоял целый лес мёртвых сосен, как скелеты. Унылее пустыни человек не видывал; зато солдат там не было, а это нам и было нужно».",
+        "en": "‘Much of it was red with heather; much of the rest broken up with bogs and hags and peaty pools; some had been burnt black in a heath fire; and in another place there was quite a forest of dead firs, standing like skeletons. A wearier-looking desert man never saw; but at least it was clear of troops, which was our point.’"
+      },
+      "cite": {
+        "ru": "Гл. XXII, пер. для приложения",
+        "en": "Chapter XXII"
+      },
+      "note": {
+        "ru": "Пять дней перед этим беглецы прятались в ущелье Корринакиг. Пустошь переходили ползком, от куста к кусту, под палящим солнцем. Сейчас через Раннох тянется железная дорога, а торфяники всё те же.",
+        "en": "For five days before this they had hidden in the Heugh of Corrynakiegh. They crossed the moor crawling from bush to bush under a blazing sun. A railway now runs across Rannoch, but the bogs are the same."
+      },
+      "image": "img/05.webp",
+      "day": 17,
+      "pt": 9
+    },
+    {
+      "km": 270,
+      "title": {
+        "ru": "«Клетка Клюни»",
+        "en": "Cluny's Cage"
+      },
+      "text": {
+        "ru": "«Стены были плетёные и обросли мхом. Весь домик походил на яйцо и не то висел, не то стоял в этой крутой чаще на склоне, как осиное гнездо в зелёном боярышнике».",
+        "en": "‘The walls were of wattle and covered with moss. The whole house had something of an egg shape; and it half hung, half stood in that steep, hillside thicket, like a wasp’s nest in a green hawthorn.’"
+      },
+      "cite": {
+        "ru": "Гл. XXIII, пер. для приложения",
+        "en": "Chapter XXIII"
+      },
+      "note": {
+        "ru": "Вождь Клюни Макферсон прятался на склонах Бен-Алдера девять лет после восстания 1745 года; в сентябре 1746-го здесь ночевал принц Карл. В «Клетке» Алан проиграл Клюни в карты все их деньги.",
+        "en": "Cluny Macpherson hid on the slopes of Ben Alder for nine years after the Rising of 1745; Prince Charles stayed here in September 1746. In the Cage Alan lost all their money to Cluny at cards."
+      },
+      "image": "img/06.webp",
+      "day": 18,
+      "pt": 11
+    },
+    {
+      "km": 330,
+      "title": {
+        "ru": "Балквиддер",
+        "en": "Balquhidder"
+      },
+      "text": {
+        "ru": "«На третью ночь нам предстояло пройти западный край Балквиддера. Ночь выдалась ясная и холодная, в воздухе пахло заморозком, а северный ветер разогнал тучи, и звёзды горели ярко».",
+        "en": "‘The third night we were to pass through the western end of the country of Balquhidder. It came clear and cold, with a touch in the air like frost, and a northerly wind that blew the clouds away and made the stars bright.’"
+      },
+      "cite": {
+        "ru": "Гл. XXIV, пер. для приложения",
+        "en": "Chapter XXIV"
+      },
+      "note": {
+        "ru": "Здесь Дэвид слёг и почти месяц пролежал у Макларенов. Тут же Алан состязался на волынке с Робином Ойгом, сыном Роб Роя. Сам Роб Рой похоронен на кладбище в Балквиддере.",
+        "en": "Here David fell ill and lay nearly a month with the Maclarens; here too Alan held a piping match with Robin Oig, Rob Roy's son. Rob Roy himself is buried in Balquhidder kirkyard."
+      },
+      "image": "img/07.webp",
+      "day": 24,
+      "pt": 14
+    },
+    {
+      "km": 390,
+      "title": {
+        "ru": "Стерлинг",
+        "en": "Stirling"
+      },
+      "text": {
+        "ru": "«…выйдя к краю холмов, мы увидели под ногами всю Стерлингскую равнину, плоскую как блин, с городом и замком на холме посередине и луной над излучинами Форта. – Ну вот, – сказал Алан, – не знаю, важно ли тебе это, но ты снова в своей земле».",
+        "en": "‘…coming to the edge of the hills saw the whole Carse of Stirling underfoot, as flat as a pancake, with the town and castle on a hill in the midst of it, and the moon shining on the Links of Forth. “Now,” said Alan, “I kenna if ye care, but ye’re in your own land again.”’"
+      },
+      "cite": {
+        "ru": "Гл. XXVI, пер. для приложения",
+        "en": "Chapter XXVI"
+      },
+      "note": {
+        "ru": "Целый день они пролежали на островке в устье Аллан-Уотер, слушая барабаны замка. Старый мост в Стерлинге охранял часовой, и пришлось идти в обход по северному берегу Форта. Мост стоит и сейчас.",
+        "en": "They lay a whole day on an islet in the Allan Water, hearing the castle drums. A sentry guarded the old bridge at Stirling, so they went round along the north shore of the Forth. The bridge still stands."
+      },
+      "image": "img/08.webp",
+      "day": 54.8,
+      "pt": 16
+    },
+    {
+      "km": 425,
+      "title": {
+        "ru": "Лаймкилнс",
+        "en": "Limekilns"
+      },
+      "text": {
+        "ru": "«Это местечко у самой воды, и оттуда через залив видно город Куинсферри. Над обоими поднимался дым, и над другими деревнями и фермами вокруг. На полях шла жатва; на якоре стояли два корабля, по заливу сновали лодки».",
+        "en": "‘This is a place that sits near in by the water-side, and looks across the Hope to the town of the Queensferry. Smoke went up from both of these, and from other villages and farms upon all hands. The fields were being reaped; two ships lay anchored, and boats were coming and going on the Hope.’"
+      },
+      "cite": {
+        "ru": "Гл. XXVI, пер. для приложения",
+        "en": "Chapter XXVI"
+      },
+      "note": {
+        "ru": "Ночью мимо Аллоа, Клакманнана и Калросса беглецы пришли сюда к десяти утра. Девушка из трактира потом тайком перевезла их на лодке на южный берег, к Карриден.",
+        "en": "By night, past Alloa, Clackmannan and Culross, they came here at ten in the morning. The lass from the inn later rowed them secretly across to the south shore near Carriden."
+      },
+      "image": "img/09.webp",
+      "day": 56.4,
+      "pt": 18
+    },
+    {
+      "km": 445,
+      "title": {
+        "ru": "Куинсферри",
+        "en": "Queensferry"
+      },
+      "text": {
+        "ru": "«Я шёл по длинной улице Куинсферри, когда солнце ещё не взошло. Городок был выстроен неплохо, дома из доброго камня, многие под шифером… но в целом мне стало стыдно своих грязных лохмотьев».",
+        "en": "‘I was in the long street of Queensferry before the sun was up. It was a fairly built burgh, the houses of good stone, many slated… but take it altogether, it put me to shame for my foul tatters.’"
+      },
+      "cite": {
+        "ru": "Гл. XXVII, пер. для приложения",
+        "en": "Chapter XXVII"
+      },
+      "note": {
+        "ru": "Здесь жил стряпчий Ранкейлор, и здесь же, в трактире «Хоуз», Дэвида когда-то заманили на бриг. Трактир стоит и сейчас, под Фортским мостом. «Сегодня 24 августа», – говорит Ранкейлор.",
+        "en": "Here lived Mr Rankeillor the lawyer, and here, at the Hawes Inn, David had been lured onto the brig. The inn still stands beneath the Forth Bridge. ‘We are now at August the 24th,’ says Rankeillor."
+      },
+      "image": "img/10.webp",
+      "day": 58.2,
+      "pt": 20
+    },
+    {
+      "km": 460,
+      "title": {
+        "ru": "Эдинбург",
+        "en": "Edinburgh"
+      },
+      "text": {
+        "ru": "«– Ну, прощай, – сказал Алан и протянул мне левую руку. – Прощай, – сказал я, слегка пожал её и пошёл вниз по склону… Рука Провидения привела меня, бредущего наугад, к самым дверям Британского льняного банка».",
+        "en": "‘“Well, good-bye,” said Alan, and held out his left hand. “Good-bye,” said I, and gave the hand a little grasp, and went off down hill… The hand of Providence brought me in my drifting to the very doors of the British Linen Company’s bank.’"
+      },
+      "cite": {
+        "ru": "Гл. XXX, пер. для приложения",
+        "en": "Chapter XXX"
+      },
+      "note": {
+        "ru": "Друзья расстались на холме Корсторфин, у места под названием «Отдохни и скажи спасибо». Там, у дороги, теперь стоит памятник Алану и Дэвиду. Продолжение – в романе «Катриона».",
+        "en": "The friends parted on Corstorphine Hill, at the spot called Rest-and-be-Thankful; a statue of Alan and David now stands by the road there. The story goes on in Catriona."
+      },
+      "image": "img/11.webp",
+      "day": 59.5,
+      "pt": 21
+    }
+  ]
+}
