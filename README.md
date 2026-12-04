@@ -17,11 +17,12 @@ Pick a book from the shelf, and your everyday steps become the kilometres of its
 
 - **23 routes of every length.** From a 3 km walk with Little Red-Cap to 40 000 km around the world with Phileas Fogg. Novels (Dickens, Stevenson, Verne, Twain, Turgenev, Lermontov), tales and legends (the Grimms, Oz, Gogol's *Christmas Eve*), chronicles (Chaucer, Radishchev, Bashō) and real trails (the West Highland Way, Hadrian's Wall, the Tour du Mont Blanc, the Camino, the Kumano Kodo).
 - **Editions for the long roads.** The full edition in real kilometres, or the abridged one at 1:10 and the pocket one at 1:100.
-- **The hero's shadow.** A second bookmark on the map shows where the hero would be at their own pace. Overtake Phileas Fogg or fall behind – nobody minds.
+- **The hero's shadow.** A second bookmark on the map shows where the hero would be at their own pace. Overtake Phileas Fogg or fall behind – nobody minds; if he gets ahead, he waits for you at the next stage.
 - **A page for every stage.** A picture, a quote from the book, and «In real life»: what is in that place now.
 - **The walking diary.** A streak of lanterns for the days you reach your goal, the last 30 days, a calendar, the hours and weekdays you walk most, your records.
 - **Postcards.** A finished stage, a finished route or your week, as a postcard to send or keep in the gallery.
 - **Your own routes.** Make one in the app with your own pictures, or open a `.pagewalk` file someone sent you. See [docs/ROUTE_FORMAT.md](docs/ROUTE_FORMAT.md).
+- **A home-screen widget and a light theme.** The painting of where you are, steps today and how far to the next stage; dark, light or as the phone has it.
 - **Steps from the phone, a watch or a band.** The phone's step counter, plus Health Connect if you like. When both count, the day takes the larger number, so nothing is counted twice.
 
 <p align="center">

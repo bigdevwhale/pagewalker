@@ -94,8 +94,8 @@ fun RoadMap(s: RunState, heroKm: Double?, modifier: Modifier = Modifier, onStage
             clipRect {
                 img?.let { drawImage(it, dstOffset = IntOffset(f.left.toInt(), f.top.toInt()), dstSize = IntSize(f.width.toInt(), f.height.toInt())) }
                 // evening over the map, deeper at the edges, so the lights read
-                drawRect(Ink.veil.copy(alpha = 0.22f))
-                drawRect(Brush.radialGradient(listOf(Color.Transparent, Ink.veil.copy(alpha = 0.55f)), Offset(size.width / 2, size.height / 2), max(size.width, size.height) * 0.75f))
+                drawRect(Ink.dusk.copy(alpha = 0.22f))
+                drawRect(Brush.radialGradient(listOf(Color.Transparent, Ink.dusk.copy(alpha = 0.55f)), Offset(size.width / 2, size.height / 2), max(size.width, size.height) * 0.75f))
 
                 fun pt(p: Pair<Float, Float>) = Offset(f.left + p.first * f.width, f.top + p.second * f.height)
 

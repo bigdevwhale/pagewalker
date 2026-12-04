@@ -116,7 +116,7 @@ fun MainButton(text: String, modifier: Modifier = Modifier, onClick: () -> Unit)
         modifier.heightIn(min = 52.dp).clip(RoundedCornerShape(26.dp)).background(Ink.ribbon).tap(onClick).padding(horizontal = 18.dp, vertical = 12.dp),
         contentAlignment = Alignment.Center,
     ) {
-        Text(text, style = Type.body.copy(color = Ink.paper, fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center))
+        Text(text, style = Type.body.copy(color = Ink.onRibbon, fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center))
     }
 }
 

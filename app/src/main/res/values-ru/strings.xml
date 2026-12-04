@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Книгоходцы</string>
+    <string name="widget_name">В пути</string>
+    <string name="widget_about">Где вы на маршруте, шаги за сегодня и сколько до следующего этапа</string>
 </resources>

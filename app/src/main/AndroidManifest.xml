@@ -85,6 +85,13 @@
             android:exported="false"
             android:foregroundServiceType="health" />
 
+        <receiver android:name=".work.PathWidget" android:exported="false" android:label="@string/widget_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_path" />
+        </receiver>
+
         <receiver android:name=".work.Power" android:exported="false">
             <intent-filter>
                 <action android:name="android.intent.action.ACTION_SHUTDOWN" />

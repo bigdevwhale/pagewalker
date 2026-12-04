@@ -83,6 +83,23 @@ class EngineTest {
         assertNull(Engine.heroKm(st.copy(route = route("b", 0.0, 100.0)), at(day0 + 5, 0)))
     }
 
+    @Test fun heroWaitsAtTheNextStopAndGoesOnWhenTheWalkerComes() {
+        // stages at 0, 20, 60, 100 km, ten days for all of it: 10 km a day
+        val a = route("a", 0.0, 20.0, 60.0, 100.0).copy(heroDays = 10.0)
+        val w = World(start = day0, settings = Settings(onboarded = true, height = 100),
+            runs = listOf(Run("r1", "a", at(day0, 0))), hand = listOf(Hold("r1", at(day0, 0))))
+        // the walker has not moved: on day 5 the hero stands waiting at the first stop, not at 50 km
+        val idle = Engine.snapshot(w, mapOf("a" to a), at(day0 + 5, 0), zone).runs.getValue("r1")
+        assertEquals(Engine.Hero(20.0, 1), Engine.hero(idle, at(day0 + 5, 0)))
+        assertEquals(10.0, Engine.hero(idle, at(day0 + 1, 0))!!.km, 1e-6)
+        // the walker reaches 20 km late on day 4 (10 000 steps × 0.415 m × 5 days = 20.75 km): he sets off again from there
+        val days = (0L until 5L).associate { day0 + it to day() }
+        val walked = Engine.snapshot(w.copy(days = days), mapOf("a" to a), at(day0 + 6, 0), zone).runs.getValue("r1")
+        val h = Engine.hero(walked, at(day0 + 6, 0))!!
+        assertNull(h.waits)
+        assertTrue(h.km in 30.0..36.0)   // off on day 4 at about 16:00, ten km a day since
+    }
+
     @Test fun gradesAndRanks() {
         assertEquals(Grade.of(3.2), route("a", 0.0, 3.2).grade)
         assertEquals(0, Engine.rank(0.0))

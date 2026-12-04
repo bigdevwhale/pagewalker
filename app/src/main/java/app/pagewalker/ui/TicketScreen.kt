@@ -202,7 +202,7 @@ fun FormularSheet(s: RunState) {
                             else Text("–", style = Type.small.copy(color = Ink.inkFaint))
                         }
                     }
-                    Canvas(Modifier.fillMaxWidth().height(1.dp)) { drawLine(Color(0x33EDE5D4), Offset(0f, 0f), Offset(size.width, 0f), 1f) }
+                    Canvas(Modifier.fillMaxWidth().height(1.dp)) { drawLine(Ink.ink.copy(alpha = 0.2f), Offset(0f, 0f), Offset(size.width, 0f), 1f) }
                 }
                 if (s.finished) {
                     Gap(14.dp)

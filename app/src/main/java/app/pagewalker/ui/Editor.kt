@@ -219,7 +219,7 @@ private fun Field(value: String, set: (String) -> Unit, label: String, lines: In
         keyboardOptions = if (number) KeyboardOptions(keyboardType = KeyboardType.Decimal) else KeyboardOptions.Default,
         colors = OutlinedTextFieldDefaults.colors(
             focusedBorderColor = Ink.ink, unfocusedBorderColor = Ink.paperEdge, cursorColor = Ink.ribbon,
-            focusedLabelColor = Ink.ink, focusedContainerColor = Color(0x14FFFFFF), unfocusedContainerColor = Color(0x0AFFFFFF), focusedTextColor = Ink.ink, unfocusedTextColor = Ink.ink, unfocusedLabelColor = Ink.inkSoft,
+            focusedLabelColor = Ink.ink, focusedContainerColor = Ink.ink.copy(alpha = 0.08f), unfocusedContainerColor = Ink.ink.copy(alpha = 0.04f), focusedTextColor = Ink.ink, unfocusedTextColor = Ink.ink, unfocusedLabelColor = Ink.inkSoft,
         ),
     )
 }

@@ -76,6 +76,7 @@ fun SettingsScreen(w: World) {
     val store = app.store
     val scope = rememberCoroutineScope()
     val s = w.settings
+    val themes = listOf(tr("Тёмное", "Dark"), tr("Светлое", "Light"), tr("Как в телефоне", "As the phone"))
     var refresh by remember { mutableIntStateOf(0) }
     var hcAllowed by remember { mutableStateOf(false) }
     LaunchedEffect(refresh) { hcAllowed = runCatching { app.health.allowed() }.getOrDefault(false) }
@@ -143,6 +144,7 @@ fun SettingsScreen(w: World) {
 
                 Section(tr("Приложение", "The app"))
                 Line(tr("Язык", "Language"), langs[tags.indexOf(currentLanguage()).coerceAtLeast(0)]) { pick = "lang" }
+                Line(tr("Оформление", "Look"), themes[s.theme.coerceIn(0, 2)].lowercase()) { pick = "theme" }
                 Line(tr("Расстояния", "Distances"), if (s.miles) tr("мили", "miles") else tr("километры", "kilometres")) { pick = "units" }
                 Toggle(tr("Уведомлять об этапах", "Tell me about new stages"), s.notify) { v ->
                     store.settings { it.copy(notify = v) }
@@ -173,6 +175,7 @@ fun SettingsScreen(w: World) {
     // the choices, as short dialogs
     when (pick) {
         "lang" -> PickDialog(tr("Язык", "Language"), langs, tags.indexOf(currentLanguage()).coerceAtLeast(0), { pick = null }) { setLanguage(tags[it]) }
+        "theme" -> PickDialog(tr("Оформление", "Look"), themes, s.theme.coerceIn(0, 2), { pick = null }) { i -> store.settings { it.copy(theme = i) } }
         "units" -> PickDialog(tr("Расстояния", "Distances"), listOf(tr("Километры", "Kilometres"), tr("Мили", "Miles")), if (s.miles) 1 else 0, { pick = null }) { i ->
             store.settings { it.copy(miles = i == 1) }
         }

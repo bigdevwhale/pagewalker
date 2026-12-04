@@ -76,7 +76,8 @@ private fun OnTheWay(w: World, snap: Snapshot, s: RunState) {
     val r = s.route
     val opened = (w.opened[s.run.id] ?: 0)
     val now = System.currentTimeMillis()
-    val hero = remember(s, now / 60_000) { Engine.heroKm(s, now) }
+    val heroAt = remember(s, now / 60_000) { Engine.hero(s, now) }
+    val hero = heroAt?.km
 
     // «while you were away»: what was walked since the walker last looked
     var away by remember { mutableStateOf<Double?>(null) }
@@ -122,11 +123,13 @@ private fun OnTheWay(w: World, snap: Snapshot, s: RunState) {
             else Caption(tr("Этап ${s.current} из ${r.stages.size - 1}", "Stage ${s.current} of ${r.stages.size - 1}"), color = Ink.ribbon)
             Text(r.stages[s.current].title.text, style = Type.title.copy(fontSize = 32.sp, lineHeight = 37.sp, shadow = SHADOW), maxLines = 2, overflow = TextOverflow.Ellipsis)
             // the hero's shadow, in words
-            hero?.let { hk ->
+            heroAt?.let { ha ->
+                val hk = ha.km
                 val who = r.hero.text.ifBlank { tr("Герой", "The hero") }
                 val d = hk - s.km
                 val line = when {
                     s.finished -> null
+                    ha.waits != null && d > 0.05 -> tr("$who ждёт вас у этапа «${r.stages[ha.waits].title.text}» – ещё ${distU(d)}", "$who is waiting for you at “${r.stages[ha.waits].title.text}”, ${distU(d)} on")
                     hk >= s.total -> tr("$who уже у цели. Догоняйте!", "$who is already there. Catch up!")
                     d > 0.05 -> tr("$who впереди на ${distU(d)}", "$who is ${distU(d)} ahead")
                     d < -0.05 -> tr("Вы обгоняете: $who позади на ${distU(-d)}", "You are ahead: $who is ${distU(-d)} behind")
@@ -183,7 +186,9 @@ fun MapSheet(s: RunState) {
     }
 }
 
-val SHADOW = androidx.compose.ui.graphics.Shadow(androidx.compose.ui.graphics.Color(0xCC000000), androidx.compose.ui.geometry.Offset(0f, 2f), 10f)
+/** A soft halo behind words over a painting: dark at dusk, paper-light by day. */
+val SHADOW get() = if (Ink.light) androidx.compose.ui.graphics.Shadow(androidx.compose.ui.graphics.Color(0xE6F4EEE2), androidx.compose.ui.geometry.Offset(0f, 1f), 12f)
+    else androidx.compose.ui.graphics.Shadow(androidx.compose.ui.graphics.Color(0xCC000000), androidx.compose.ui.geometry.Offset(0f, 2f), 10f)
 val TABS_H = 70.dp
 
 /** Nothing in hand: a few books to start with, and the way to the shelf. */

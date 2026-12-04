@@ -6,6 +6,18 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.1.0] - 2026-12-04
+
+- The hero no longer runs far ahead: at each stage he reaches before you, he waits until you get there, then sets off again (#3).
+- A home-screen widget: the painting of where you are, the book in hand, steps today and how far to the next stage (#2).
+- A light theme: Settings → Look → dark, light or as the phone has it (#1).
+
+<!-- tg
+Книгоходцы 1.1.0: герой больше не убегает далеко вперёд – он ждёт вас на ближайшем этапе и идёт дальше, когда вы дойдёте.
+Появился виджет на главный экран: картина этапа, шаги за сегодня и сколько осталось до следующей остановки.
+Есть светлая тема: Настройки → Оформление.
+-->
+
 ## [1.0.0] - 2026-12-03
 
 First release.

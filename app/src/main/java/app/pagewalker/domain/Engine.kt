@@ -109,23 +109,51 @@ object Engine {
         return days.average().coerceAtLeast(1.0)
     }
 
+    /** The hero now: how far along, and the stage where he stands waiting for the walker (null while on the move). */
+    data class Hero(val km: Double, val waits: Int?)
+
+    fun heroKm(s: RunState, now: Long): Double? = hero(s, now)?.km
+
     /**
-     * Where the hero would be now, walking at his own pace from the day the run started: by the days given at the
-     * stages if there are any, else evenly over [Route.heroDays]. Null for routes without a hero's timetable.
+     * Where the hero is now, travelling at his own pace from the day the run started (by the days given at the
+     * stages if there are any, else evenly over [Route.heroDays]) – but never running away (#3): at every stage he
+     * reaches before the walker he waits, and sets off again only when the walker gets there. So he is at most one
+     * stop ahead, and catching him up always means something. Null for routes without a hero's timetable.
      */
-    fun heroKm(s: RunState, now: Long): Double? {
+    fun hero(s: RunState, now: Long): Hero? {
         val r = s.route
         val marks = mutableListOf(0.0 to 0.0)
-        r.stages.forEach { st -> st.day?.let { marks += it to st.km } }
+        r.stages.forEach { st -> st.day?.let { if (st.km > marks.last().second || it > marks.last().first) marks += it to st.km } }
         r.heroDays?.let { if (marks.last().second < r.km) marks += it to r.km }
         if (marks.size < 2 || marks.last().second < r.km) return null
-        val days = (now - s.run.startedAt) / 86_400_000.0 * s.scale
-        val i = marks.indexOfLast { it.first <= days }
-        if (i >= marks.size - 1) return s.total
-        val (d0, k0) = marks[i]
-        val (d1, k1) = marks[i + 1]
-        val f = if (d1 > d0) (days - d0) / (d1 - d0) else 1.0
-        return (k0 + (k1 - k0) * f) / s.scale
+        // the hero's own day at a km of the route, and the km at a day of his
+        fun dayAt(km: Double): Double {
+            val i = marks.indexOfLast { it.second <= km }.coerceIn(0, marks.size - 2)
+            val (d0, k0) = marks[i]; val (d1, k1) = marks[i + 1]
+            return if (k1 > k0) d0 + (d1 - d0) * ((km - k0) / (k1 - k0)).coerceIn(0.0, 1.0) else d1
+        }
+        fun kmAt(day: Double): Double {
+            val i = marks.indexOfLast { it.first <= day }
+            if (i >= marks.size - 1) return r.km
+            val (d0, k0) = marks[i]; val (d1, k1) = marks[i + 1]
+            return k0 + (k1 - k0) * (if (d1 > d0) ((day - d0) / (d1 - d0)).coerceIn(0.0, 1.0) else 1.0)
+        }
+        val dayMs = 86_400_000.0 / s.scale   // a day of his in real time: the abridged editions go faster
+        var leave = s.run.startedAt.toDouble()
+        for (i in 0 until r.stages.size - 1) {
+            val k0 = r.stages[i].km; val k1 = r.stages[i + 1].km
+            val d0 = dayAt(k0); val d1 = dayAt(k1)
+            val arrive = leave + (d1 - d0) * dayMs
+            if (now < arrive) {
+                val day = d0 + (now - leave) / dayMs
+                return Hero(kmAt(day).coerceIn(k0, k1) / s.scale, null)
+            }
+            val walkerThere = s.reachedAt.getOrNull(i + 1)
+            if (walkerThere == null) return Hero(k1 / s.scale, if (i + 1 < r.stages.size - 1) i + 1 else null)
+            leave = maxOf(arrive, walkerThere.toDouble())
+            if (now < leave) return Hero(k1 / s.scale, i + 1)
+        }
+        return Hero(s.total, null)
     }
 
     /** How many days the hero took, for the book sheet. */

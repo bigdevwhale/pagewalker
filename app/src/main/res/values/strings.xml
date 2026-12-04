@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Pagewalker</string>
+    <string name="widget_name">On the way</string>
+    <string name="widget_about">Where you are on the road, steps today and how far to the next stage</string>
 </resources>

@@ -119,7 +119,7 @@ fun BookSheet(r: Route, w: World, snap: Snapshot) {
                 val time = if (d < 1) tr("${(d * 24).roundToInt().coerceAtLeast(1)} ч", "${(d * 24).roundToInt().coerceAtLeast(1)} h")
                 else "${fmt(d)} ${daysWord(d.roundToInt())}"
                 Gap(8.dp)
-                Text(tr("$who: $time в пути. Тень пойдёт по карте рядом с вами.", "$who: $time on the road. The shadow will walk beside you."), style = Type.small)
+                Text(tr("$who: $time в пути. Тень героя пойдёт по карте рядом с вами, а уйдя вперёд, подождёт на ближайшей остановке.", "$who: $time on the road. The hero's shadow walks the map beside you and, if it gets ahead, waits at the next stop."), style = Type.small)
             }
 
             if (r.editions.size > 1 && open == null) {

@@ -80,6 +80,8 @@ data class Settings(
     val hints: Set<String> = emptySet(),
     /** Steps a day that keep the streak going. */
     val goal: Int = Stats.GOAL,
+    /** 0 – dusk (dark), 1 – day (light), 2 – as the phone has it. */
+    val theme: Int = 0,
 ) {
     /** Metres per step: 0.415 × height, the usual walking estimate. */
     val stride: Double get() = 0.415 * height / 100.0

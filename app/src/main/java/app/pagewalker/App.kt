@@ -11,10 +11,13 @@ import app.pagewalker.domain.Lang
 import app.pagewalker.domain.Snapshot
 import app.pagewalker.work.HealthSteps
 import app.pagewalker.work.StepSensor
+import app.pagewalker.work.PathWidget
 import app.pagewalker.work.StepWorker
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.launch
 import java.time.LocalDate
 
 class App : Application() {
@@ -33,6 +36,10 @@ class App : Application() {
         library = Library(this).also { it.reload() }
         store = Store(this, scope)
         if (!BuildConfig.DEMO) StepWorker.schedule(this)
+        // the home-screen widget follows the steps and the route in hand, a moment after they settle
+        scope.launch(kotlinx.coroutines.Dispatchers.Default) {
+            store.world.collectLatest { kotlinx.coroutines.delay(1500); PathWidget.refresh(this@App) }
+        }
     }
 
     fun snapshot(): Snapshot = Engine.snapshot(store.now(), library.now())

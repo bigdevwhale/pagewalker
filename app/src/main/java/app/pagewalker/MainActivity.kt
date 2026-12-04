@@ -20,6 +20,8 @@ import app.pagewalker.domain.tr
 import app.pagewalker.ui.Root
 import app.pagewalker.ui.Tab
 import app.pagewalker.ui.Ui
+import app.pagewalker.ui.kit.Ink
+import app.pagewalker.work.PathWidget
 import app.pagewalker.ui.kit.PagewalkerTheme
 import app.pagewalker.ui.kit.Still
 import kotlinx.coroutines.Dispatchers
@@ -39,7 +41,19 @@ class MainActivity : AppCompatActivity() {
         Ui.welcome = !store.now().settings.onboarded
         val t = android.graphics.Color.TRANSPARENT
         enableEdgeToEdge(statusBarStyle = SystemBarStyle.dark(t), navigationBarStyle = SystemBarStyle.dark(t))
-        setContent { PagewalkerTheme { Root() } }
+        setContent {
+            // the light theme (#1): chosen in settings, or following the phone
+            val theme = androidx.compose.runtime.produceState(store.now().settings.theme) { store.world.collect { value = it.settings.theme } }.value
+            val sys = androidx.compose.foundation.isSystemInDarkTheme()
+            val light = theme == 1 || (theme == 2 && !sys)
+            Ink.light = light
+            androidx.compose.runtime.LaunchedEffect(light) {
+                androidx.core.view.WindowCompat.getInsetsController(window, window.decorView).run {
+                    isAppearanceLightStatusBars = light; isAppearanceLightNavigationBars = light
+                }
+            }
+            PagewalkerTheme { Root() }
+        }
         handle(intent)
     }
 
@@ -105,6 +119,11 @@ class MainActivity : AppCompatActivity() {
             "map" -> { Ui.tab = Tab.PATH; Ui.map = arg.ifEmpty { "r2" } }
             "editor" -> { Ui.tab = Tab.SHELF; Ui.editor = arg }
             "diary" -> { Ui.tab = Tab.TICKET; Ui.diary = true }
+            "widget" -> withContext(Dispatchers.Default) {
+                // the widget's preview for the picker: 4 × 2 cells
+                val (bmp, _) = PathWidget.picture(this@MainActivity, 300, 150)
+                java.io.File(getExternalFilesDir(null), "widget.png").outputStream().use { bmp.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
+            }
             "hints" -> { store.settings { it.copy(hints = emptySet()) }; Ui.tab = Tab.PATH }
             "postcard" -> {
                 Ui.tab = Tab.TICKET
