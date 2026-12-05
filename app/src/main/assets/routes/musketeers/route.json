@@ -1,0 +1,382 @@
+{
+  "format": 1,
+  "id": "musketeers",
+  "kind": "novel",
+  "title": {
+    "ru": "Три мушкетёра",
+    "en": "The Three Musketeers"
+  },
+  "author": {
+    "ru": "Александр Дюма",
+    "en": "Alexandre Dumas"
+  },
+  "about": {
+    "ru": "1625 год. Юный гасконец д'Артаньян едет из Тарба в Париж с письмом к капитану мушкетёров, теряет письмо, находит трёх друзей, а потом скачет в Лондон за алмазными подвесками королевы. Километры – по нынешним дорогам, около 1750 км. Дорогу из Тарба Дюма не датирует, её тень проходит по 40 км в день; месяцы в Париже до скачки за подвесками тень пропускает, а сама скачка идёт по часам романа. Цитаты в переводе для приложения.",
+    "en": "1625. Young d'Artagnan of Gascony rides from Tarbes to Paris with a letter to the captain of the Musketeers, loses the letter, finds three friends, and then rides to London for the Queen's diamond studs. The kilometres follow today's roads, about 1,750 km. Dumas gives no dates for the road from Tarbes, so the shadow does it at 40 km a day; it skips the months in Paris before the ride for the studs, and the ride itself keeps to the novel's hours. English quotes from the Project Gutenberg translation."
+  },
+  "license": "public-domain",
+  "source": "https://www.gutenberg.org/ebooks/13951",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 1749,
+    "basis": "real"
+  },
+  "hero": {
+    "ru": "д'Артаньян",
+    "en": "d'Artagnan"
+  },
+  "hero_days": 29.4,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [
+        0.22,
+        0.85
+      ],
+      [
+        0.45,
+        0.585
+      ],
+      [
+        0.52,
+        0.425
+      ],
+      [
+        0.545,
+        0.435
+      ],
+      [
+        0.66,
+        0.335
+      ],
+      [
+        0.48,
+        0.3
+      ],
+      [
+        0.59,
+        0.25
+      ],
+      [
+        0.43,
+        0.18
+      ],
+      [
+        0.5,
+        0.115
+      ],
+      [
+        0.73,
+        0.045
+      ],
+      [
+        0.45,
+        0.065
+      ],
+      [
+        0.22,
+        0.13
+      ],
+      [
+        0.32,
+        0.225
+      ],
+      [
+        0.47,
+        0.37
+      ],
+      [
+        0.56,
+        0.405
+      ]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Тарб",
+        "en": "Tarbes"
+      },
+      "text": {
+        "ru": "«Вы молоды, вы должны быть храбры по двум причинам: во-первых, вы гасконец, а во-вторых, вы мой сын. Не бойтесь случая и ищите приключений».",
+        "en": "‘You are young. You ought to be brave for two reasons: the first is that you are a Gascon, and the second is that you are my son. Never fear quarrels, but seek adventures.’"
+      },
+      "note": {
+        "ru": "Отец даёт д'Артаньяну в дорогу три подарка: пятнадцать экю, старого жёлтого мерина и письмо к капитану мушкетёров де Тревилю. Настоящий д'Артаньян, Шарль де Бац-Кастельмор, родился в замке Кастельмор у деревни Люпиак в Гаскони; в Люпиаке есть его музей.",
+        "en": "His father gives d'Artagnan three presents for the road: fifteen crowns, an old yellow horse and a letter to M. de Tréville, captain of the Musketeers. The real d'Artagnan, Charles de Batz-Castelmore, was born at the Château de Castelmore near the village of Lupiac in Gascony; Lupiac has a small museum about him."
+      },
+      "cite": {
+        "ru": "Гл. I, пер. для приложения",
+        "en": "Chapter I"
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 670,
+      "title": {
+        "ru": "Мён-на-Луаре",
+        "en": "Meung-sur-Loire"
+      },
+      "text": {
+        "ru": "«Эта лошадь была, или, вернее, в молодости была, лютиком, – продолжал незнакомец… – Иной смеётся над конём, а над хозяином посмеяться не посмеет! – вскричал юный подражатель Тревиля в ярости».",
+        "en": "‘This horse is decidedly, or rather has been in his youth, a buttercup,’ resumed the stranger… ‘There are people who laugh at the horse that would not dare to laugh at the master,’ cried the young emulator of the furious Tréville."
+      },
+      "note": {
+        "ru": "В трактире «Вольный мельник» незнакомец со шрамом на виске смеётся над жёлтой лошадью. Д'Артаньяна избивают, а письмо к Тревилю исчезает. Это граф Рошфор, человек кардинала, и здесь же д'Артаньян впервые видит миледи. В Мёне до сих пор стоит замок епископов Орлеанских над Луарой.",
+        "en": "At the Jolly Miller inn a stranger with a scar on his temple laughs at the yellow horse. D'Artagnan is beaten, and his letter to Tréville vanishes. The stranger is the Comte de Rochefort, the Cardinal's man, and here d'Artagnan first glimpses Milady. Meung still has the castle of the bishops of Orléans above the Loire."
+      },
+      "cite": {
+        "ru": "Гл. I, пер. для приложения",
+        "en": "Chapter I"
+      },
+      "image": "img/02.webp",
+      "day": 17,
+      "pt": 1
+    },
+    {
+      "km": 820,
+      "title": {
+        "ru": "Особняк де Тревиля",
+        "en": "M. de Tréville's hôtel"
+      },
+      "text": {
+        "ru": "«Двор его особняка на улице Старой Голубятни походил на лагерь – с шести часов утра летом и с восьми зимой. Пятьдесят–шестьдесят мушкетёров, которые, казалось, сменяли друг друга, чтобы число их всегда было внушительным, прохаживались тут не переставая».",
+        "en": "‘The court of his hôtel, situated in the Rue du Vieux-Colombier, resembled a camp from by six o'clock in the morning in summer and eight o'clock in winter. From fifty to sixty Musketeers, who appeared to replace one another in order always to present an imposing number, paraded constantly, armed to the teeth and ready for anything.’"
+      },
+      "note": {
+        "ru": "Без письма Тревиль всё равно принимает земляка, но в мушкетёры его пока не берёт. Выскочив за Рошфором, д'Артаньян за пять минут набивается на три дуэли: с Атосом, Портосом и Арамисом. Улица Старой Голубятни (rue du Vieux-Colombier) существует и сейчас, у площади Сен-Сюльпис.",
+        "en": "Letter or no letter, Tréville receives his fellow Gascon, though he cannot make him a Musketeer yet. Dashing out after Rochefort, d'Artagnan gets himself three duels in five minutes: with Athos, Porthos and Aramis. The Rue du Vieux-Colombier is still there, by the Place Saint-Sulpice."
+      },
+      "cite": {
+        "ru": "Гл. II, пер. для приложения",
+        "en": "Chapter II"
+      },
+      "image": "img/03.webp",
+      "day": 21,
+      "pt": 2
+    },
+    {
+      "km": 822,
+      "title": {
+        "ru": "Кармы-Дешо",
+        "en": "The Carmes-Deschaux"
+      },
+      "text": {
+        "ru": "«Господа, – сказал он, – позвольте мне поправить вас. Вы сказали, что вас только трое, но мне кажется, что нас четверо».",
+        "en": "‘Gentlemen,’ said he, ‘allow me to correct your words, if you please. You said you were but three, but it appears to me we are four.’"
+      },
+      "note": {
+        "ru": "У монастыря босоногих кармелитов вместо дуэли появляются гвардейцы кардинала, и д'Артаньян становится на сторону мушкетёров. Так начинается дружба четверых. От монастыря осталась церковь Сен-Жозеф-де-Карм на улице Вожирар, рядом с Люксембургским садом.",
+        "en": "At the convent of the Discalced Carmelites the Cardinal's Guards turn up instead of a duel, and d'Artagnan takes the Musketeers' side. So the friendship of the four begins. The convent's church, Saint-Joseph-des-Carmes, still stands on the Rue de Vaugirard by the Luxembourg Gardens."
+      },
+      "cite": {
+        "ru": "Гл. V, пер. для приложения",
+        "en": "Chapter V"
+      },
+      "image": "img/04.webp",
+      "day": 21.5,
+      "pt": 3
+    },
+    {
+      "km": 865,
+      "title": {
+        "ru": "Шантийи",
+        "en": "Chantilly"
+      },
+      "text": {
+        "ru": "«– Одним меньше! – сказал Атос, проехав пятьсот шагов… – Я всегда говорил, что этот гасконец – кладезь мудрости, – пробормотал Атос».",
+        "en": "‘There goes one!’ cried Athos, at the end of five hundred paces… ‘I always said that this cadet from Gascony was a well of wisdom,’ murmured Athos; and the travelers continued their route."
+      },
+      "note": {
+        "ru": "Королева подарила герцогу Бекингему двенадцать алмазных подвесок, а кардинал подсказал королю попросить её надеть их на бал. Четверо скачут в Лондон. Уже в Шантийи, в трактире под вывеской святого Мартина, Портоса втягивают в дуэль, и дальше едут трое. Сегодня Шантийи знаменит замком и Большими конюшнями.",
+        "en": "The Queen has given the Duke of Buckingham twelve diamond studs, and the Cardinal has prompted the King to ask her to wear them at a ball. The four ride for London. Already at Chantilly, at an inn with a sign of St Martin, Porthos is drawn into a duel, and three ride on. Today Chantilly is famous for its château and the Great Stables."
+      },
+      "cite": {
+        "ru": "Гл. XX, пер. для приложения",
+        "en": "Chapter XX"
+      },
+      "image": "img/05.webp",
+      "day": 21.85,
+      "pt": 4
+    },
+    {
+      "km": 939,
+      "title": {
+        "ru": "Кревкёр",
+        "en": "Crèvecœur"
+      },
+      "text": {
+        "ru": "«Путники выбрали просёлки, надеясь, что там им меньше помешают, но в Кревкёре Арамис объявил, что не может ехать дальше. В самом деле, ему понадобилось всё мужество, которое он скрывал под изящной внешностью и учтивыми манерами, чтобы добраться сюда».",
+        "en": "‘The travelers had chosen crossroads in the hope that they might meet with less interruption; but at Crèvecœur, Aramis declared he could proceed no farther. In fact, it required all the courage which he concealed beneath his elegant form and polished manners to bear him so far.’"
+      },
+      "note": {
+        "ru": "За Бове на дороге их обстреляли из засады люди, будто бы чинившие мостовую. Арамиса ранили в плечо, и в Кревкёре его оставляют в трактире со слугой Базеном. Кревкёр-ле-Гран – маленький городок в Пикардии с замком XVI века.",
+        "en": "Past Beauvais men pretending to mend the road fire on them from ambush. Aramis is shot in the shoulder, and at Crèvecœur they leave him at a tavern with his servant Bazin. Crèvecœur-le-Grand is a small Picardy town with a sixteenth-century château."
+      },
+      "cite": {
+        "ru": "Гл. XX, пер. для приложения",
+        "en": "Chapter XX"
+      },
+      "image": "img/06.webp",
+      "day": 22.3,
+      "pt": 5
+    },
+    {
+      "km": 979,
+      "title": {
+        "ru": "Амьен",
+        "en": "Amiens"
+      },
+      "text": {
+        "ru": "«Прибыли в Амьен в полночь и остановились в гостинице «Золотая лилия». Хозяин имел вид честнейшего человека на свете; он встретил путников со свечой в одной руке и с ночным колпаком в другой».",
+        "en": "‘They arrived at Amiens at midnight, and alighted at the auberge of the Golden Lily. The host had the appearance of as honest a man as any on earth. He received the travelers with his candlestick in one hand and his cotton nightcap in the other.’"
+      },
+      "note": {
+        "ru": "Наутро хозяин объявляет монету Атоса фальшивой, и на Атоса бросаются вооружённые люди. Д'Артаньян с Планше скачут дальше одни. Над Амьеном стоит самый большой готический собор Франции.",
+        "en": "In the morning the host declares Athos's coin false, and armed men fall on him. D'Artagnan and Planchet gallop on alone. Above Amiens stands the largest Gothic cathedral in France."
+      },
+      "cite": {
+        "ru": "Гл. XX, пер. для приложения",
+        "en": "Chapter XX"
+      },
+      "image": "img/07.webp",
+      "day": 22.5,
+      "pt": 6
+    },
+    {
+      "km": 1134,
+      "title": {
+        "ru": "Кале",
+        "en": "Calais"
+      },
+      "text": {
+        "ru": "«– Мне очень жаль, сударь, но я приехал первым и вторым не поплыву. – Мне тоже очень жаль, сударь, но я приехал вторым, а поплыву первым».",
+        "en": "‘Very sorry, monsieur; but I was here first, and will not sail second.’ ‘I am sorry, too, monsieur; but I arrived second, and must sail first.’"
+      },
+      "note": {
+        "ru": "Шестьдесят лье за сорок часов: у ворот Кале лошадь д'Артаньяна падает замертво. Порт закрыт приказом кардинала. Д'Артаньян дерётся с графом де Вардом, который везёт пропуск, и забирает пропуск себе. От старого Кале осталась Дозорная башня XIII века.",
+        "en": "Sixty leagues in forty hours: at the gates of Calais d'Artagnan's horse drops dead. The port is closed by the Cardinal's order. D'Artagnan fights the Comte de Wardes, who carries a pass, and takes the pass for himself. Of old Calais the thirteenth-century Watchtower still stands."
+      },
+      "cite": {
+        "ru": "Гл. XX, пер. для приложения",
+        "en": "Chapter XX"
+      },
+      "image": "img/08.webp",
+      "day": 23.3,
+      "pt": 7
+    },
+    {
+      "km": 1174,
+      "title": {
+        "ru": "Дувр",
+        "en": "Dover"
+      },
+      "text": {
+        "ru": "«В половине одиннадцатого д'Артаньян ступил на английскую землю и воскликнул: – Наконец-то я здесь!»",
+        "en": "‘At ten o'clock the vessel cast anchor in the harbor of Dover, and at half past ten D'Artagnan placed his foot on English land, crying, “Here I am at last!”’"
+      },
+      "note": {
+        "ru": "Ветер всю ночь был слабый, и судно ползло через пролив. В Англии почтовых лошадей д'Артаньян добывает, не зная ни слова по-английски. Над Дувром белые меловые скалы и средневековый замок.",
+        "en": "The wind was light all night and the ship crawled across the Channel. In England d'Artagnan gets post-horses without a word of English. Above Dover rise the white chalk cliffs and a medieval castle."
+      },
+      "cite": {
+        "ru": "Гл. XX, пер. для приложения",
+        "en": "Chapter XX"
+      },
+      "image": "img/09.webp",
+      "day": 23.95,
+      "pt": 8
+    },
+    {
+      "km": 1289,
+      "title": {
+        "ru": "Лондон",
+        "en": "London"
+      },
+      "text": {
+        "ru": "«– Всё пропало! – вскричал Бекингем, побледнев как мертвец. – Двух подвесок не хватает, осталось только десять».",
+        "en": "‘All is lost!’ cried Buckingham, becoming as pale as a corpse; ‘two of the studs are wanting, there are only ten.’"
+      },
+      "note": {
+        "ru": "Бекингем открывает ларец в своей тайной часовне, и двух подвесок нет: их срезала миледи. Ювелир за двое суток делает две новые, неотличимые от настоящих, а порты Англии закрывают, чтобы миледи не успела в Париж. Во времена Бекингема его дворец Йорк-хаус стоял на берегу Темзы; от него остались только Водные ворота в садах набережной Виктории.",
+        "en": "In his secret chapel Buckingham opens the casket, and two studs are gone: Milady has cut them off. In two days a goldsmith makes two new ones that can't be told from the old, and England's ports are closed so that Milady cannot reach Paris first. In Buckingham's day his York House stood on the Thames; only its Water Gate survives, in the Victoria Embankment Gardens."
+      },
+      "cite": {
+        "ru": "Гл. XXI, пер. для приложения",
+        "en": "Chapter XXI"
+      },
+      "image": "img/10.webp",
+      "day": 24.1,
+      "pt": 9
+    },
+    {
+      "km": 1539,
+      "title": {
+        "ru": "Сен-Валери",
+        "en": "Saint-Valery"
+      },
+      "text": {
+        "ru": "«Д'Артаньян протиснулся сквозь толпу, подошёл к хозяину и произнёс слово: «Forward». Хозяин тотчас знаком велел ему следовать за собой».",
+        "en": "‘D'Artagnan made his way through the crowd, advanced toward the host, and pronounced the word “Forward!” The host instantly made him a sign to follow.’"
+      },
+      "note": {
+        "ru": "Корабль Бекингема везёт д'Артаньяна по Темзе мимо Тауэра прямо во Францию. В матросском кабачке без вывески по паролю его ждёт осёдланный конь, а дальше ещё четыре подставы до Парижа. Сен-Валери-сюр-Сомм – городок в устье Соммы с крепостными воротами и тюленями на отмелях.",
+        "en": "Buckingham's ship carries d'Artagnan down the Thames past the Tower and straight to France. At a sailors' tavern without a sign a saddled horse awaits him at the password, and four more relays on the road to Paris. Saint-Valery-sur-Somme is a small town in the Somme estuary with old fortified gates and seals on the sandbanks."
+      },
+      "cite": {
+        "ru": "Гл. XXI, пер. для приложения",
+        "en": "Chapter XXI"
+      },
+      "image": "img/11.webp",
+      "day": 26.9,
+      "pt": 12
+    },
+    {
+      "km": 1714,
+      "title": {
+        "ru": "Понтуаз",
+        "en": "Pontoise"
+      },
+      "text": {
+        "ru": "«В Понтуазе он в последний раз сменил коня и в девять часов галопом влетел во двор особняка г-на де Тревиля. Почти шестьдесят лье он проделал за двенадцать часов».",
+        "en": "‘At Pontoise he changed his horse for the last time, and at nine o'clock galloped into the yard of Tréville's hôtel. He had made nearly sixty leagues in little more than twelve hours.’"
+      },
+      "note": {
+        "ru": "Бланжи, Невшатель, Экуи, Понтуаз – на каждой подставе свежий конь. Тревиль встречает его так, будто видел утром, и отправляет прямо на дежурство в Лувр. Понтуаз стоит на высоком берегу Уазы; его старые улицы любили писать Писсарро и Сезанн.",
+        "en": "Blangy, Neufchâtel, Écouis, Pontoise – a fresh horse at every relay. Tréville greets him as if he had seen him that morning and sends him straight to his post at the Louvre. Pontoise stands on a high bank of the Oise; Pissarro and Cézanne loved to paint its old streets."
+      },
+      "cite": {
+        "ru": "Гл. XXI, пер. для приложения",
+        "en": "Chapter XXI"
+      },
+      "image": "img/12.webp",
+      "day": 27.4,
+      "pt": 13
+    },
+    {
+      "km": 1749,
+      "title": {
+        "ru": "Ратуша, балет Мерлезон",
+        "en": "The Hôtel de Ville, the Merlaison ballet"
+      },
+      "text": {
+        "ru": "«– Как, ваше величество? – воскликнула юная королева, разыграв удивление. – Вы даёте мне ещё две? Но тогда их будет четырнадцать! В самом деле, король пересчитал, и на плече её величества оказались все двенадцать подвесок».",
+        "en": "‘How, sire?’ cried the young queen, affecting surprise, ‘you are giving me, then, two more: I shall have fourteen.’ In fact the king counted them, and the twelve studs were all on her Majesty's shoulder."
+      },
+      "note": {
+        "ru": "Парижские эшевены дают бал в ратуше, и король с королевой танцуют балет Мерлезон. Кардинал побеждён, а д'Артаньян получает от королевы перстень. Балет Мерлезон (1635) действительно сочинил сам Людовик XIII. Нынешнюю ратушу отстроили заново после пожара 1871 года.",
+        "en": "The aldermen of Paris give a ball at the Hôtel de Ville, and the King and Queen dance the Merlaison ballet. The Cardinal is beaten, and the Queen gives d'Artagnan a ring. The Ballet de la Merlaison (1635) was indeed composed by Louis XIII himself. Today's Hôtel de Ville was rebuilt after the fire of 1871."
+      },
+      "cite": {
+        "ru": "Гл. XXII, пер. для приложения",
+        "en": "Chapter XXII"
+      },
+      "image": "img/13.webp",
+      "day": 29.4,
+      "pt": 14
+    }
+  ]
+}

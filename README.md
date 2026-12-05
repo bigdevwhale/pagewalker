@@ -15,7 +15,7 @@ Pick a book from the shelf, and your everyday steps become the kilometres of its
 
 ## What's inside
 
-- **23 routes of every length.** From a 3 km walk with Little Red-Cap to 40 000 km around the world with Phileas Fogg. Novels (Dickens, Stevenson, Verne, Twain, Turgenev, Lermontov), tales and legends (the Grimms, Oz, Gogol's *Christmas Eve*), chronicles (Chaucer, Radishchev, Bashō) and real trails (the West Highland Way, Hadrian's Wall, the Tour du Mont Blanc, the Camino, the Kumano Kodo).
+- **25 routes of every length.** From a 3 km walk with Little Red-Cap to 40 000 km around the world with Phileas Fogg. Novels (Dickens, Stevenson, Verne, Dumas, Twain, Turgenev, Lermontov), tales and legends (Homer's *Odyssey*, the Grimms, Oz, Gogol's *Christmas Eve*), chronicles (Chaucer, Radishchev, Bashō) and real trails (the West Highland Way, Hadrian's Wall, the Tour du Mont Blanc, the Camino, the Kumano Kodo).
 - **Editions for the long roads.** The full edition in real kilometres, or the abridged one at 1:10 and the pocket one at 1:100.
 - **The hero's shadow.** A second bookmark on the map shows where the hero would be at their own pace. Overtake Phileas Fogg or fall behind – nobody minds; if he gets ahead, he waits for you at the next stage.
 - **A page for every stage.** A picture, a quote from the book, and «In real life»: what is in that place now.

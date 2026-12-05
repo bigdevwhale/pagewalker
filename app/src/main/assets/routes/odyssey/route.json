@@ -1,0 +1,436 @@
+{
+  "format": 1,
+  "id": "odyssey",
+  "kind": "legend",
+  "title": {
+    "ru": "Одиссея",
+    "en": "The Odyssey"
+  },
+  "author": {
+    "ru": "Гомер",
+    "en": "Homer"
+  },
+  "about": {
+    "ru": "После падения Трои Одиссей десять лет добирается домой, на Итаку: лотофаги, циклоп, ветры Эола, Цирцея, царство мёртвых, сирены, Сцилла и Харибда, семь лет у нимфы Калипсо. Места у Гомера сказочные; мы следуем давней традиции, которая ищет их на Средиземном море, и складываем морские переходы по карте – около 7000 км. Дни героя – по срокам из поэмы: месяц у Эола, год у Цирцеи, семь лет у Калипсо. Цитаты в переводе В. А. Жуковского.",
+    "en": "After the fall of Troy, Odysseus takes ten years to get home to Ithaca: the Lotus-eaters, the Cyclops, the winds of Aeolus, Circe, the land of the dead, the Sirens, Scylla and Charybdis, seven years with the nymph Calypso. Homer’s places are fabulous; we follow the old tradition that looks for them around the Mediterranean, and add up the sea crossings on the map – about 7,000 km. The hero’s days follow the poem: a month with Aeolus, a year with Circe, seven years with Calypso. Quotes from Samuel Butler’s prose translation (1900), where Odysseus is called Ulysses."
+  },
+  "license": "public-domain",
+  "source": "https://ru.wikisource.org/wiki/Одиссея_(Гомер;_Жуковский)",
+  "cover": "cover.webp",
+  "distance": {
+    "km": 6980,
+    "basis": "text"
+  },
+  "hero": {
+    "ru": "Одиссей",
+    "en": "Odysseus"
+  },
+  "hero_days": 3077,
+  "map": {
+    "image": "map.webp",
+    "points": [
+      [
+        0.9,
+        0.32
+      ],
+      [
+        0.81,
+        0.255
+      ],
+      [
+        0.68,
+        0.2
+      ],
+      [
+        0.56,
+        0.28
+      ],
+      [
+        0.585,
+        0.55
+      ],
+      [
+        0.67,
+        0.67
+      ],
+      [
+        0.195,
+        0.866
+      ],
+      [
+        0.47,
+        0.63
+      ],
+      [
+        0.43,
+        0.535
+      ],
+      [
+        0.415,
+        0.49
+      ],
+      [
+        0.28,
+        0.475
+      ],
+      [
+        0.075,
+        0.25
+      ],
+      [
+        0.2,
+        0.26
+      ],
+      [
+        0.305,
+        0.29
+      ],
+      [
+        0.25,
+        0.33
+      ],
+      [
+        0.3,
+        0.44
+      ],
+      [
+        0.415,
+        0.495
+      ],
+      [
+        0.46,
+        0.585
+      ],
+      [
+        0.31,
+        0.635
+      ],
+      [
+        0.28,
+        0.7
+      ],
+      [
+        0.52,
+        0.56
+      ],
+      [
+        0.565,
+        0.355
+      ],
+      [
+        0.6,
+        0.46
+      ]
+    ]
+  },
+  "stages": [
+    {
+      "km": 0,
+      "title": {
+        "ru": "Троя",
+        "en": "Troy"
+      },
+      "text": {
+        "ru": "«Если, однако, велишь, то о странствии трудном, какое / Зевс учредил мне, от Трои плывущему, все расскажу я.»",
+        "en": "‘Now, however, I will tell you of the many hazardous adventures which by Jove’s will I met with on my return from Troy.’"
+      },
+      "note": {
+        "ru": "Троя пала, и Одиссей, царь маленькой Итаки, с двенадцатью кораблями плывёт домой. Он рассказывает всё это много лет спустя на пиру у феаков. Руины Трои – холм Гиссарлык в Турции, у входа в Дарданеллы; их раскопал Генрих Шлиман в 1870-х, теперь это музей под открытым небом и объект ЮНЕСКО.",
+        "en": "Troy has fallen, and Odysseus, king of little Ithaca, sails for home with twelve ships. He tells all this years later at a feast among the Phaeacians. The ruins of Troy are the mound of Hisarlik in Turkey, at the mouth of the Dardanelles; Heinrich Schliemann dug them in the 1870s, and today they are an open-air museum and a UNESCO site."
+      },
+      "cite": {
+        "ru": "Песнь IX, пер. В. А. Жуковского",
+        "en": "Book IX, tr. Samuel Butler"
+      },
+      "image": "img/01.webp",
+      "day": 0,
+      "pt": 0
+    },
+    {
+      "km": 210,
+      "title": {
+        "ru": "Исмар",
+        "en": "Ismarus"
+      },
+      "text": {
+        "ru": "«Ветер от стен Илиона привел нас ко граду киконов, / Исмару: град мы разрушили, жителей всех истребили.»",
+        "en": "‘When I had set sail thence the wind took me first to Ismarus, which is the city of the Cicons. There I sacked the town and put the people to the sword.’"
+      },
+      "note": {
+        "ru": "Спутники не послушались Одиссея и пировали на берегу, пока не подоспели киконы из глубины страны; с каждого корабля погибло по шесть человек. Исмар ищут во Фракии, у нынешней греческой деревни Маронии, где сохранились остатки древнего города.",
+        "en": "His men would not listen and feasted on the shore until the Cicons came down from inland; six men died from every ship. Ismarus is looked for in Thrace, near the Greek village of Maroneia, where an ancient town still lies in ruins."
+      },
+      "cite": {
+        "ru": "Песнь IX, пер. В. А. Жуковского",
+        "en": "Book IX, tr. Samuel Butler"
+      },
+      "image": "img/02.webp",
+      "day": 3,
+      "pt": 1
+    },
+    {
+      "km": 1750,
+      "title": {
+        "ru": "Страна лотофагов",
+        "en": "The Lotus-eaters"
+      },
+      "text": {
+        "ru": "«Сладко-медвяного лотоса каждый отведал, мгновенно / Все позабыл и, утратив желанье назад возвратиться, / Вдруг захотел в стороне лотофагов остаться»",
+        "en": "‘…the Lotus-eaters, who did them no hurt, but gave them to eat of the lotus, which was so delicious that those who ate of it left off caring about home.’"
+      },
+      "note": {
+        "ru": "У мыса Малея северный ветер сносит корабли с пути, и девять дней их носит по морю. По давней традиции страна лотофагов – остров Джерба у берегов Туниса; это лишь догадка, как и все места дальше. На Джербе показывают «пляж Улисса».",
+        "en": "Off Cape Malea the north wind drives the ships off course, and for nine days they are carried over the sea. Long tradition puts the Lotus-eaters on Djerba off Tunisia – a guess, like every place from here on. Djerba shows visitors an ‘Ulysses beach’."
+      },
+      "cite": {
+        "ru": "Песнь IX, пер. В. А. Жуковского",
+        "en": "Book IX, tr. Samuel Butler"
+      },
+      "image": "img/03.webp",
+      "day": 14,
+      "pt": 6
+    },
+    {
+      "km": 2350,
+      "title": {
+        "ru": "Остров циклопов",
+        "en": "The Cyclops"
+      },
+      "text": {
+        "ru": "«Славное имя мое ты, циклоп, любопытствуешь сведать, / …Я называюсь Никто; мне такое название дали / Мать и отец, и товарищи так все меня величают.»",
+        "en": "‘Cyclops, you ask my name and I will tell it you… my name is Noman; this is what my father and mother and my friends have always called me.’"
+      },
+      "note": {
+        "ru": "Великан Полифем запирает греков в пещере и ест их по двое. Одиссей опаивает его вином, ослепляет колом и уходит, спрятавшись под брюхом барана. Но, отплывая, он выкрикивает своё настоящее имя – и отец циклопа Посейдон будет мстить ему все годы пути. Циклопов помещают на Сицилию, у подножия Этны: скалы в море у Ачи-Трецца зовут камнями, которые слепой Полифем бросал вслед кораблю.",
+        "en": "The giant Polyphemus shuts the Greeks in his cave and eats them two at a time. Odysseus makes him drunk, blinds him with a stake and escapes clinging under a ram. But as he sails off he shouts out his real name – and the Cyclops’s father Poseidon will hound him for the rest of the voyage. The Cyclops is placed in Sicily under Etna: the sea stacks at Aci Trezza are called the rocks blind Polyphemus hurled after the ship."
+      },
+      "cite": {
+        "ru": "Песнь IX, пер. В. А. Жуковского",
+        "en": "Book IX, tr. Samuel Butler"
+      },
+      "image": "img/04.webp",
+      "day": 20,
+      "pt": 8
+    },
+    {
+      "km": 2550,
+      "title": {
+        "ru": "Остров Эола",
+        "en": "Aeolus"
+      },
+      "text": {
+        "ru": "«Дал он мне сшитый из кожи быка девятигодового / Мех с заключенными в нем буреносными ветрами»",
+        "en": "‘…he flayed me a prime ox-hide to hold the ways of the roaring winds, which he shut up in the hide as in a sack.’"
+      },
+      "note": {
+        "ru": "Месяц Одиссей гостит у повелителя ветров. С мехом, где заперты все ветры, кроме попутного, корабли за девять дней доходят до Итаки – уже видны огни на берегу. Одиссей засыпает, спутники развязывают мех, ища золото, и буря уносит их обратно. Остров Эола отождествляют с Липарскими, или Эолийскими, островами к северу от Сицилии.",
+        "en": "Odysseus stays a month with the keeper of the winds. With every wind but the fair one tied up in a bag, the ships reach Ithaca in nine days – they can see the fires on the shore. Odysseus falls asleep, his men open the bag looking for gold, and the storm blows them all the way back. Aeolus’s island is taken to be in the Lipari, or Aeolian, Islands north of Sicily."
+      },
+      "cite": {
+        "ru": "Песнь X, пер. В. А. Жуковского",
+        "en": "Book X, tr. Samuel Butler"
+      },
+      "image": "img/05.webp",
+      "day": 25,
+      "pt": 10
+    },
+    {
+      "km": 4400,
+      "title": {
+        "ru": "Лестригоны",
+        "en": "The Laestrygonians"
+      },
+      "text": {
+        "ru": "«С крути утесов они через силу подъемные камни / Стали бросать; на судах поднялася тревога»",
+        "en": "‘They threw vast rocks at us from the cliffs as though they had been mere stones… as the Laestrygonians speared them like fishes and took them home to eat them.’"
+      },
+      "note": {
+        "ru": "Сюда входит и путь до Итаки и обратно. В тесной гавани великаны-людоеды разбивают камнями одиннадцать кораблей; уходит лишь корабль Одиссея, стоявший у входа. Гавань лестригонов часто видят в Бонифачо на юге Корсики – узкой бухте под белыми меловыми скалами.",
+        "en": "This leg includes the run to Ithaca and back. In a narrow harbour the man-eating giants smash eleven ships with rocks; only Odysseus’s ship, moored at the entrance, gets away. The harbour is often placed at Bonifacio in southern Corsica, a narrow inlet under white limestone cliffs."
+      },
+      "cite": {
+        "ru": "Песнь X, пер. В. А. Жуковского",
+        "en": "Book X, tr. Samuel Butler"
+      },
+      "image": "img/06.webp",
+      "day": 75,
+      "pt": 11
+    },
+    {
+      "km": 4730,
+      "title": {
+        "ru": "Остров Цирцеи",
+        "en": "Circe’s island"
+      },
+      "text": {
+        "ru": "«…ударом / Быстрым жезла загнала чародейка в свиную закуту / Всех; очутился там каждый с щетинистой кожей, с свиною / Мордой и с хрюком свиным, не утратив, однако, рассудка.»",
+        "en": "‘…when they had drunk she turned them into pigs by a stroke of her wand, and shut them up in her pig-styes… but their senses were the same as before, and they remembered everything.’"
+      },
+      "note": {
+        "ru": "С травой моли, которую дал ему Гермес, Одиссей не поддаётся чарам, и Цирцея возвращает людям человеческий облик. Здесь они живут целый год. Остров Ээю ищут на мысе Чирчео в Италии, между Римом и Неаполем: гора над морем, когда-то бывшая островом, и сейчас носит имя волшебницы.",
+        "en": "With the herb moly that Hermes gave him Odysseus resists her spell, and Circe turns his men back into men. They stay a whole year. Aeaea is looked for at Monte Circeo in Italy, between Rome and Naples: a mountain over the sea, once an island, that still bears the sorceress’s name."
+      },
+      "cite": {
+        "ru": "Песнь X, пер. В. А. Жуковского",
+        "en": "Book X, tr. Samuel Butler"
+      },
+      "image": "img/07.webp",
+      "day": 80,
+      "pt": 12
+    },
+    {
+      "km": 4860,
+      "title": {
+        "ru": "Аид",
+        "en": "The Underworld"
+      },
+      "text": {
+        "ru": "«Три раза руки свои к ней, любовью стремимый, простер я, / Три раза между руками моими она проскользнула / Тенью иль сонной мечтой»",
+        "en": "‘Thrice I sprang towards her and tried to clasp her in my arms, but each time she flitted from my embrace as it were a dream or phantom.’"
+      },
+      "note": {
+        "ru": "На краю света Одиссей вызывает тени умерших. Прорицатель Тиресий предсказывает ему путь домой, а среди теней он встречает свою мать, умершую от тоски по нему. Вход в Аид римляне видели в озере Аверно у Неаполя, в кратере потухшего вулкана, – там и сейчас показывают «пещеру Сивиллы».",
+        "en": "At the edge of the world Odysseus calls up the dead. The seer Tiresias foretells his way home, and among the ghosts he meets his mother, who died of longing for him. The Romans placed the entrance to Hades at Lake Avernus near Naples, in the crater of an extinct volcano, where the ‘Sibyl’s cave’ is still shown."
+      },
+      "cite": {
+        "ru": "Песнь XI, пер. В. А. Жуковского",
+        "en": "Book XI, tr. Samuel Butler"
+      },
+      "image": "img/08.webp",
+      "day": 445,
+      "pt": 13
+    },
+    {
+      "km": 5160,
+      "title": {
+        "ru": "Сирены",
+        "en": "The Sirens"
+      },
+      "text": {
+        "ru": "«К нам, Одиссей богоравный, великая слава ахеян, / К нам с кораблем подойди; сладкопеньем сирен насладися»",
+        "en": "‘Come here,’ they sang, ‘renowned Ulysses, honour to the Achaean name, and listen to our two voices.’"
+      },
+      "note": {
+        "ru": "Спутникам Одиссей залепил уши воском, а себя велел привязать к мачте, чтобы услышать пение и не погибнуть. Сиренам традиция отдаёт островки Ли-Галли у Позитано на Амальфитанском побережье; в древности их так и звали – Сиренузы.",
+        "en": "He stops his men’s ears with wax and has himself tied to the mast, to hear the song and live. Tradition gives the Sirens the Li Galli islets off Positano on the Amalfi Coast; in antiquity they were called the Sirenuse."
+      },
+      "cite": {
+        "ru": "Песнь XII, пер. В. А. Жуковского",
+        "en": "Book XII, tr. Samuel Butler"
+      },
+      "image": "img/09.webp",
+      "day": 452,
+      "pt": 14
+    },
+    {
+      "km": 5530,
+      "title": {
+        "ru": "Сцилла и Харибда",
+        "en": "Scylla and Charybdis"
+      },
+      "text": {
+        "ru": "«Тою порой с корабля шестерых, отличавшихся бодрой / Силой товарищей, разом схватя их, похитила Скилла»",
+        "en": "‘Scylla pounced down suddenly upon us and snatched up my six best men.’"
+      },
+      "note": {
+        "ru": "С одной стороны – шестиглавое чудовище в скале, с другой – водоворот, трижды в день глотающий море. Одиссей держится ближе к Сцилле и теряет шестерых. Их место – Мессинский пролив между Сицилией и Калабрией: Сцилла – городок Шилла на калабрийском берегу, а сильные течения в проливе есть и сегодня.",
+        "en": "On one side a six-headed monster in a cliff, on the other a whirlpool that swallows the sea three times a day. Odysseus keeps to Scylla’s side and loses six men. They belong to the Strait of Messina between Sicily and Calabria: Scylla is the little town of Scilla on the Calabrian shore, and the currents in the strait are strong to this day."
+      },
+      "cite": {
+        "ru": "Песнь XII, пер. В. А. Жуковского",
+        "en": "Book XII, tr. Samuel Butler"
+      },
+      "image": "img/10.webp",
+      "day": 453,
+      "pt": 16
+    },
+    {
+      "km": 5630,
+      "title": {
+        "ru": "Тринакрия",
+        "en": "Thrinacia"
+      },
+      "text": {
+        "ru": "«Кожи ползли, а сырое на вертелах мясо и мясо, / Снятое с вертелов, жалобно рев издавало бычачий.»",
+        "en": "‘…the hides of the cattle crawled about, and the joints upon the spits began to low like cows.’"
+      },
+      "note": {
+        "ru": "Встречные ветры держат их на острове месяц. Пока Одиссей спит, голодные спутники режут священных быков Гелиоса. Едва корабль выходит в море, Зевс разбивает его молнией; спасается один Одиссей. Тринакрия – «треугольная», древнее имя Сицилии.",
+        "en": "Contrary winds keep them on the island for a month. While Odysseus sleeps, his starving men kill the sacred cattle of the Sun. As soon as the ship puts to sea, Zeus smashes it with a thunderbolt; only Odysseus survives. Thrinacia, ‘the three-cornered’, is an old name for Sicily."
+      },
+      "cite": {
+        "ru": "Песнь XII, пер. В. А. Жуковского",
+        "en": "Book XII, tr. Samuel Butler"
+      },
+      "image": "img/11.webp",
+      "day": 454,
+      "pt": 18
+    },
+    {
+      "km": 6130,
+      "title": {
+        "ru": "Огигия",
+        "en": "Ogygia"
+      },
+      "text": {
+        "ru": "«Он одиноко сидел на утесистом бреге и плакал; / Горем и вздохами душу питая, там дни проводил он, / Взор, помраченный слезами, вперив на пустынное море.»",
+        "en": "‘She found him sitting upon the beach with his eyes ever filled with tears, and dying of sheer home sickness.’"
+      },
+      "note": {
+        "ru": "Девять дней его носит на обломке корабля, пока не выбрасывает к нимфе Калипсо. Она обещает ему бессмертие, но он семь лет тоскует по дому, пока боги не велят отпустить его. Огигию по традиции видят в Гозо на Мальте: над заливом Рамла показывают «пещеру Калипсо».",
+        "en": "For nine days he drifts on the wreckage until he is washed up on the nymph Calypso’s island. She offers him immortality, but for seven years he pines for home, until the gods order her to let him go. Tradition sees Ogygia in Gozo, Malta: above Ramla Bay there is a ‘Calypso’s Cave’."
+      },
+      "cite": {
+        "ru": "Песнь V, пер. В. А. Жуковского",
+        "en": "Book V, tr. Samuel Butler"
+      },
+      "image": "img/12.webp",
+      "day": 495,
+      "pt": 19
+    },
+    {
+      "km": 6780,
+      "title": {
+        "ru": "Схерия",
+        "en": "Scheria"
+      },
+      "text": {
+        "ru": "«Бросила мяч Навсикая в подружек, но, в них не попавши, / Он, отраженный Афиною, в волны шумящие прянул; / Громко они закричали; их крик пробудил Одиссея.»",
+        "en": "‘The girl, therefore, threw a ball at one of the maids, which missed her and fell into deep water. On this they all shouted, and the noise they made woke Ulysses.’"
+      },
+      "note": {
+        "ru": "Восемнадцать дней на плоту – и Посейдон разбивает его бурей. Нагой, Одиссей выбирается на берег феаков, а наутро его находит царевна Навсикая. Феакам он и рассказывает всю историю. Схерию с древности отождествляют с Корфу; на острове есть бухта Палеокастрица, где, по местному преданию, он вышел на берег.",
+        "en": "Eighteen days on a raft – then Poseidon wrecks it in a storm. Naked, Odysseus crawls ashore in the land of the Phaeacians, and next morning the princess Nausicaa finds him. It is to the Phaeacians that he tells the whole story. Scheria has been identified with Corfu since antiquity; locals say he came ashore at Palaiokastritsa bay."
+      },
+      "cite": {
+        "ru": "Песнь VI, пер. В. А. Жуковского",
+        "en": "Book VI, tr. Samuel Butler"
+      },
+      "image": "img/13.webp",
+      "day": 3075,
+      "pt": 21
+    },
+    {
+      "km": 6980,
+      "title": {
+        "ru": "Итака",
+        "en": "Ithaca"
+      },
+      "text": {
+        "ru": "«Кончив, богиня туман разделила; окрестность явилась; / В грудь Одиссея при виде таком пролилося веселье; / Бросился он целовать плододарную землю отчизны»",
+        "en": "‘As she spoke the goddess dispersed the mist and the land appeared. Then Ulysses rejoiced at finding himself again in his own land, and kissed the bounteous soil.’"
+      },
+      "note": {
+        "ru": "Феаки привозят его спящим и оставляют на берегу с дарами. Впереди ещё женихи Пенелопы, лук и стрела через двенадцать колец – но путь домой окончен. Итака – маленький остров в Ионическом море; паром идёт туда с Кефалинии, а в бухте Вати стоит памятник Одиссею.",
+        "en": "The Phaeacians bring him home asleep and leave him on the shore with their gifts. Penelope’s suitors, the bow and the arrow through twelve axes are still to come – but the road home is done. Ithaca is a small island in the Ionian Sea; the ferry runs from Kefalonia, and a statue of Odysseus stands in Vathy bay."
+      },
+      "cite": {
+        "ru": "Песнь XIII, пер. В. А. Жуковского",
+        "en": "Book XIII, tr. Samuel Butler"
+      },
+      "image": "img/14.webp",
+      "day": 3077,
+      "pt": 22
+    }
+  ]
+}

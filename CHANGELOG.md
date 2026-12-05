@@ -6,6 +6,15 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.2.0] - 2026-12-05
+
+- Two new routes: *The Three Musketeers* – d'Artagnan from Gascony to Paris and the ride for the queen's diamond studs to London and back (1,749 km); and *The Odyssey* – Odysseus's way home from Troy to Ithaca (6,980 km, with the abridged and pocket editions).
+
+<!-- tg
+Книгоходцы 1.2.0: два новых маршрута. «Три мушкетёра» – с д'Артаньяном из Гаскони в Париж и за подвесками королевы в Лондон и обратно.
+И «Одиссея» – с Одиссеем от Трои до Итаки, цитаты в переводе Жуковского.
+-->
+
 ## [1.1.0] - 2026-12-04
 
 - The hero no longer runs far ahead: at each stage he reaches before you, he waits until you get there, then sets off again (#3).
