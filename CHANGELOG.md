@@ -6,6 +6,14 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.2.1] - 2026-12-05
+
+- *The Odyssey*: a new picture for the Sirens, with the rowers facing the stern and the oars on the gunwale, as on a real galley.
+
+<!-- tg
+Книгоходцы 1.2.1: в «Одиссее» перерисована картинка с сиренами – теперь гребцы гребут как положено.
+-->
+
 ## [1.2.0] - 2026-12-05
 
 - Two new routes: *The Three Musketeers* – d'Artagnan from Gascony to Paris and the ride for the queen's diamond studs to London and back (1,749 km); and *The Odyssey* – Odysseus's way home from Troy to Ithaca (6,980 km, with the abridged and pocket editions).
