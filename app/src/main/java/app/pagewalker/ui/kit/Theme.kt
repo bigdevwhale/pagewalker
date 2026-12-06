@@ -55,6 +55,7 @@ object Ink {
         Kind.GUIDE -> Color(0xFF5C3A33)
         Kind.CHRONICLE -> Color(0xFF4A3B2E)
         Kind.LEGEND -> Color(0xFF34493A)
+        Kind.GAME -> Color(0xFF4B3A55)
         Kind.HOMEMADE -> Color(0xFF5A4C3A)
     }
 }

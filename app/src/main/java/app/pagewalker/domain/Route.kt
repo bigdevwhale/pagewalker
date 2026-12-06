@@ -29,13 +29,14 @@ data class Txt(val ru: String = "", val en: String = "") {
 
 /** Which shelf a route stands on. */
 enum class Kind(val id: String) {
-    NOVEL("novel"), GUIDE("guide"), CHRONICLE("chronicle"), LEGEND("legend"), HOMEMADE("homemade");
+    NOVEL("novel"), GUIDE("guide"), CHRONICLE("chronicle"), LEGEND("legend"), GAME("game"), HOMEMADE("homemade");
 
     val shelf: String get() = when (this) {
         NOVEL -> tr("Романы", "Novels")
         GUIDE -> tr("Путеводители", "Guides")
         CHRONICLE -> tr("Хроники", "Chronicles")
         LEGEND -> tr("Сказки и легенды", "Tales and legends")
+        GAME -> tr("Игры", "Games")
         HOMEMADE -> tr("Самодельные", "Homemade")
     }
 
@@ -45,6 +46,7 @@ enum class Kind(val id: String) {
         GUIDE -> tr("Путеводитель", "Guide")
         CHRONICLE -> tr("Хроника", "Chronicle")
         LEGEND -> tr("Сказка", "Tale")
+        GAME -> tr("Игра", "Game")
         HOMEMADE -> tr("Самодельный", "Homemade")
     }
 
@@ -122,6 +124,8 @@ data class Route(
     val hero: Txt = Txt.EMPTY,
     val map: RouteMap? = null,
     val version: Int = 1,
+    /** When it came to the shelf (epoch day), for «сначала новые»; 0 if unknown. */
+    val added: Long = 0,
     val origin: Origin = Origin.BUILTIN,
     /** Where the files are: "routes/<id>" in the assets, or a folder path for installed ones. */
     val dir: String = "",
@@ -187,6 +191,7 @@ data class Route(
                 hero = txt(o["hero"]),
                 map = map,
                 version = (o["version"] as? JsonPrimitive)?.contentOrNull?.toIntOrNull() ?: 1,
+                added = str(o["added"])?.let { runCatching { java.time.LocalDate.parse(it).toEpochDay() }.getOrNull() } ?: 0,
                 origin = origin,
                 dir = dir,
             )
@@ -227,6 +232,7 @@ data class Route(
                 r.heroDays?.let { put("hero_days", it) }
                 if (!r.hero.isBlank) put("hero", put(r.hero))
                 put("version", r.version)
+                if (r.added > 0) put("added", java.time.LocalDate.ofEpochDay(r.added).toString())
                 put("stages", buildJsonArray {
                     for (s in r.stages) add(buildJsonObject {
                         put("km", s.km)

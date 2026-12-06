@@ -39,6 +39,8 @@ class MainActivity : AppCompatActivity() {
         Still.on = BuildConfig.SHOTS
         if (BuildConfig.DEMO && store.now().start < 0) store.replace(Demo.world(store.today(), app.library.now()))
         Ui.welcome = !store.now().settings.onboarded
+        // the phone closed the app in the background while a route was being written: open it again (#4)
+        if (Ui.editor == null) savedInstanceState?.getString(EDITOR)?.let { Ui.tab = Tab.SHELF; Ui.editor = it }
         val t = android.graphics.Color.TRANSPARENT
         enableEdgeToEdge(statusBarStyle = SystemBarStyle.dark(t), navigationBarStyle = SystemBarStyle.dark(t))
         setContent {
@@ -55,6 +57,11 @@ class MainActivity : AppCompatActivity() {
             PagewalkerTheme { Root() }
         }
         handle(intent)
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        Ui.editor?.takeIf { it.isNotEmpty() }?.let { outState.putString(EDITOR, it) }
     }
 
     override fun onNewIntent(intent: Intent) {
@@ -140,3 +147,6 @@ class MainActivity : AppCompatActivity() {
 /** Switches the app language: "" follows the phone, "ru" or "en" pins it. */
 fun setLanguage(tag: String) = AppCompatDelegate.setApplicationLocales(if (tag.isEmpty()) LocaleListCompat.getEmptyLocaleList() else LocaleListCompat.forLanguageTags(tag))
 fun currentLanguage(): String = AppCompatDelegate.getApplicationLocales().toLanguageTags().substringBefore('-')
+
+/** Saved state: the route being written when the phone closed the app. */
+private const val EDITOR = "editor"

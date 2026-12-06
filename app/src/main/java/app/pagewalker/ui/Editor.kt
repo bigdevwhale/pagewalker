@@ -28,7 +28,21 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
+import androidx.compose.material3.AlertDialog
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.snapshotFlow
+import androidx.compose.ui.platform.LocalLifecycleOwner
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import app.pagewalker.data.Drafts
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.flow.drop
+import kotlinx.coroutines.launch
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateListOf
@@ -92,24 +106,70 @@ private class Draft(km: String = "", title: String = "", text: String = "", note
 fun Editor(id: String) {
     val ctx = LocalContext.current
     val app = ctx.app
-    val old = app.library[id]?.takeIf { it.origin == Origin.USER }
-    var title by remember { mutableStateOf(old?.title?.text.orEmpty()) }
-    var author by remember { mutableStateOf(old?.author?.text.orEmpty()) }
-    var about by remember { mutableStateOf(old?.about?.text.orEmpty()) }
-    var kind by remember { mutableStateOf(old?.kind ?: Kind.HOMEMADE) }
-    var basis by remember { mutableStateOf(old?.basis ?: Basis.AUTHOR) }
-    var days by remember { mutableStateOf(old?.heroDays?.let { fmtKm(it) }.orEmpty()) }
-    var cover by remember { mutableStateOf<Uri?>(null) }
+    val drafts = app.drafts
+    // a new route gets its id at once, so its draft (#4) can be found again even after the app was closed
+    val key = remember { id.ifEmpty { "my-" + java.lang.Long.toString(System.currentTimeMillis(), 36) } }
+    SideEffect { if (Ui.editor == "") Ui.editor = key }
+    val old = app.library[key]?.takeIf { it.origin == Origin.USER }
+    val saved = remember { drafts[key] }
+    var title by remember { mutableStateOf(saved?.title ?: old?.title?.text.orEmpty()) }
+    var author by remember { mutableStateOf(saved?.author ?: old?.author?.text.orEmpty()) }
+    var about by remember { mutableStateOf(saved?.about ?: old?.about?.text.orEmpty()) }
+    var kind by remember { mutableStateOf(saved?.kind?.let { Kind.of(it) } ?: old?.kind ?: Kind.HOMEMADE) }
+    var basis by remember { mutableStateOf(saved?.basis?.let { Basis.of(it) } ?: old?.basis ?: Basis.AUTHOR) }
+    var days by remember { mutableStateOf(saved?.days ?: old?.heroDays?.let { fmtKm(it) }.orEmpty()) }
+    var cover by remember { mutableStateOf(saved?.cover?.let { Uri.parse(it) }) }
     val stages = remember {
         mutableStateListOf<Draft>().apply {
-            if (old != null) old.stages.forEach { add(Draft(fmtKm(it.km), it.title.text, it.text.text, it.note.text, it.image)) }
-            else { add(Draft("0", tr("Начало", "The start"))); add(Draft("", "")) }
+            when {
+                saved != null && saved.stages.isNotEmpty() -> saved.stages.forEach { s -> add(Draft(s.km, s.title, s.text, s.note, s.image).also { it.pick = s.pick?.let(Uri::parse) }) }
+                old != null -> old.stages.forEach { add(Draft(fmtKm(it.km), it.title.text, it.text.text, it.note.text, it.image)) }
+                else -> { add(Draft("0", tr("Начало", "The start"))); add(Draft("", "")) }
+            }
         }
     }
+    fun doc() = Drafts.Doc(key, title, author, about, kind.id, basis.id, days, cover?.toString(),
+        stages.map { Drafts.Stage(it.km, it.title, it.text, it.note, it.image, it.pick?.toString()) })
+    // kept as it is typed; and once more when the editor closes or the app goes to the background
+    var dirty by remember { mutableStateOf(false) }
+    var done by remember { mutableStateOf(false) }
+    var discard by remember { mutableStateOf(false) }
+    LaunchedEffect(Unit) {
+        snapshotFlow { doc() }.drop(1).collectLatest { d ->
+            dirty = true
+            delay(400)
+            if (!done) withContext(Dispatchers.IO) { drafts.save(d) }
+        }
+    }
+    val owner = LocalLifecycleOwner.current
+    DisposableEffect(owner) {
+        val obs = LifecycleEventObserver { _, e -> if (e == Lifecycle.Event.ON_STOP && dirty && !done) drafts.save(doc()) }
+        owner.lifecycle.addObserver(obs)
+        onDispose {
+            owner.lifecycle.removeObserver(obs)
+            if (dirty && !done) {
+                drafts.save(doc())
+                if (Ui.editor == null) Ui.say(draftSaved(old != null))
+            }
+        }
+    }
+    fun keepDraft() {
+        drafts.save(doc()); done = true
+        Ui.editor = null
+        Ui.say(draftSaved(old != null))
+    }
+
     var picking by remember { mutableIntStateOf(-1) }
+    val scope = rememberCoroutineScope()
     val picker = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
-        if (uri != null) { if (picking == -2) cover = uri else stages.getOrNull(picking)?.pick = uri }
+        val at = picking
+        val target = stages.getOrNull(at)
         picking = -1
+        // copied into the draft at once: the gallery's link does not outlive the app
+        if (uri != null) scope.launch {
+            val kept = withContext(Dispatchers.IO) { drafts.keep(ctx, key, uri) } ?: uri
+            if (at == -2) cover = kept else target?.pick = kept
+        }
     }
     fun pick(i: Int) { picking = i; picker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) }
 
@@ -119,14 +179,14 @@ fun Editor(id: String) {
         }
         if (list.any { it.km < 0 }) { Ui.say(tr("У каждого этапа укажите километр.", "Give every stage its kilometre.")); return }
         val r = Route(
-            id = old?.id ?: ("my-" + java.lang.Long.toString(System.currentTimeMillis(), 36)),
+            id = key,
             kind = kind, title = Txt.of(title.trim()), author = Txt.of(author.trim()), about = Txt.of(about.trim()),
             stages = list, basis = basis, heroDays = days.replace(',', '.').toDoubleOrNull()?.takeIf { it > 0 },
-            cover = old?.cover, version = (old?.version ?: 0) + 1, origin = Origin.USER, license = "own",
+            cover = old?.cover, version = (old?.version ?: 0) + 1, added = old?.added?.takeIf { it > 0 } ?: (System.currentTimeMillis() / 86_400_000L), origin = Origin.USER, license = "own",
         )
         val pics = stages.withIndex().mapNotNull { (i, d) -> d.pick?.let { i to it } }.toMap()
         when (val res = app.library.saveOwn(r, pics, cover)) {
-            is Library.Result.Ok -> { Pictures.clear(); Ui.editor = null; Ui.book = res.route.id; Ui.tab = Tab.SHELF }
+            is Library.Result.Ok -> { done = true; drafts.drop(key); Pictures.clear(); Ui.editor = null; Ui.book = res.route.id; Ui.tab = Tab.SHELF }
             is Library.Result.Bad -> Ui.say(res.why)
         }
     }
@@ -136,7 +196,7 @@ fun Editor(id: String) {
             Row(Modifier.fillMaxWidth().padding(horizontal = 6.dp), verticalAlignment = Alignment.CenterVertically) {
                 IconButton(Glyph.BACK, tr("Назад", "Back")) { Ui.editor = null }
                 Text(if (old == null) tr("Новый маршрут", "New route") else tr("Изменить маршрут", "Edit route"), Modifier.weight(1f), style = Type.head)
-                TextAction(tr("Сохранить", "Save")) { save() }
+                TextAction(tr("Черновик", "Draft")) { keepDraft() }
             }
             LazyColumn(Modifier.weight(1f).padding(horizontal = 18.dp)) {
                 item {
@@ -149,7 +209,7 @@ fun Editor(id: String) {
                     Gap(10.dp)
                     Caption(tr("Полка", "Shelf"))
                     Gap(6.dp)
-                    Chips(listOf(Kind.HOMEMADE, Kind.NOVEL, Kind.GUIDE, Kind.LEGEND, Kind.CHRONICLE), kind, { it.shelf }) { kind = it }
+                    Chips(listOf(Kind.HOMEMADE, Kind.NOVEL, Kind.GAME, Kind.GUIDE, Kind.LEGEND, Kind.CHRONICLE), kind, { it.shelf }) { kind = it }
                     Gap(10.dp)
                     Caption(tr("Откуда километры", "Where the distance comes from"))
                     Gap(6.dp)
@@ -199,13 +259,35 @@ fun Editor(id: String) {
                 item {
                     QuietButton(tr("+ Добавить этап", "+ Add a stage"), Modifier.fillMaxWidth()) { stages.add(Draft()) }
                     Gap(14.dp)
-                    MainButton(tr("Сохранить маршрут", "Save the route"), Modifier.fillMaxWidth()) { save() }
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
+                        QuietButton(tr("Черновик", "Draft"), Modifier.weight(1f)) { keepDraft() }
+                        MainButton(tr("Поставить на полку", "Put on the shelf"), Modifier.weight(1.4f)) { save() }
+                    }
+                    Text(tr("Черновик сохраняется сам, пока вы пишете: можно спокойно выйти и вернуться. Идти по маршруту можно, когда он поставлен на полку.",
+                        "The draft saves itself as you write, so you can leave and come back. The route can be walked once it is put on the shelf."),
+                        Modifier.padding(top = 8.dp), style = Type.small)
+                    if (saved != null || dirty) TextAction(tr("Удалить черновик", "Delete the draft"), color = Ink.inkSoft) { discard = true }
                     Gap(30.dp)
                 }
             }
         }
     }
+
+    if (discard) AlertDialog(
+        onDismissRequest = { discard = false },
+        containerColor = Ink.paper,
+        title = { Text(tr("Удалить черновик?", "Delete the draft?"), style = Type.head) },
+        text = {
+            Text(if (old != null) tr("Изменения пропадут, маршрут на полке останется прежним.", "The changes will be lost; the route on the shelf stays as it was.")
+                else tr("Всё написанное пропадёт.", "Everything written will be lost."), style = Type.body)
+        },
+        confirmButton = { TextAction(tr("Удалить", "Delete")) { discard = false; done = true; drafts.drop(key); Ui.editor = null } },
+        dismissButton = { TextAction(tr("Отмена", "Cancel"), color = Ink.inkSoft) { discard = false } },
+    )
 }
+
+private fun draftSaved(editing: Boolean) = if (editing) tr("Черновик сохранён. Вернуться к нему – «Изменить» в карточке маршрута.", "Draft saved. Get back to it with «Edit» on the route's card.")
+    else tr("Черновик сохранён: он ждёт на полке, в «Самодельных».", "Draft saved: it waits on the homemade shelf.")
 
 private fun fmtKm(v: Double) = if (v % 1.0 == 0.0) v.toLong().toString() else String.format(Locale.ROOT, "%.2f", v).trimEnd('0').trimEnd('.')
 

@@ -25,6 +25,7 @@ import app.pagewalker.R
 import app.pagewalker.app
 import app.pagewalker.data.Pictures
 import app.pagewalker.domain.distU
+import app.pagewalker.domain.leftU
 import app.pagewalker.domain.num
 import app.pagewalker.domain.tr
 import app.pagewalker.ui.placeImage
@@ -118,7 +119,7 @@ class PathWidget : AppWidgetProvider() {
             // at the bottom, up from the edge: the line, the bar, the number
             val line = when {
                 st.finished -> tr("Маршрут пройден", "The route is walked")
-                else -> tr("${distU(st.toNext)} до «${st.route.stages[st.next!!].title.text}»", "${distU(st.toNext)} to “${st.route.stages[st.next!!].title.text}”")
+                else -> tr("${leftU(st.toNext)} до «${st.route.stages[st.next!!].title.text}»", "${leftU(st.toNext)} to “${st.route.stages[st.next!!].title.text}”")
             }
             val steps = world.steps(a.store.today())
             var y = h - pad

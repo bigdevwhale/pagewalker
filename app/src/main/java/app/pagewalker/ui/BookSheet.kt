@@ -48,6 +48,7 @@ import app.pagewalker.domain.Snapshot
 import app.pagewalker.domain.World
 import app.pagewalker.domain.daysWord
 import app.pagewalker.domain.distU
+import app.pagewalker.domain.doneU
 import app.pagewalker.domain.stagesWord
 import app.pagewalker.domain.stampDate
 import app.pagewalker.domain.tr
@@ -112,7 +113,13 @@ fun BookSheet(r: Route, w: World, snap: Snapshot) {
             }
             if (!r.about.isBlank) {
                 Gap(14.dp)
-                Text(r.about.text, style = Type.body.copy(fontSize = 16.sp, lineHeight = 23.sp), maxLines = 6, overflow = TextOverflow.Ellipsis)
+                // a long description folds to six lines; a tap opens it whole, and the sheet scrolls (#9)
+                var more by remember(r.id) { mutableStateOf(false) }
+                var cut by remember(r.id) { mutableStateOf(false) }
+                Text(r.about.text, Modifier.clickable(enabled = cut || more, role = Role.Button) { more = !more },
+                    style = Type.body.copy(fontSize = 16.sp, lineHeight = 23.sp), maxLines = if (more) Int.MAX_VALUE else 6, overflow = TextOverflow.Ellipsis,
+                    onTextLayout = { if (!more) cut = it.hasVisualOverflow })
+                if (cut || more) TextAction(if (more) tr("Свернуть", "Less") else tr("Читать дальше", "Read more"), Modifier.offset(x = (-6).dp), color = Ink.ribbon) { more = !more }
             }
             Engine.heroDays(r)?.let { d ->
                 val who = r.hero.text.ifBlank { tr("Герой", "The hero") }
@@ -153,7 +160,7 @@ fun BookSheet(r: Route, w: World, snap: Snapshot) {
                     }
                 }
                 open != null -> {
-                    MainButton(tr("Продолжить · пройдено ${distU(open.km)}", "Carry on · ${distU(open.km)} walked"), Modifier.fillMaxWidth()) { scale = open.scale; go(false) }
+                    MainButton(tr("Продолжить · пройдено ${doneU(open.km)}", "Carry on · ${doneU(open.km)} walked"), Modifier.fillMaxWidth()) { scale = open.scale; go(false) }
                     Gap(8.dp)
                     QuietButton(tr("Начать заново", "Start again"), Modifier.fillMaxWidth()) { confirm = true }
                 }
@@ -167,7 +174,7 @@ fun BookSheet(r: Route, w: World, snap: Snapshot) {
                 Gap(6.dp)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                     if (last != null) TextAction(tr("Формуляр", "Formular"), color = Ink.inkSoft) { Ui.formular = last.run.id }
-                    if (r.origin == Origin.USER) TextAction(tr("Изменить", "Edit"), color = Ink.inkSoft) { Ui.book = null; Ui.editor = r.id }
+                    if (r.origin == Origin.USER) TextAction(if (app.drafts[r.id] != null) tr("Изменить · черновик", "Edit · draft") else tr("Изменить", "Edit"), color = Ink.inkSoft) { Ui.book = null; Ui.editor = r.id }
                     if (r.origin != Origin.BUILTIN) TextAction(tr("Удалить", "Delete"), color = Ink.inkSoft) { delete = true }
                 }
             }

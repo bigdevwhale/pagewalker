@@ -42,6 +42,7 @@ import app.pagewalker.domain.booksWord
 import app.pagewalker.domain.date
 import app.pagewalker.domain.dist
 import app.pagewalker.domain.distU
+import app.pagewalker.domain.doneU
 import app.pagewalker.domain.stampDate
 import app.pagewalker.domain.tr
 import app.pagewalker.domain.unit
@@ -148,9 +149,9 @@ private fun FormularRow(s: RunState, inHand: Boolean) {
             Text(
                 when {
                     s.finished -> tr("Пройден ${stampDate(s.finishedAt!!)}", "Walked ${stampDate(s.finishedAt!!)}")
-                    inHand -> tr("В руках · ${distU(s.km)} из ${distU(s.total)}", "In hand · ${distU(s.km)} of ${distU(s.total)}")
+                    inHand -> tr("В руках · ${doneU(s.km)} из ${distU(s.total)}", "In hand · ${doneU(s.km)} of ${distU(s.total)}")
                     s.run.dropped -> tr("Начат заново · было ${distU(s.km)}", "Restarted · had ${distU(s.km)}")
-                    else -> tr("С закладкой · ${distU(s.km)} из ${distU(s.total)}", "Bookmarked · ${distU(s.km)} of ${distU(s.total)}")
+                    else -> tr("С закладкой · ${doneU(s.km)} из ${distU(s.total)}", "Bookmarked · ${doneU(s.km)} of ${distU(s.total)}")
                 },
                 style = Type.small.copy(fontSize = 13.sp, color = if (inHand) Ink.ribbon else Ink.inkSoft),
             )
@@ -212,7 +213,7 @@ fun FormularSheet(s: RunState) {
                 }
                 if (!s.finished) {
                     Gap(10.dp)
-                    Text(tr("Пройдено ${distU(s.km)} из ${distU(s.total)}", "${distU(s.km)} of ${distU(s.total)} walked"), style = Type.small)
+                    Text(tr("Пройдено ${doneU(s.km)} из ${distU(s.total)}", "${doneU(s.km)} of ${distU(s.total)} walked"), style = Type.small)
                 }
             }
         }

@@ -77,7 +77,7 @@ fun RoadMap(s: RunState, heroKm: Double?, modifier: Modifier = Modifier, onStage
     else rememberInfiniteTransition(label = "walker").animateFloat(0f, 1f, infiniteRepeatable(tween(1800), RepeatMode.Reverse), label = "pulse")
     val road = r.road
     val next = s.next
-    val label = tr("Карта маршрута: пройдено ${distU(s.km)} из ${distU(s.total)}", "Route map: ${distU(s.km)} of ${distU(s.total)} walked")
+    val label = tr("Карта маршрута: пройдено ${app.pagewalker.domain.doneU(s.km)} из ${distU(s.total)}", "Route map: ${app.pagewalker.domain.doneU(s.km)} of ${distU(s.total)} walked")
 
     Box(modifier.background(Ink.paperDeep).semantics { contentDescription = label }) {
         Canvas(

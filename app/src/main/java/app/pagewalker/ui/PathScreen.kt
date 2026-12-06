@@ -142,9 +142,9 @@ private fun OnTheWay(w: World, snap: Snapshot, s: RunState) {
                 Figure(app.pagewalker.domain.num(stats.todaySteps), tr("шагов сегодня", "steps today"), Modifier.weight(1f))
                 if (!s.finished) {
                     val n = s.next!!
-                    Figure(dist(s.toNext), tr("${unit()} до этапа «${r.stages[n].title.text}»", "${unit()} to “${r.stages[n].title.text}”"), Modifier.weight(1.4f), color = Ink.ribbon)
+                    Figure(dist(s.toNext, app.pagewalker.domain.Round.UP), tr("${unit()} до этапа «${r.stages[n].title.text}»", "${unit()} to “${r.stages[n].title.text}”"), Modifier.weight(1.4f), color = Ink.ribbon)
                 }
-                Figure(dist(s.km), tr("из ${distU(s.total)}", "of ${distU(s.total)}"), Modifier.weight(1f))
+                Figure(dist(s.km, app.pagewalker.domain.Round.DOWN), tr("из ${distU(s.total)}", "of ${distU(s.total)}"), Modifier.weight(1f))
             }
             Gap(12.dp)
             val unread = (opened until s.reached).firstOrNull()
@@ -169,7 +169,7 @@ fun MapSheet(s: RunState) {
     PaperSheet({ Ui.map = null }) {
         Column(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 14.dp).padding(bottom = 16.dp)) {
             Text(s.route.title.text, Modifier.padding(horizontal = 6.dp), style = Type.head)
-            Text(tr("Пройдено ${distU(s.km)} из ${distU(s.total)}", "${distU(s.km)} of ${distU(s.total)} walked"), Modifier.padding(horizontal = 6.dp), style = Type.small)
+            Text(tr("Пройдено ${app.pagewalker.domain.doneU(s.km)} из ${distU(s.total)}", "${app.pagewalker.domain.doneU(s.km)} of ${distU(s.total)} walked"), Modifier.padding(horizontal = 6.dp), style = Type.small)
             Gap(10.dp)
             // the map as tall as the sheet allows: a sheet taller than the screen never settles and keeps jumping
             val maxH = (androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp - 260).dp
@@ -177,7 +177,7 @@ fun MapSheet(s: RunState) {
             RoadMap(s, hero, Modifier.fillMaxSize()
                 .clip(RoundedCornerShape(10.dp))) { i ->
                 if (s.reachedAt[i] != null) { Ui.map = null; Ui.stage = s.run.id to i }
-                else Ui.say(tr("Этап «${s.route.stages[i].title.text}»: ещё ${distU(s.stageKm(i) - s.km)}", "“${s.route.stages[i].title.text}”: ${distU(s.stageKm(i) - s.km)} to go"))
+                else Ui.say(tr("Этап «${s.route.stages[i].title.text}»: ещё ${app.pagewalker.domain.leftU(s.stageKm(i) - s.km)}", "“${s.route.stages[i].title.text}”: ${app.pagewalker.domain.leftU(s.stageKm(i) - s.km)} to go"))
             }
             app.pagewalker.ui.kit.Hint("map", tr("Фонари – это этапы. Пройденные горят: нажмите на фонарь, чтобы перечитать страницу. Светлая точка – это вы.",
                 "The lanterns are the stages. Reached ones are lit: tap one to read its page again. The bright dot is you."), Modifier.padding(8.dp))

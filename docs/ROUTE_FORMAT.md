@@ -34,7 +34,8 @@ Any text can be a plain string or `{ "ru": "…", "en": "…" }`; the app shows 
 |---|---|---|
 | `id` | yes | Lowercase letters, digits and dashes, up to 64. A file with the same `id` replaces the route on the shelf. |
 | `version` | no | A whole number, 1 by default. Raise it when you change a route you've shared. |
-| `kind` | no | `novel`, `legend`, `chronicle`, `guide` or `homemade` (the default): which shelf it stands on. |
+| `added` | no | The day the route came out, `YYYY-MM-DD`: the shelf's «newest first» order. Without it a route counts from the day it was installed. |
+| `kind` | no | `novel`, `legend`, `chronicle`, `guide`, `game` (routes through video and board games) or `homemade` (the default): which shelf it stands on. Older app versions put a `game` on the homemade shelf. |
 | `title` | yes | The name on the cover. |
 | `author`, `about` | no | Under the title, and the text on the book's page. |
 | `license`, `source` | no | Where the text comes from, e.g. `public-domain` and a link. |

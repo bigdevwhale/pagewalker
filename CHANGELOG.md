@@ -6,6 +6,22 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.3.0] - 2026-12-06
+
+- Your own route keeps a draft: everything typed in the editor saves itself as you go, so leaving the app loses nothing. A new route's draft waits on the homemade shelf; «Draft» and «Put on the shelf» are the two buttons now (#4).
+- A few metres short of the end no longer reads «0.0 to go» or «3.2 of 3.2»: what is left rounds up and what is walked rounds down, on the road, the map, the ticket, the widget and the notification (#5).
+- Onboarding ticks the notification permission once it is given, like the step permission (#8).
+- A long description on a route's card opens in full with «Read more» (#9).
+- A shelf for games: routes through video and board games get their own section, `kind: "game"` (#10).
+- The shelf sorts by length, A to Z or newest first; routes carry the day they came out, `added` (#11).
+
+<!-- tg
+Книгоходцы 1.3.0: свой маршрут теперь сохраняется черновиком сам, пока вы пишете, и ждёт на полке в «Самодельных».
+Пока до конца остаются метры, больше не показывается «0,0 км» – вместо этого «0,1».
+На полке появились раздел «Игры» и сортировка: по длине, по алфавиту, сначала новые.
+Длинное описание маршрута теперь открывается целиком, а галочка у уведомлений ставится как надо.
+-->
+
 ## [1.2.1] - 2026-12-05
 
 - *The Odyssey*: a new picture for the Sirens, with the rowers facing the stern and the oars on the gunwale, as on a real galley.

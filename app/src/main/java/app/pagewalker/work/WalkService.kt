@@ -16,6 +16,7 @@ import app.pagewalker.MainActivity
 import app.pagewalker.R
 import app.pagewalker.app
 import app.pagewalker.domain.distU
+import app.pagewalker.domain.leftU
 import app.pagewalker.domain.tr
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -80,7 +81,7 @@ class WalkService : Service() {
         val text = when {
             st == null -> tr("Маршрут не выбран: шаги идут в общий счёт.", "No route in hand: steps go to your total.")
             st.finished -> tr("Маршрут «${st.route.title.text}» пройден.", "“${st.route.title.text}” is walked.")
-            else -> tr("До этапа «${st.route.stages[st.next!!].title.text}» ${distU(st.toNext)}", "${distU(st.toNext)} to “${st.route.stages[st.next!!].title.text}”")
+            else -> tr("До этапа «${st.route.stages[st.next!!].title.text}» ${leftU(st.toNext)}", "${leftU(st.toNext)} to “${st.route.stages[st.next!!].title.text}”")
         }
         val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)

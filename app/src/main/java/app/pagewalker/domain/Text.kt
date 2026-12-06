@@ -6,6 +6,8 @@ import java.time.ZoneId
 import java.time.format.TextStyle
 import java.util.Locale
 import kotlin.math.abs
+import kotlin.math.ceil
+import kotlin.math.floor
 import kotlin.math.roundToInt
 
 /** The app speaks Russian or English; set from the app's locale on start. */
@@ -42,22 +44,43 @@ fun num(n: Int): String {
 private const val MILE = 1.609344
 
 /** A distance in the chosen unit, without the unit: «6,2», «48», «1 240». */
-fun dist(km: Double): String {
+fun dist(km: Double, round: Round = Round.NEAR): String {
     val v = if (Lang.miles) km / MILE else km
     val comma = if (Lang.ru) "," else "."
     return when {
         v < 10 -> {
-            val t = (v * 10).roundToInt()
-            "${t / 10}$comma${t % 10}"
+            val t = round.of(v * 10)
+            if (t >= 100) num(t / 10) else "${t / 10}$comma${t % 10}"
         }
-        else -> num(v.roundToInt())
+        else -> num(round.of(v))
+    }
+}
+
+/** How a distance is rounded for print. */
+enum class Round {
+    NEAR,
+    /** What is left to go: never «0,0» while a few metres remain (#5). */
+    UP,
+    /** What is walked: never the whole route while a few metres remain (#5). */
+    DOWN;
+
+    fun of(x: Double): Int = when (this) {
+        NEAR -> x.roundToInt()
+        UP -> ceil(x - 1e-6).toInt()
+        DOWN -> floor(x + 1e-6).toInt()
     }
 }
 
 fun unit(): String = if (Lang.miles) tr("ми", "mi") else tr("км", "km")
 
 /** «6,2 км». */
-fun distU(km: Double) = dist(km) + " " + unit()
+fun distU(km: Double, round: Round = Round.NEAR) = dist(km, round) + " " + unit()
+
+/** What is left to go, rounded up. */
+fun leftU(km: Double) = distU(km, Round.UP)
+
+/** What is walked, rounded down. */
+fun doneU(km: Double) = distU(km, Round.DOWN)
 
 /** «2 декабря» / "2 December". */
 fun date(day: Long): String {

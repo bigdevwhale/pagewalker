@@ -4,6 +4,7 @@ import android.app.Application
 import android.content.Context
 import android.os.SystemClock
 import app.pagewalker.data.Catalog
+import app.pagewalker.data.Drafts
 import app.pagewalker.data.Library
 import app.pagewalker.data.Store
 import app.pagewalker.domain.Engine
@@ -27,6 +28,8 @@ class App : Application() {
     lateinit var library: Library
         private set
     val catalog by lazy { Catalog(library) }
+    /** Routes being written in the editor (#4). */
+    val drafts by lazy { Drafts(this) }
     val sensor by lazy { StepSensor(this) }
     val health by lazy { HealthSteps(this) }
 

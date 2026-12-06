@@ -34,6 +34,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.pagewalker.app
+import app.pagewalker.work.Notes
 import app.pagewalker.domain.Lang
 import app.pagewalker.domain.tr
 import app.pagewalker.ui.kit.BookCover
@@ -111,7 +112,9 @@ fun Welcome() {
                     }
                     if (Build.VERSION.SDK_INT >= 33) {
                         Gap(10.dp)
-                        QuietButton(tr("Сообщать о новых этапах", "Tell me about new stages"), Modifier.fillMaxWidth()) { notes.launch(Manifest.permission.POST_NOTIFICATIONS) }
+                        // re-read after the system dialog, like the step permission above (#8)
+                        if (Notes.allowed(ctx).also { asked }) Text("✓ " + tr("Сообщения об этапах разрешены", "Stage notifications allowed"), style = Type.body.copy(color = Ink.sage))
+                        else QuietButton(tr("Сообщать о новых этапах", "Tell me about new stages"), Modifier.fillMaxWidth()) { notes.launch(Manifest.permission.POST_NOTIFICATIONS) }
                     }
                     Gap(14.dp)
                     Text(tr("Часы и браслеты можно подключить потом: Билет → Настройки → Health Connect.",

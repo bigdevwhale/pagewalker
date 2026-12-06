@@ -40,7 +40,9 @@ class Library(private val ctx: Context) {
         for (f in dir.listFiles().orEmpty().filter { it.isDirectory }.sortedBy { it.name }) {
             runCatching {
                 val origin = if (File(f, ORIGIN).takeIf { it.exists() }?.readText()?.trim() == "catalog") Origin.CATALOG else Origin.USER
-                Route.parse(File(f, "route.json").readText(), origin, f.absolutePath)
+                val file = File(f, "route.json")
+                // a route without a date counts as new from the day it came to this phone
+                Route.parse(file.readText(), origin, f.absolutePath).let { r -> if (r.added > 0) r else r.copy(added = file.lastModified() / 86_400_000L) }
             }.onSuccess { if (it.id !in out) out[it.id] = it }.onFailure { Log.w(TAG, "file ${f.name}", it) }
         }
         _routes.value = out

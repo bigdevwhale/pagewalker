@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ROUTES = ROOT / "app" / "src" / "main" / "assets" / "routes"
-KINDS = {"novel", "guide", "chronicle", "legend"}
+KINDS = {"novel", "guide", "chronicle", "legend", "game"}
 BASES = {"real", "text", "author"}
 
 
@@ -36,6 +36,8 @@ def check(rid):
         return [f"cannot read: {e}"], []
     if d.get("id") != rid:
         errs.append("id differs from the folder name")
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d", str(d.get("added", ""))):
+        errs.append("added: the day the route came out, YYYY-MM-DD")
     if d.get("kind") not in KINDS:
         errs.append(f"kind {d.get('kind')!r}")
     if d.get("distance", {}).get("basis") not in BASES:

@@ -91,7 +91,7 @@ fun StagePage(w: World, s: RunState, i: Int) {
                         Gap(18.dp)
                         Rule()
                         Gap(12.dp)
-                        Caption(if (r.kind == Kind.HOMEMADE) tr("Заметка", "Note") else tr("На самом деле", "In real life"))
+                        Caption(if (r.kind == Kind.HOMEMADE || r.kind == Kind.GAME) tr("Заметка", "Note") else tr("На самом деле", "In real life"))
                         Gap(4.dp)
                         Text(st.note.text, style = Type.body.copy(fontSize = 16.sp, lineHeight = 23.sp, color = Ink.inkSoft))
                     }

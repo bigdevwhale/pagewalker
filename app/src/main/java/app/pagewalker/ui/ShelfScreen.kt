@@ -61,6 +61,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.pagewalker.app
 import app.pagewalker.data.Catalog
+import app.pagewalker.data.Drafts
 import app.pagewalker.data.Library
 import app.pagewalker.domain.Engine
 import app.pagewalker.domain.Kind
@@ -93,11 +94,14 @@ fun ShelfScreen(w: World, snap: Snapshot) {
     val app = ctx.app
     val routes by app.library.routes.collectAsState()
     val entries by app.catalog.entries.collectAsState()
+    val allDrafts by app.drafts.all.collectAsState()
     var span by remember { mutableStateOf(Engine.Span.ALL) }
     var kind by remember { mutableStateOf<Kind?>(null) }
     var query by remember { mutableStateOf("") }
     var searching by remember { mutableStateOf(false) }
     var spans by remember { mutableStateOf(false) }
+    var order by remember { mutableStateOf(Order.LENGTH) }
+    var orders by remember { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
     val grid = rememberLazyGridState()
 
@@ -119,10 +123,12 @@ fun ShelfScreen(w: World, snap: Snapshot) {
     fun fits(r: Route) = span.fits(snap.daysFor(r.km / (if (r.km > 1500) 10 else 1)))
     val q = query.trim().lowercase()
     fun found(r: Route) = q.isEmpty() || listOf(r.title.ru, r.title.en, r.author.ru, r.author.en, r.about.text).any { it.lowercase().contains(q) }
-    val shown = routes.values.filter { fits(it) && found(it) }.sortedBy { it.km }
+    val shown = order.sort(routes.values.filter { fits(it) && found(it) })
 
     val fresh = app.catalog.fresh(entries)
-    val kinds = listOf(Kind.NOVEL, Kind.LEGEND, Kind.CHRONICLE, Kind.GUIDE, Kind.HOMEMADE)
+    // new routes still being written (#4); a draft of a route already on the shelf opens from its card
+    val drafts = allDrafts.filter { it.id !in routes }
+    val kinds = listOf(Kind.NOVEL, Kind.LEGEND, Kind.CHRONICLE, Kind.GUIDE, Kind.GAME, Kind.HOMEMADE)
     val flat = kind != null || q.isNotEmpty()
     fun tile(r: Route, m: Modifier) = @Composable { BookTile(r, snap, m, ribbon = r.id == inHand, done = r.id in finished, started = r.id in started) }
 
@@ -146,6 +152,17 @@ fun ShelfScreen(w: World, snap: Snapshot) {
                         IconButton(Glyph.CLOSE, tr("Закрыть поиск", "Close search")) { searching = false; query = "" }
                     } else {
                         Text(tr("Полка", "Shelf"), Modifier.weight(1f), style = Type.title)
+                        // the order of the books, in every row and section (#11)
+                        Box {
+                            Text(order.label + " ▾", Modifier.clip(RoundedCornerShape(18.dp)).clickable(role = Role.DropdownList) { orders = true }.padding(horizontal = 8.dp, vertical = 8.dp),
+                                style = Type.body.copy(fontSize = 15.sp, color = Ink.ribbon))
+                            DropdownMenu(orders, { orders = false }, containerColor = Ink.paperDeep) {
+                                for (o in Order.entries) DropdownMenuItem(
+                                    { Text(o.label, style = Type.body.copy(color = if (o == order) Ink.ribbon else Ink.ink)) },
+                                    { order = o; orders = false; scope.launch { grid.scrollToItem(0) } },
+                                )
+                            }
+                        }
                         IconButton(Glyph.SEARCH, tr("Поиск", "Search")) { searching = true }
                     }
                 }
@@ -189,7 +206,11 @@ fun ShelfScreen(w: World, snap: Snapshot) {
                 }
             }
             if (kind == Kind.HOMEMADE) {
-                val k = list.size
+                drafts.forEachIndexed { j, d ->
+                    val k = list.size + j
+                    item(key = "draft-${d.id}") { Box(Modifier.padding(start = if (k % 2 == 0) 18.dp else 0.dp, end = if (k % 2 == 1) 18.dp else 0.dp, bottom = 16.dp)) { DraftTile(d, Modifier.fillMaxWidth()) } }
+                }
+                val k = list.size + drafts.size
                 item(key = "make") { Box(Modifier.padding(start = if (k % 2 == 0) 18.dp else 0.dp, end = if (k % 2 == 1) 18.dp else 0.dp, bottom = 16.dp)) { MakeTile(Glyph.PLUS, tr("Создать маршрут", "Make a route"), Modifier.fillMaxWidth()) { Ui.editor = "" } } }
                 item(key = "file") { Box(Modifier.padding(start = if (k % 2 == 1) 18.dp else 0.dp, end = if (k % 2 == 0) 18.dp else 0.dp, bottom = 16.dp)) { MakeTile(Glyph.FILE, tr("Открыть файл .pagewalk", "Open a .pagewalk file"), Modifier.fillMaxWidth()) { open.launch(arrayOf("*/*")) } } }
             }
@@ -216,17 +237,41 @@ fun ShelfScreen(w: World, snap: Snapshot) {
                 item(span = { GridItemSpan(maxLineSpan) }, key = "shelf-${k.id}") {
                     Column {
                         ShelfTitle(k.shelf, if (list.size > 2) list.size else null) { kind = k; scope.launch { grid.scrollToItem(0) } }
+                        // a new order starts each row from its beginning
+                        androidx.compose.runtime.key(order) {
                         LazyRow(contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 18.dp), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
                             items(list, key = { it.id }) { r -> tile(r, Modifier.width(TILE_W))() }
                             if (k == Kind.HOMEMADE) {
+                                items(drafts, key = { "draft-" + it.id }) { d -> DraftTile(d, Modifier.width(TILE_W)) }
                                 item { MakeTile(Glyph.PLUS, tr("Создать маршрут", "Make a route"), Modifier.width(TILE_W)) { Ui.editor = "" } }
                                 item { MakeTile(Glyph.FILE, tr("Открыть файл .pagewalk", "Open a .pagewalk file"), Modifier.width(TILE_W)) { open.launch(arrayOf("*/*")) } }
                             }
+                        }
                         }
                     }
                 }
             }
         }
+    }
+}
+
+/** How the books stand on the shelf. */
+private enum class Order {
+    LENGTH, TITLE, NEW;
+
+    val label: String get() = when (this) {
+        LENGTH -> tr("По длине", "By length")
+        TITLE -> tr("По алфавиту", "A to Z")
+        NEW -> tr("Сначала новые", "Newest first")
+    }
+
+    fun sort(list: List<Route>): List<Route> = when (this) {
+        LENGTH -> list.sortedBy { it.km }
+        TITLE -> {
+            val c = java.text.Collator.getInstance(java.util.Locale(if (app.pagewalker.domain.Lang.ru) "ru" else "en"))
+            list.sortedWith { a, b -> c.compare(a.title.text.trimStart('«', '"', '“'), b.title.text.trimStart('«', '"', '“')) }
+        }
+        NEW -> list.sortedWith(compareByDescending<Route> { it.added }.thenBy { it.km })
     }
 }
 
@@ -293,6 +338,20 @@ private fun EntryTile(e: Catalog.Entry) {
         Gap(5.dp)
         Text(distU(e.km), style = Type.small.copy(fontSize = 12.sp, color = Ink.ink))
         Text(tr("скачать", "download"), style = Type.small.copy(fontSize = 12.sp, color = Ink.ribbon))
+    }
+}
+
+/** A route still being written: its name in pencil, and back to the editor on a tap. */
+@Composable
+private fun DraftTile(d: Drafts.Doc, modifier: Modifier) {
+    Column(modifier.clickable(role = Role.Button) { Ui.editor = d.id }) {
+        Box(Modifier.fillMaxWidth().aspectRatio(TILE_W / TILE_H).clip(RoundedCornerShape(4.dp)).background(Ink.paperDeep).border(1.5.dp, Ink.paperEdge, RoundedCornerShape(4.dp)).padding(10.dp), contentAlignment = Alignment.Center) {
+            Text(d.title.ifBlank { tr("Без названия", "Untitled") }, style = Type.head.copy(color = Ink.inkSoft, fontSize = 15.sp, lineHeight = 18.sp, textAlign = TextAlign.Center), maxLines = 5, overflow = TextOverflow.Ellipsis)
+        }
+        Gap(5.dp)
+        Text(tr("черновик", "draft"), style = Type.small.copy(fontSize = 12.sp, lineHeight = 15.sp, color = Ink.ribbon))
+        val n = (d.stages.size - 1).coerceAtLeast(0)
+        Text("$n " + app.pagewalker.domain.stagesWord(n), style = Type.small.copy(fontSize = 12.sp, lineHeight = 15.sp, color = Ink.inkFaint))
     }
 }
 
