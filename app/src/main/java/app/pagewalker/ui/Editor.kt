@@ -209,7 +209,7 @@ fun Editor(id: String) {
                     Gap(10.dp)
                     Caption(tr("Полка", "Shelf"))
                     Gap(6.dp)
-                    Chips(listOf(Kind.HOMEMADE, Kind.NOVEL, Kind.GAME, Kind.GUIDE, Kind.LEGEND, Kind.CHRONICLE), kind, { it.shelf }) { kind = it }
+                    Chips(listOf(Kind.HOMEMADE, Kind.NOVEL, Kind.GAME, Kind.FILM, Kind.SERIES, Kind.GUIDE, Kind.LEGEND, Kind.CHRONICLE), kind, { it.shelf }) { kind = it }
                     Gap(10.dp)
                     Caption(tr("Откуда километры", "Where the distance comes from"))
                     Gap(6.dp)

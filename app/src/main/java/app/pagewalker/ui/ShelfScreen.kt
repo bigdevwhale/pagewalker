@@ -108,7 +108,9 @@ fun ShelfScreen(w: World, snap: Snapshot) {
     val open = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) scope.launch {
             val res = withContext(Dispatchers.IO) {
-                ctx.contentResolver.openInputStream(uri)?.use { app.library.install(it, Origin.USER) } ?: Library.Result.Bad(tr("Не удалось прочитать файл.", "Couldn't read the file."))
+                // a picked file can vanish or refuse to open (a stale recent, a cloud file offline): say so, don't crash
+                runCatching { ctx.contentResolver.openInputStream(uri)?.use { app.library.install(it, Origin.USER) } }.getOrNull()
+                    ?: Library.Result.Bad(tr("Не удалось прочитать файл.", "Couldn't read the file."))
             }
             when (res) {
                 is Library.Result.Ok -> { Ui.say(tr("Маршрут «${res.route.title.text}» на полке.", "“${res.route.title.text}” is on the shelf.")); Ui.book = res.route.id }
@@ -128,7 +130,7 @@ fun ShelfScreen(w: World, snap: Snapshot) {
     val fresh = app.catalog.fresh(entries)
     // new routes still being written (#4); a draft of a route already on the shelf opens from its card
     val drafts = allDrafts.filter { it.id !in routes }
-    val kinds = listOf(Kind.NOVEL, Kind.LEGEND, Kind.CHRONICLE, Kind.GUIDE, Kind.GAME, Kind.HOMEMADE)
+    val kinds = listOf(Kind.NOVEL, Kind.LEGEND, Kind.CHRONICLE, Kind.GUIDE, Kind.GAME, Kind.FILM, Kind.SERIES, Kind.HOMEMADE)
     val flat = kind != null || q.isNotEmpty()
     fun tile(r: Route, m: Modifier) = @Composable { BookTile(r, snap, m, ribbon = r.id == inHand, done = r.id in finished, started = r.id in started) }
 

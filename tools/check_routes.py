@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ROUTES = ROOT / "app" / "src" / "main" / "assets" / "routes"
-KINDS = {"novel", "guide", "chronicle", "legend", "game"}
+KINDS = {"novel", "guide", "chronicle", "legend", "game", "film", "series"}
 BASES = {"real", "text", "author"}
 
 

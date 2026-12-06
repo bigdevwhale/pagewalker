@@ -29,7 +29,7 @@ data class Txt(val ru: String = "", val en: String = "") {
 
 /** Which shelf a route stands on. */
 enum class Kind(val id: String) {
-    NOVEL("novel"), GUIDE("guide"), CHRONICLE("chronicle"), LEGEND("legend"), GAME("game"), HOMEMADE("homemade");
+    NOVEL("novel"), GUIDE("guide"), CHRONICLE("chronicle"), LEGEND("legend"), GAME("game"), FILM("film"), SERIES("series"), HOMEMADE("homemade");
 
     val shelf: String get() = when (this) {
         NOVEL -> tr("Романы", "Novels")
@@ -37,6 +37,8 @@ enum class Kind(val id: String) {
         CHRONICLE -> tr("Хроники", "Chronicles")
         LEGEND -> tr("Сказки и легенды", "Tales and legends")
         GAME -> tr("Игры", "Games")
+        FILM -> tr("Кино", "Films")
+        SERIES -> tr("Сериалы", "Series")
         HOMEMADE -> tr("Самодельные", "Homemade")
     }
 
@@ -47,6 +49,8 @@ enum class Kind(val id: String) {
         CHRONICLE -> tr("Хроника", "Chronicle")
         LEGEND -> tr("Сказка", "Tale")
         GAME -> tr("Игра", "Game")
+        FILM -> tr("Фильм", "Film")
+        SERIES -> tr("Сериал", "Series")
         HOMEMADE -> tr("Самодельный", "Homemade")
     }
 

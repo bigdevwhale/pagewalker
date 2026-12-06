@@ -35,6 +35,15 @@ class IssuesTest {
         assertEquals(Kind.HOMEMADE, Kind.of("board-game"))
     }
 
+    /** Films and series have shelves of their own, next to the games. */
+    @Test fun filmsAndSeriesHaveShelves() {
+        assertEquals(Kind.FILM, Kind.of("film"))
+        assertEquals(Kind.SERIES, Kind.of("series"))
+        Lang.ru = true
+        assertEquals("Кино", Kind.FILM.shelf)
+        assertEquals("Сериалы", Kind.SERIES.shelf)
+    }
+
     /** #11: every built-in route says when it came, and the date survives a write. */
     @Test fun routesKnowWhenTheyCame() {
         for (d in dir.listFiles()!!.filter { it.isDirectory }) {

@@ -6,6 +6,16 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.4.0] - 2026-12-06
+
+- Shelves for films and series: routes through cinema and TV get sections of their own, «Films» and «Series», `kind: "film"` and `kind: "series"`. Older versions put such routes on the homemade shelf.
+- Opening a .pagewalk file that has gone missing or will not open no longer closes the app: the shelf says it couldn't read the file.
+
+<!-- tg
+Книгоходцы 1.4.0: на полке появились разделы «Кино» и «Сериалы» – маршруты по фильмам и сериалам встают туда сами при импорте.
+Если файл маршрута не открывается, приложение больше не закрывается, а говорит, что прочитать файл не удалось.
+-->
+
 ## [1.3.0] - 2026-12-06
 
 - Your own route keeps a draft: everything typed in the editor saves itself as you go, so leaving the app loses nothing. A new route's draft waits on the homemade shelf; «Draft» and «Put on the shelf» are the two buttons now (#4).
