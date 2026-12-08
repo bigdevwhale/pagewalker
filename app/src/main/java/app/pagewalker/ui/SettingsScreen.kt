@@ -140,6 +140,7 @@ fun SettingsScreen(w: World) {
                     }
                 }
                 Toggle(tr("Считать в фоне", "Count in the background"), s.background) { v -> store.settings { it.copy(background = v) } }
+                if (s.background) Toggle(tr("Расстояние в шторке", "Distance in the shade"), s.liveNote) { v -> store.settings { it.copy(liveNote = v) } }
                 Line(tr("Рост и шаг", "Height and stride"), "${s.height} " + tr("см", "cm")) { sheet = "height" }
 
                 Section(tr("Приложение", "The app"))

@@ -43,6 +43,8 @@ import app.pagewalker.domain.date
 import app.pagewalker.domain.dist
 import app.pagewalker.domain.distU
 import app.pagewalker.domain.doneU
+import app.pagewalker.domain.leftU
+import app.pagewalker.domain.percent
 import app.pagewalker.domain.stampDate
 import app.pagewalker.domain.tr
 import app.pagewalker.domain.unit
@@ -213,7 +215,12 @@ fun FormularSheet(s: RunState) {
                 }
                 if (!s.finished) {
                     Gap(10.dp)
-                    Text(tr("Пройдено ${doneU(s.km)} из ${distU(s.total)}", "${doneU(s.km)} of ${distU(s.total)} walked"), style = Type.small)
+                    Text(tr("Пройдено ${doneU(s.km)} из ${distU(s.total)} · ${percent(s)}", "${doneU(s.km)} of ${distU(s.total)} walked · ${percent(s)}"), style = Type.small)
+                    // what is left, to the next stop and to the end (#13)
+                    s.next?.let { n ->
+                        Text(tr("До этапа «${s.route.stages[n].title.text}» ${leftU(s.toNext)}, до конца ${leftU(s.total - s.km)}",
+                            "${leftU(s.toNext)} to “${s.route.stages[n].title.text}”, ${leftU(s.total - s.km)} to the end"), style = Type.small)
+                    }
                 }
             }
         }

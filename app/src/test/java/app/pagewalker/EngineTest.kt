@@ -83,6 +83,14 @@ class EngineTest {
         assertNull(Engine.heroKm(st.copy(route = route("b", 0.0, 100.0)), at(day0 + 5, 0)))
     }
 
+    /** #14: the Mole took 540 days over 30 km; beside the walker he makes at least two km a day. */
+    @Test fun aSlowHeroStillWalks() {
+        val a = route("a", 0.0, 30.0).copy(heroDays = 540.0)
+        val w = World(start = day0, runs = listOf(Run("r1", "a", at(day0, 0))), hand = listOf(Hold("r1", at(day0, 0))))
+        val st = Engine.snapshot(w, mapOf("a" to a), at(day0 + 3, 0), zone).runs.getValue("r1")
+        assertEquals(6.0, Engine.heroKm(st, at(day0 + 3, 0))!!, 1e-6)
+    }
+
     @Test fun heroWaitsAtTheNextStopAndGoesOnWhenTheWalkerComes() {
         // stages at 0, 20, 60, 100 km, ten days for all of it: 10 km a day
         val a = route("a", 0.0, 20.0, 60.0, 100.0).copy(heroDays = 10.0)

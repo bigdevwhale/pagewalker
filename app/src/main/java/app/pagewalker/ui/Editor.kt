@@ -255,6 +255,15 @@ fun Editor(id: String) {
                             Text(tr("Картинка этапа", "Stage picture"), Modifier.padding(start = 10.dp), style = Type.small)
                         }
                     }
+                    // a stop thought of later goes in between (#15), its km halfway to the next one
+                    if (i < stages.size - 1) Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+                        TextAction(tr("+ Вставить этап сюда", "+ Insert a stage here"), color = Ink.inkSoft) {
+                            val a = stages[i].km.replace(',', '.').toDoubleOrNull()
+                            val b = stages[i + 1].km.replace(',', '.').toDoubleOrNull()
+                            val mid = if (a != null && b != null) ((a + b) / 2).let { if (it == Math.floor(it)) it.toInt().toString() else "%.1f".format(it).replace('.', ',') } else ""
+                            stages.add(i + 1, Draft(km = mid))
+                        }
+                    }
                 }
                 item {
                     QuietButton(tr("+ Добавить этап", "+ Add a stage"), Modifier.fillMaxWidth()) { stages.add(Draft()) }

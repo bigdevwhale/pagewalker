@@ -53,7 +53,8 @@ class WalkService : Service() {
                     val now = System.currentTimeMillis()
                     if (now - shownAt > 20_000) {
                         shownAt = now
-                        runCatching { getSystemService(NotificationManager::class.java).notify(ID, note()) }
+                        // a still note is left alone, so it doesn't pop up in the shade with every update (#6)
+                        if (a.store.now().settings.liveNote) runCatching { getSystemService(NotificationManager::class.java).notify(ID, note()) }
                         runCatching { Notes.check(applicationContext) }
                     }
                     delay(3000)
@@ -75,6 +76,21 @@ class WalkService : Service() {
         }
         val a = app
         val w = a.store.now()
+        if (!w.settings.liveNote) {
+            // the least a counting service may show: one line in a channel Android keeps folded at the bottom
+            if (m.getNotificationChannel(QUIET) == null) {
+                m.createNotificationChannel(NotificationChannel(QUIET, tr("Счёт шагов без расстояния", "Counting steps, no distance"), NotificationManager.IMPORTANCE_MIN))
+            }
+            return NotificationCompat.Builder(this, QUIET)
+                .setSmallIcon(R.drawable.ic_note)
+                .setContentTitle(tr("Шаги считаются", "Counting steps"))
+                .setContentIntent(PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP),
+                    PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT))
+                .setOngoing(true)
+                .setSilent(true)
+                .setPriority(NotificationCompat.PRIORITY_MIN)
+                .build()
+        }
         val snap = a.snapshot()
         val st = snap.of(w.inHand?.id)
         val title = tr("Сегодня ${distU(snap.todayKm)}", "Today ${distU(snap.todayKm)}")
@@ -99,6 +115,7 @@ class WalkService : Service() {
     companion object {
         private const val TAG = "WalkService"
         private const val CHANNEL = "walk"
+        private const val QUIET = "walk_quiet"
         private const val ID = 10
         private const val STOP = "stop"
 

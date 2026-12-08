@@ -114,6 +114,9 @@ object Engine {
 
     fun heroKm(s: RunState, now: Long): Double? = hero(s, now)?.km
 
+    /** The slowest a hero walks on average, whatever the book's own timetable. */
+    const val HERO_MIN_KM_A_DAY = 2.0
+
     /**
      * Where the hero is now, travelling at his own pace from the day the run started (by the days given at the
      * stages if there are any, else evenly over [Route.heroDays]) – but never running away (#3): at every stage he
@@ -126,6 +129,10 @@ object Engine {
         r.stages.forEach { st -> st.day?.let { if (st.km > marks.last().second || it > marks.last().first) marks += it to st.km } }
         r.heroDays?.let { if (marks.last().second < r.km) marks += it to r.km }
         if (marks.size < 2 || marks.last().second < r.km) return null
+        // a book's year is too slow to walk beside (the Mole took 540 days over 30 km, #14): the timetable keeps its
+        // shape but is squeezed so the hero makes at least HERO_MIN_KM_A_DAY on average
+        val most = r.km / HERO_MIN_KM_A_DAY
+        if (marks.last().first > most) { val f = most / marks.last().first; for (i in marks.indices) marks[i] = marks[i].first * f to marks[i].second }
         // the hero's own day at a km of the route, and the km at a day of his
         fun dayAt(km: Double): Double {
             val i = marks.indexOfLast { it.second <= km }.coerceIn(0, marks.size - 2)

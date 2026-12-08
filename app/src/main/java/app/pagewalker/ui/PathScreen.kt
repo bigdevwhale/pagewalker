@@ -43,6 +43,7 @@ import app.pagewalker.domain.distU
 import app.pagewalker.domain.stampDate
 import app.pagewalker.domain.tr
 import app.pagewalker.domain.unit
+import app.pagewalker.domain.percent
 import app.pagewalker.ui.kit.BookCover
 import app.pagewalker.ui.kit.Caption
 import app.pagewalker.ui.kit.Figure
@@ -144,7 +145,7 @@ private fun OnTheWay(w: World, snap: Snapshot, s: RunState) {
                     val n = s.next!!
                     Figure(dist(s.toNext, app.pagewalker.domain.Round.UP), tr("${unit()} до этапа «${r.stages[n].title.text}»", "${unit()} to “${r.stages[n].title.text}”"), Modifier.weight(1.4f), color = Ink.ribbon)
                 }
-                Figure(dist(s.km, app.pagewalker.domain.Round.DOWN), tr("из ${distU(s.total)}", "of ${distU(s.total)}"), Modifier.weight(1f))
+                Figure(dist(s.km, app.pagewalker.domain.Round.DOWN), tr("из ${distU(s.total)} · ${percent(s)}", "of ${distU(s.total)} · ${percent(s)}"), Modifier.weight(1f))
             }
             Gap(12.dp)
             val unread = (opened until s.reached).firstOrNull()

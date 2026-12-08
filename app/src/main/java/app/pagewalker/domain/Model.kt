@@ -76,6 +76,8 @@ data class Settings(
     /** Count with the screen off through a quiet notification. */
     val background: Boolean = true,
     val notify: Boolean = true,
+    /** The background note shows today's steps and the way to the next stage; off – one still line, never updated (#6). */
+    val liveNote: Boolean = true,
     /** Screens whose one-line first-visit note has been dismissed. */
     val hints: Set<String> = emptySet(),
     /** Steps a day that keep the streak going. */

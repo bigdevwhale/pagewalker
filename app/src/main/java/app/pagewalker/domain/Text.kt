@@ -106,3 +106,9 @@ fun roman(n: Int): String {
     for ((a, s) in v) while (k >= a) { sb.append(s); k -= a }
     return sb.toString()
 }
+
+/** How much of the run is walked, «75 %», never 100 before the end (#13). */
+fun percent(s: RunState): String {
+    val p = if (s.total <= 0) 0 else (s.km / s.total * 100).toInt().coerceIn(0, if (s.finished) 100 else 99)
+    return "$p %"
+}

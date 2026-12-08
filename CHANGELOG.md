@@ -6,6 +6,20 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.5.0] - 2026-12-08
+
+- The hero walks at least two km a day on average: the Mole took 540 days over 30 km and stood still beside you; the book's timetable keeps its shape, squeezed (#14).
+- What is left: «of 1005 km · 6 %» on the path, and in the formular the way to the next stage and to the end (#13).
+- Homemade routes: «+ Insert a stage here» between stages, its km halfway between its neighbours (#15).
+- Settings → «Distance in the shade»: off, the background note is one still line that never pops up with updates; stage notes still come (#6).
+
+<!-- tg
+Крот и другие медленные герои больше не стоят на месте: каждый проходит хотя бы 2 км в день.
+На экране пути теперь видно, сколько процентов пройдено, а в формуляре – сколько осталось до этапа и до конца.
+В самодельный маршрут можно вставить этап между другими.
+В настройках можно убрать расстояние из шторки, а уведомления об этапах останутся.
+-->
+
 ## [1.4.0] - 2026-12-06
 
 - Shelves for films and series: routes through cinema and TV get sections of their own, «Films» and «Series», `kind: "film"` and `kind: "series"`. Older versions put such routes on the homemade shelf.
