@@ -6,8 +6,8 @@
 ## 0. Перед стартом
 
 - **Нужен AAB, не APK.** Релизный workflow уже кладёт в GitHub Release `Pagewalker-v<версия>.aab` рядом с
-  `Pagewalker.apk`. Для первой загрузки — **`Pagewalker-v1.3.0.aab`** из v1.3.0 (черновики своих маршрутов, полка
-  «Игры», сортировка — #4, #5, #8, #9, #10, #11).
+  `Pagewalker.apk`. Для первой загрузки — **`Pagewalker-v1.5.0.aab`** из v1.5.0 (versionCode 10, targetSdk 36;
+  медленные герои идут, «сколько осталось», вставка этапов, тихая заметка — #6, #13, #14, #15).
 - **Языки.** AAB собирается без разбиения по языкам (`bundle.language.enableSplit = false`), иначе Play
   ставит только язык телефона и переключение языка в настройках перестаёт работать. Не удаляйте этот блок.
 - **Размер.** APK весит около 46 МБ (картины всех маршрутов в assets) — в пределах лимита Play (200 МБ на
@@ -17,7 +17,7 @@
   ([справка Google](https://support.google.com/googleplay/android-developer/answer/16761053)):
   1. Play Console → **Android developer verification** → **Package names** → **Register package name** → `app.pagewalker`.
   2. **Select key** → ключ с SHA-256 `077a677c53ebc8a4cde3ba6f796d6275075b112a5cba21bb5a529f500b2ee5a8`
-     (сертификат CN=Pagewalker, O=StillCraft — им подписаны все релизы, проверено по `Pagewalker.apk` из v1.3.0).
+     (сертификат CN=Pagewalker, O=StillCraft — им подписаны все релизы, проверено по `Pagewalker.apk` из v1.3.0 и `Pagewalker-v1.5.0.aab` из v1.5.0).
   3. **Upload APK** → скопировать сниппет и запустить workflow **Package registration proof**
      (Actions → Run workflow → вставить сниппет). Он соберёт релизный APK с файлом
      `assets/adi-registration.properties`, подпишет тем же ключом и проверит отпечаток; APK — в артефактах запуска.
@@ -203,8 +203,8 @@ Books & reference — романы, сказки и цитаты; Entertainment 
 ## 6. Релиз
 
 1. Testing → **Closed testing** (для нового аккаунта; иначе сразу Production или Internal testing) → Create new release.
-2. Загрузить `Pagewalker-v1.3.0.aab` из GitHub Release. В диалоге подписи — **свой ключ** (см. раздел 0).
-3. Release name — `1.3.0`. Release notes:
+2. Загрузить `Pagewalker-v1.5.0.aab` из GitHub Release. В диалоге подписи — **свой ключ** (см. раздел 0).
+3. Release name — `1.5.0`. Release notes:
 
 ```
 <en-US>
@@ -215,7 +215,7 @@ Books & reference — романы, сказки и цитаты; Entertainment 
 </ru-RU>
 ```
 
-   В `release_notes.txt` сейчас «First release on Google Play» и главное из 1.3.0 (≤500 символов).
+   В `release_notes.txt` сейчас «First release on Google Play» и главное из 1.5.0 (383 и 364 символа из 500).
 4. Review release → Start rollout. Первая проверка Google обычно занимает от нескольких дней до недели;
    с фоновой службой и Health Connect — может дольше.
 5. После установки из Play проверьте: Настройки → Язык → Русский/English — экран переключается сразу; шаги

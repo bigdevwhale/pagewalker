@@ -1,4 +1,5 @@
 First release on Google Play.
 • 25 routes from 3 to 40 000 km: novels, tales, chronicles and real trails, a painting and a quote for every stage.
-• Your own route keeps a draft as you type and waits on the homemade shelf.
-• A shelf for games, and sorting by length, A to Z or newest first.
+• Slow heroes walk at least 2 km a day, so the Mole no longer stands still beside you.
+• See how much is left: the share of the route walked, the way to the next stage and to the end.
+• Homemade routes: insert a stage between two others.
