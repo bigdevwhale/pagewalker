@@ -91,6 +91,14 @@ class EngineTest {
         assertEquals(6.0, Engine.heroKm(st, at(day0 + 3, 0))!!, 1e-6)
     }
 
+    /** A clock set back before the run began left the hero at day -1 and the app closing at every start. */
+    @Test fun aClockSetBackLeavesTheHeroAtTheStart() {
+        val a = route("a", 0.0, 100.0).copy(heroDays = 10.0)
+        val w = World(start = day0, runs = listOf(Run("r1", "a", at(day0 + 25, 0))), hand = listOf(Hold("r1", at(day0 + 25, 0))))
+        val st = Engine.snapshot(w, mapOf("a" to a), at(day0, 12), zone).runs.getValue("r1")
+        assertEquals(0.0, Engine.heroKm(st, at(day0, 12))!!, 1e-6)
+    }
+
     @Test fun heroWaitsAtTheNextStopAndGoesOnWhenTheWalkerComes() {
         // stages at 0, 20, 60, 100 km, ten days for all of it: 10 km a day
         val a = route("a", 0.0, 20.0, 60.0, 100.0).copy(heroDays = 10.0)

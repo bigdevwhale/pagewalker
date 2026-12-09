@@ -6,6 +6,14 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.5.1] - 2026-12-09
+
+- The app no longer closes at every start when the phone's clock is set back before the day a route was begun: the hero simply waits at the start.
+
+<!-- tg
+Книгоходцы 1.5.1: если часы телефона перевели назад, раньше дня, когда начат маршрут, приложение больше не закрывается при запуске.
+-->
+
 ## [1.5.0] - 2026-12-08
 
 - The hero walks at least two km a day on average: the Mole took 540 days over 30 km and stood still beside you; the book's timetable keeps its shape, squeezed (#14).

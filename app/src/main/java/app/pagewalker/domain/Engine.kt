@@ -140,7 +140,8 @@ object Engine {
             return if (k1 > k0) d0 + (d1 - d0) * ((km - k0) / (k1 - k0)).coerceIn(0.0, 1.0) else d1
         }
         fun kmAt(day: Double): Double {
-            val i = marks.indexOfLast { it.first <= day }
+            // a clock set back before the run began gives a day below zero: the hero has not left yet
+            val i = marks.indexOfLast { it.first <= day }.coerceAtLeast(0)
             if (i >= marks.size - 1) return r.km
             val (d0, k0) = marks[i]; val (d1, k1) = marks[i + 1]
             return k0 + (k1 - k0) * (if (d1 > d0) ((day - d0) / (d1 - d0)).coerceIn(0.0, 1.0) else 1.0)
