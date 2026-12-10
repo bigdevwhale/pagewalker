@@ -3,7 +3,7 @@
 <h1 align="center">Книгоходцы</h1>
 
 <p align="center">Шагомер, с которым вы идёте по дорогам из книг и по настоящим тропам.<br>
-<a href="https://bigdevwhale.github.io/stillcraft/apps/pagewalker/">Сайт</a> · <a href="https://github.com/bigdevwhale/pagewalker/releases/latest/download/Pagewalker.apk">Скачать APK</a> · <a href="README.md">English</a></p>
+<a href="https://bigdevwhale.github.io/stillcraft/apps/pagewalker/">Сайт</a> · <a href="https://play.google.com/store/apps/details?id=app.pagewalker">Google Play</a> · <a href="https://github.com/bigdevwhale/pagewalker/releases/latest/download/Pagewalker.apk">Скачать APK</a> · <a href="README.md">English</a></p>
 
 Возьмите книгу с полки и идите вместе с её героем. Шаги считает телефон, ничего нажимать не нужно. Пока вы идёте на работу, в магазин или гуляете в парке, Дороти шагает по дороге из жёлтого кирпича к Изумрудному городу, кузнец Вакула летит на чёрте в Петербург за черевичками, трое в лодке (не считая собаки) плывут вверх по Темзе, а Филеас Фогг едет вокруг света. На каждом этапе открывается страница: картинка, отрывок из книги и пара строк о том, что сейчас на этом месте.
 
