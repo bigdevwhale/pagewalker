@@ -87,10 +87,35 @@ class Store(private val ctx: Context, private val scope: CoroutineScope) {
             val run = open ?: Run(newId(w), routeId, at, scale)
             id = run.id
             val runs = if (open == null) w.runs + run else w.runs
-            if (w.hand.lastOrNull()?.run == run.id) w.copy(runs = runs)
-            else w.copy(runs = runs, hand = w.hand + Hold(run.id, at))
+            val queue = w.queue.filter { it.route != routeId }   // taken up by hand: no longer waiting its turn
+            if (w.hand.lastOrNull()?.run == run.id) w.copy(runs = runs, queue = queue)
+            else w.copy(runs = runs, hand = w.hand + Hold(run.id, at), queue = queue)
         }
         return id
+    }
+
+    /** Puts a route in the queue (#16), or takes it out; a route stands there once. */
+    fun enqueue(routeId: String, scale: Int) = update { w ->
+        w.copy(queue = w.queue.filter { it.route != routeId } + app.pagewalker.domain.Queued(routeId, scale))
+    }
+    fun dequeue(routeId: String) = update { w -> w.copy(queue = w.queue.filter { it.route != routeId }) }
+
+    /** Moves a queued route one place earlier. */
+    fun queueUp(routeId: String) = update { w ->
+        val i = w.queue.indexOfFirst { it.route == routeId }
+        if (i <= 0) w else w.copy(queue = w.queue.toMutableList().apply { add(i - 1, removeAt(i)) })
+    }
+
+    /**
+     * Takes up the next queued route if the one in hand is finished (#16). Returns true if it did, so the caller
+     * works the snapshot out again (the new route may be short enough to be finished already).
+     */
+    fun advanceQueue(snap: app.pagewalker.domain.Snapshot, routes: Map<String, app.pagewalker.domain.Route>): Boolean {
+        val (q, at) = app.pagewalker.domain.Engine.nextInQueue(_world.value, snap, routes) ?: return false
+        val finished = snap.runs.values.filter { it.finished }.map { it.run.id }.toSet()
+        dequeue(q.route)
+        take(q.route, q.scale, finished, at)
+        return true
     }
 
     /** Puts the route in hand aside: steps go to no route until another is taken. */

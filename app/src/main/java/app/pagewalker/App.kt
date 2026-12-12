@@ -45,7 +45,13 @@ class App : Application() {
         }
     }
 
-    fun snapshot(): Snapshot = Engine.snapshot(store.now(), library.now())
+    /** Where everything stands; a finished route in hand hands over to the next in the queue first (#16). */
+    fun snapshot(): Snapshot {
+        var snap = Engine.snapshot(store.now(), library.now())
+        var guard = 0
+        while (guard++ < 20 && store.advanceQueue(snap, library.now())) snap = Engine.snapshot(store.now(), library.now())
+        return snap
+    }
 
     /** A reading of the phone's counter into the days. */
     fun reading(value: Long) = store.reading(value, System.currentTimeMillis(), System.currentTimeMillis() - SystemClock.elapsedRealtime())

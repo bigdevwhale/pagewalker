@@ -73,6 +73,8 @@ object Ui {
     var settings by mutableStateOf(false)
     /** The walking diary page. */
     var diary by mutableStateOf(false)
+    /** The queue of routes to walk next is open (#16). */
+    var queue by mutableStateOf(false)
     /** The postcard shown before sending. */
     var postcard by mutableStateOf<app.pagewalker.share.Card?>(null)
     /** The route editor: "" for a new route, or the id of a homemade one. */
@@ -127,6 +129,8 @@ fun Root() {
     LaunchedEffect(Unit) { if (!Still.on) app.catalog.refresh() }
 
     val snap = remember(w, routes, clock / 60_000) { Engine.snapshot(w, routes, if (Still.on) clock else System.currentTimeMillis()) }
+    // the route in hand walked to the end: the next in the queue is taken up (#16); the world changes and this runs again
+    LaunchedEffect(snap) { if (!Still.on && app.store.advanceQueue(snap, routes)) Ui.say(tr("Маршрут пройден – дальше по очереди: ${app.store.now().inHand?.let { routes[it.route]?.title?.text } ?: ""}.", "Route walked – next in the queue: ${app.store.now().inHand?.let { routes[it.route]?.title?.text } ?: ""}.")) }
 
     Paper {
         if (Ui.welcome || !w.settings.onboarded || w.start < 0) {
@@ -146,6 +150,7 @@ fun Root() {
         Ui.entry?.let { EntrySheet(it) }
         Ui.formular?.let { id -> snap.of(id)?.let { FormularSheet(it) } ?: run { Ui.formular = null } }
         Ui.map?.let { id -> snap.of(id)?.let { MapSheet(it) } ?: run { Ui.map = null } }
+        if (Ui.queue) QueueSheet(w, routes, snap)
         AnimatedVisibility(Ui.stage != null, enter = fadeIn(), exit = fadeOut()) {
             Ui.stage?.let { (run, i) -> snap.of(run)?.let { StagePage(w, it, i) } }
         }

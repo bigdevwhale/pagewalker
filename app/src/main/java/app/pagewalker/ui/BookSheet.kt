@@ -167,6 +167,21 @@ fun BookSheet(r: Route, w: World, snap: Snapshot) {
                 walked.isNotEmpty() -> MainButton(tr("Пройти ещё раз", "Walk it again"), Modifier.fillMaxWidth()) { go(false) }
                 else -> MainButton(tr("Начать", "Start"), Modifier.fillMaxWidth()) { go(false) }
             }
+            // another route is on the way: this one can wait its turn and start by itself when that one is walked (#16)
+            val busy = inHand != null && !inHand.finished && !holding
+            val place = w.queue.indexOfFirst { it.route == r.id }
+            if (busy && place < 0) {
+                Gap(8.dp)
+                QuietButton(tr("В очередь – начнётся после «${inHand!!.route.title.text}»", "Queue it – starts after “${inHand!!.route.title.text}”"), Modifier.fillMaxWidth()) {
+                    store.enqueue(r.id, open?.scale ?: scale); Ui.book = null
+                    Ui.say(tr("В очереди ${w.queue.size + 1}-м. Начнётся сам, как только дойдёте до конца нынешнего, – лишние шаги не пропадут.",
+                        "Number ${w.queue.size + 1} in the queue. It starts by itself once you finish the current one – no steps are lost."))
+                }
+            } else if (place >= 0) {
+                Gap(8.dp)
+                Caption(tr("В очереди ${place + 1}-м", "Number ${place + 1} in the queue"), color = Ink.ribbon)
+                TextAction(tr("Убрать из очереди", "Take out of the queue"), color = Ink.inkSoft) { store.dequeue(r.id) }
+            }
 
             // the quiet things, in one line at the foot
             val last = runs.lastOrNull()

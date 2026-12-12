@@ -147,6 +147,12 @@ private fun OnTheWay(w: World, snap: Snapshot, s: RunState) {
                 }
                 Figure(dist(s.km, app.pagewalker.domain.Round.DOWN), tr("из ${distU(s.total)} · ${percent(s)}", "of ${distU(s.total)} · ${percent(s)}"), Modifier.weight(1f))
             }
+            // what comes next by itself (#16)
+            val queued = w.queue.mapNotNull { q -> ctx.app.library[q.route] }
+            if (queued.isNotEmpty()) Text(
+                tr("Следом: «${queued.first().title.text}»", "Next: “${queued.first().title.text}”") + if (queued.size > 1) tr(" и ещё ${queued.size - 1}", " and ${queued.size - 1} more") else "",
+                Modifier.padding(top = 6.dp).clickable { Ui.queue = true }, style = Type.small.copy(color = Ink.ink.copy(alpha = 0.8f)), maxLines = 1, overflow = TextOverflow.Ellipsis,
+            )
             Gap(12.dp)
             val unread = (opened until s.reached).firstOrNull()
             when {
@@ -160,6 +166,34 @@ private fun OnTheWay(w: World, snap: Snapshot, s: RunState) {
             Gap(10.dp)
         }
         if (s.finished) Stamp(tr("ПРОЙДЕН", "WALKED"), stampDate(s.finishedAt!!), Modifier.align(Alignment.CenterEnd).padding(20.dp), size = 92.dp)
+    }
+}
+
+/** The queue (#16): routes that start by themselves, one after another; move one up or take it out. */
+@Composable
+fun QueueSheet(w: World, routes: Map<String, app.pagewalker.domain.Route>, snap: app.pagewalker.domain.Snapshot) {
+    val store = LocalContext.current.app.store
+    PaperSheet({ Ui.queue = false }) {
+        Column(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 20.dp).padding(bottom = 18.dp)) {
+            Text(tr("Очередь", "Queue"), style = Type.head)
+            Text(tr("Как только вы дойдёте до конца маршрута, следующий начнётся сам – шаги после финиша пойдут уже по нему. Добавить маршрут: «В очередь» в его карточке на полке.",
+                "When you walk a route to the end, the next one starts by itself – the steps after the finish already go to it. To add a route, tap «Queue it» on its card on the shelf."), style = Type.small)
+            Gap(10.dp)
+            val list = w.queue.filter { it.route in routes }
+            if (list.isEmpty()) Text(tr("Пока пусто.", "Empty for now."), style = Type.body)
+            list.forEachIndexed { i, q ->
+                val r = routes.getValue(q.route)
+                Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text("${i + 1}.", style = Type.body.copy(color = Ink.ribbon), modifier = Modifier.width(28.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text(r.title.text, style = Type.body, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                        Caption(distU(r.km / q.scale) + " · ≈ ${snap.daysFor(r.km / q.scale)} " + app.pagewalker.domain.daysWord(snap.daysFor(r.km / q.scale)))
+                    }
+                    if (i > 0) app.pagewalker.ui.kit.TextAction("↑", color = Ink.inkSoft) { store.queueUp(q.route) }
+                    app.pagewalker.ui.kit.TextAction("✕", color = Ink.inkSoft) { store.dequeue(q.route) }
+                }
+            }
+        }
     }
 }
 

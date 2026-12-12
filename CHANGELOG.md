@@ -6,6 +6,22 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.6.0] - 2026-12-12
+
+### Added
+- **A queue of routes (#16).** «Queue it» on a route's card puts it after the one in hand. When you walk a route to the end, the next one starts by itself at that very minute, and the steps after the finish already go to it. «Next: …» on the path opens the queue: move a route up or take it out.
+
+### Changed
+- **The backup takes everything along (#17).** It is now one zip with your steps and formulars, your own, opened and downloaded routes with their pictures, and the editor's drafts – so moving to a new phone or from the APK to the Google Play version loses nothing. Older JSON backups still restore.
+
+### Fixed
+- A route walked to the end could count as a hair short of its end once the next one was taken up at the same minute.
+
+<!-- tg
+Книгоходцы 1.6.0: маршруты можно ставить в очередь – следующий начнётся сам, как только дойдёте до конца нынешнего, и шаги после финиша не пропадут.
+Резервная копия теперь забирает всё: свои и скачанные маршруты с картинками и черновики. Переходите с APK на Google Play – сохраните копию, поставьте приложение из Play и восстановите.
+-->
+
 ## [1.5.1] - 2026-12-09
 
 - The app no longer closes at every start when the phone's clock is set back before the day a route was begun: the hero simply waits at the start.

@@ -47,6 +47,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.pagewalker.BuildConfig
 import app.pagewalker.app
+import app.pagewalker.data.Backup
 import app.pagewalker.currentLanguage
 import app.pagewalker.domain.World
 import app.pagewalker.domain.tr
@@ -90,16 +91,26 @@ fun SettingsScreen(w: World) {
         }
         refresh++
     }
-    val save = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
+    // the whole walker in one zip: steps, formulars, your own and downloaded routes, drafts (#17)
+    val save = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/zip")) { uri ->
         uri ?: return@rememberLauncherForActivityResult
-        val ok = runCatching { ctx.contentResolver.openOutputStream(uri)?.use { it.write(store.export().toByteArray()) } }.isSuccess
-        Ui.say(if (ok) tr("Копия сохранена.", "Backup saved.") else tr("Не получилось сохранить.", "Couldn't save."))
+        scope.launch {
+            val ok = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                runCatching { ctx.contentResolver.openOutputStream(uri)?.use { Backup.write(ctx, store.export(), it) } ?: error("no stream") }.isSuccess
+            }
+            Ui.say(if (ok) tr("Копия сохранена.", "Backup saved.") else tr("Не получилось сохранить.", "Couldn't save."))
+        }
     }
     val load = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         uri ?: return@rememberLauncherForActivityResult
-        val text = runCatching { ctx.contentResolver.openInputStream(uri)?.use { it.readBytes().decodeToString() } }.getOrNull()
-        val ok = text != null && store.import(text)
-        Ui.say(if (ok) tr("Всё восстановлено.", "Everything is restored.") else tr("Это не файл копии.", "That's not a backup file."))
+        scope.launch {
+            val ok = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                val u = runCatching { ctx.contentResolver.openInputStream(uri)?.use { Backup.read(ctx, it) } }.getOrNull()
+                if (u == null || !store.import(u.world)) { u?.files?.deleteRecursively(); false }
+                else { Backup.moveIn(ctx, u); app.library.reload(); app.drafts.reload(); true }
+            }
+            Ui.say(if (ok) tr("Всё восстановлено.", "Everything is restored.") else tr("Это не файл копии.", "That's not a backup file."))
+        }
     }
     val go = { url: String -> runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }; Unit }
 
@@ -209,10 +220,14 @@ fun SettingsScreen(w: World) {
                     }
                     "backup" -> {
                         Text(tr("Резервная копия", "Backup"), style = Type.head)
-                        Text(tr("Шаги, формуляры и открытки – в одном файле. Сохраните его перед сменой телефона.", "Steps, formulars and postcards in one file. Save it before you change phones."), style = Type.small)
+                        Text(tr("Шаги, формуляры, свои и скачанные маршруты, черновики – всё в одном файле. Сохраните его перед сменой телефона.",
+                            "Steps, formulars, your own and downloaded routes, drafts – all in one file. Save it before you change phones."), style = Type.small)
+                        Gap(8.dp)
+                        Text(tr("Переходите на версию из Google Play? Сохраните копию, удалите эту версию, поставьте из Google Play и нажмите «Восстановить» – всё вернётся на место.",
+                            "Moving to the Google Play version? Save a backup, remove this one, install from Google Play and tap «Restore» – everything comes back."), style = Type.small)
                         Gap(12.dp)
                         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                            QuietButton(tr("Сохранить", "Save"), Modifier.weight(1f)) { save.launch("pagewalker-${LocalDate.now()}.json") }
+                            QuietButton(tr("Сохранить", "Save"), Modifier.weight(1f)) { save.launch("pagewalker-${LocalDate.now()}.zip") }
                             QuietButton(tr("Восстановить", "Restore"), Modifier.weight(1f)) { load.launch(arrayOf("application/json", "text/plain", "*/*")) }
                         }
                     }

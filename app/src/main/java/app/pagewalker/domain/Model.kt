@@ -23,6 +23,8 @@ data class World(
     val told: Map<String, Int> = emptyMap(),
     val counter: Counter = Counter(),
     val settings: Settings = Settings(),
+    /** Routes to walk next, in order (#16): when the one in hand is walked to the end, the first of them is taken up at that very minute. */
+    val queue: List<Queued> = emptyList(),
 ) {
     fun day(d: Long): Day = days[d] ?: Day()
     fun steps(d: Long): Int = day(d).total
@@ -64,6 +66,10 @@ data class Run(
 
 @Serializable
 data class Hold(val run: String, val from: Long)
+
+/** A route waiting its turn, in the edition chosen for it. */
+@Serializable
+data class Queued(val route: String, val scale: Int = 1)
 
 @Serializable
 data class Settings(

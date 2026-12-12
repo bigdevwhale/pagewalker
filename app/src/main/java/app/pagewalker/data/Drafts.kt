@@ -44,7 +44,7 @@ class Drafts(ctx: Context) {
     operator fun get(id: String): Doc? = _all.value.firstOrNull { it.id == id }
 
     @Synchronized
-    private fun reload() {
+    fun reload() {
         _all.value = dir.listFiles().orEmpty().filter { it.isFile && it.name.endsWith(".json") }.mapNotNull { f ->
             runCatching { Store.JSON.decodeFromString(Doc.serializer(), f.readText()) }.onFailure { Log.w(TAG, f.name, it) }.getOrNull()
         }.sortedByDescending { it.at }

@@ -43,6 +43,8 @@ data class Snapshot(
 
 object Engine {
     private const val HOUR = 3_600_000L
+    /** A millimetre: times are kept to the millisecond, so a stage handed over at its minute (#16) may fall a hair short. */
+    private const val EPS = 1e-6
     const val DEFAULT_PACE = 5.0
 
     fun snapshot(w: World, routes: Map<String, Route>, now: Long = System.currentTimeMillis(), zone: ZoneId = ZoneId.systemDefault()): Snapshot {
@@ -79,13 +81,13 @@ object Engine {
                     val marks = reached.getValue(run.id)
                     for ((si, st) in route.stages.withIndex()) {
                         val at = st.km / run.scale
-                        if (marks[si] == null && at <= after) {
+                        if (marks[si] == null && at <= after + EPS) {
                             val f = if (share > 0) ((at - before) / share).coerceIn(0.0, 1.0) else 1.0
                             marks[si] = from + ((to - from) * f).toLong()
                         }
                     }
                     val end = route.km / run.scale
-                    if (after >= end) {
+                    if (after >= end - EPS) {
                         km[run.id] = end
                         finished[run.id] = marks.last() ?: to
                     } else km[run.id] = after
@@ -99,6 +101,18 @@ object Engine {
         }
         val today = java.time.Instant.ofEpochMilli(now).atZone(zone).toLocalDate().toEpochDay()
         return Snapshot(states, total, w.steps(today) * stride, pace(w, today, stride))
+    }
+
+    /**
+     * The next of the queue to take up (#16), if the run in hand has been walked to the end: the queued route and the
+     * minute the last one was finished at – steps after that minute go to the new one. Queued routes no longer on the
+     * shelf are passed over.
+     */
+    fun nextInQueue(w: World, snap: Snapshot, routes: Map<String, Route>): Pair<Queued, Long>? {
+        val hand = w.inHand ?: return null
+        val done = snap.of(hand.id)?.finishedAt ?: return null
+        val q = w.queue.firstOrNull { it.route in routes } ?: return null
+        return q to done
     }
 
     /** Km a day over the last two weeks of walking (today left out: it isn't over); a default before there are three days. */
