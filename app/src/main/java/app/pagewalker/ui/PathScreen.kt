@@ -88,8 +88,15 @@ private fun OnTheWay(w: World, snap: Snapshot, s: RunState) {
         store.seen(s.run.id, s.km)
         if (d >= 0.05 && !Still.on) { away = d; delay(7000); away = null }
     }
+    // a route just walked to the end while the app was away, and the queue moved on (#20): its last pages are still
+    // to read – they open first, and a ribbon keeps them in reach until they are read
+    val behind = remember(w, snap) { unreadBehind(w, snap) }
     // the start page opens by itself the first time
-    LaunchedEffect(s.run.id) { if (opened == 0 && !Still.on) Ui.stage = s.run.id to 0 }
+    LaunchedEffect(s.run.id) {
+        if (Still.on) return@LaunchedEffect
+        if (behind != null) Ui.stage = behind.run.id to (w.opened[behind.run.id] ?: 0)
+        else if (opened == 0) Ui.stage = s.run.id to 0
+    }
 
     val hour = remember(now / 600_000) { Hour.now() }
     val stats = remember(w) { app.pagewalker.domain.Stats.of(w, store.today()) }
@@ -153,6 +160,16 @@ private fun OnTheWay(w: World, snap: Snapshot, s: RunState) {
                 tr("Следом: «${queued.first().title.text}»", "Next: “${queued.first().title.text}”") + if (queued.size > 1) tr(" и ещё ${queued.size - 1}", " and ${queued.size - 1} more") else "",
                 Modifier.padding(top = 6.dp).clickable { Ui.queue = true }, style = Type.small.copy(color = Ink.ink.copy(alpha = 0.8f)), maxLines = 1, overflow = TextOverflow.Ellipsis,
             )
+            behind?.let { b ->
+                val n = b.reached - (w.opened[b.run.id] ?: 0)
+                Text(
+                    tr("«${b.route.title.text}» пройден ${stampDate(b.finishedAt!!)} – не прочитано страниц: $n", "“${b.route.title.text}” walked ${stampDate(b.finishedAt!!)} – $n pages unread"),
+                    Modifier.padding(top = 8.dp).fillMaxWidth().background(Ink.veil.copy(alpha = 0.7f), RoundedCornerShape(14.dp))
+                        .border(1.dp, Ink.ribbon.copy(alpha = 0.6f), RoundedCornerShape(14.dp))
+                        .clickable { Ui.stage = b.run.id to (w.opened[b.run.id] ?: 0) }.padding(horizontal = 14.dp, vertical = 8.dp),
+                    style = Type.small.copy(color = Ink.ink), maxLines = 2, overflow = TextOverflow.Ellipsis,
+                )
+            }
             Gap(12.dp)
             val unread = (opened until s.reached).firstOrNull()
             when {
@@ -266,3 +283,8 @@ fun edition(scale: Int) = when (scale) {
     else -> tr("полное", "complete")
 }
 
+
+/** The latest route walked to the end, other than the one in hand, whose pages are not all read yet (#20). */
+fun unreadBehind(w: World, snap: Snapshot, now: Long = System.currentTimeMillis()): RunState? = snap.runs.values
+    .filter { it.finished && it.run.id != w.inHand?.id && !it.run.dropped && (w.opened[it.run.id] ?: 0) < it.reached && now - it.finishedAt!! < 7 * 86_400_000L }
+    .maxByOrNull { it.finishedAt!! }

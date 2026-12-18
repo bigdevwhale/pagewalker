@@ -1,3 +1,3 @@
-• A queue of routes: the next one starts by itself once you finish the current one, and the steps after the finish go to it.
-• The backup takes everything along: steps, formulars, your own and downloaded routes with their pictures, drafts.
-• Installed from an APK before? Save a backup there, install this version and tap «Restore» – everything comes back.
+• If a route was finished while the app was closed, its last pages open first – no longer lost behind the next one in the queue.
+• Watches and bands connect more reliably, and the settings have a «Sync steps now» button.
+• Postcards and formulars go by date.

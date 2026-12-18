@@ -407,10 +407,11 @@ private fun WeekBars(st: Stats, modifier: Modifier) {
 // ——— postcards ———
 
 /** The postcards gathered so far, newest first: every stage reached and every route walked to the end. */
-fun postcards(snap: Snapshot): List<Card> = snap.runs.values.sortedByDescending { it.run.startedAt }.flatMap { s ->
-    (if (s.finished) listOf<Card>(Card.Finish(s.run.id)) else emptyList()) +
-        s.route.stages.indices.filter { s.reachedAt[it] != null }.reversed().map { Card.Stage(s.run.id, it) }
-}
+/** Every postcard earned, the latest first by the moment it was earned (#18), whichever route it came from. */
+fun postcards(snap: Snapshot): List<Card> = snap.runs.values.flatMap { s ->
+    (if (s.finished) listOf(s.finishedAt!! to Card.Finish(s.run.id) as Card) else emptyList()) +
+        s.route.stages.indices.mapNotNull { i -> s.reachedAt[i]?.let { it to Card.Stage(s.run.id, i) as Card } }
+}.sortedWith(compareByDescending<Pair<Long, Card>> { it.first }.thenBy { it.second is Card.Stage }).map { it.second }
 
 /** A postcard in miniature, for the ticket's strip. */
 @Composable

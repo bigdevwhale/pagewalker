@@ -84,12 +84,21 @@ fun SettingsScreen(w: World) {
 
     val motion = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { refresh++ }
     val notes = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { refresh++ }
+    var sheet by remember { mutableStateOf<String?>(null) }
+    // watches and bands on: from a week back, and the steps read at once (#19)
+    fun useHealth() {
+        store.settings { it.copy(healthFrom = maxOf(w.start, LocalDate.now().minusDays(6).toEpochDay())) }
+        scope.launch { runCatching { app.sync() }; refresh++ }
+        sheet = "health"
+    }
+    // some phones give back nothing from the dialog when the steps were allowed already: ask Health Connect itself
     val hc = rememberLauncherForActivityResult(HealthSteps.requestContract()) { granted ->
-        if (HealthSteps.READ in granted) {
-            store.settings { it.copy(healthFrom = maxOf(w.start, LocalDate.now().minusDays(6).toEpochDay())) }
-            scope.launch { runCatching { app.sync() } }
+        scope.launch {
+            val ok = HealthSteps.READ in granted || runCatching { app.health.allowed() }.getOrDefault(false)
+            if (ok) useHealth() else Ui.say(tr("Health Connect не дал доступ к шагам. Разрешите «Книгоходцам» чтение шагов в настройках Health Connect.",
+                "Health Connect gave no access to steps. Allow Pagewalker to read steps in Health Connect's settings."))
+            refresh++
         }
-        refresh++
     }
     // the whole walker in one zip: steps, formulars, your own and downloaded routes, drafts (#17)
     val save = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/zip")) { uri ->
@@ -114,7 +123,6 @@ fun SettingsScreen(w: World) {
     }
     val go = { url: String -> runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }; Unit }
 
-    var sheet by remember { mutableStateOf<String?>(null) }
     var pick by remember { mutableStateOf<String?>(null) }
     val tags = listOf("", "ru", "en")
     val langs = listOf(tr("Как в телефоне", "As the phone"), "Русский", "English")
@@ -146,6 +154,7 @@ fun SettingsScreen(w: World) {
                     }) {
                     when {
                         hcOn -> sheet = "health"
+                        hcAllowed -> useHealth()
                         app.health.available -> hc.launch(app.health.permissions())
                         app.health.installable -> runCatching { ctx.startActivity(app.health.storeIntent()) }
                     }
@@ -215,7 +224,29 @@ fun SettingsScreen(w: World) {
                         Text(tr("Часы и браслеты", "Watches and bands"), style = Type.head)
                         Text(tr("Шаги берутся из Health Connect. Если считают и телефон, и часы, за день берётся большее – шаги не удваиваются.",
                             "Steps come from Health Connect. If both the phone and a watch count, the day takes the larger – steps are never doubled."), style = Type.small)
+                        Gap(10.dp)
+                        // today from each source, and a sync by hand (#19)
+                        var syncing by remember { mutableStateOf(false) }
+                        val day = w.days[store.today()]
+                        Text(tr("Сегодня: телефон – ${day?.phone ?: 0}, Health Connect – ${day?.health ?: 0} шагов. В путь идёт большее.",
+                            "Today: phone ${day?.phone ?: 0}, Health Connect ${day?.health ?: 0} steps. The larger one walks."), style = Type.body)
+                        if (app.healthToday == -1) Text(tr("Health Connect сейчас не читается: проверьте, что «Книгоходцам» разрешено чтение шагов.",
+                            "Health Connect can't be read now: check that Pagewalker may read steps."), style = Type.small.copy(color = Ink.ribbon))
+                        else if (app.healthToday == 0) Text(tr("Health Connect за сегодня пуст. Проверьте, что Samsung Health (или приложение часов) передаёт шаги в Health Connect – это включается в его настройках.",
+                            "Health Connect has nothing for today. Check that Samsung Health (or your watch app) shares steps with Health Connect – it's in its settings."), style = Type.small.copy(color = Ink.ribbon))
                         Gap(12.dp)
+                        MainButton(if (syncing) tr("Обновляю…", "Syncing…") else tr("Обновить шаги сейчас", "Sync steps now"), Modifier.fillMaxWidth()) {
+                            if (!syncing) scope.launch {
+                                syncing = true
+                                runCatching { app.sync() }
+                                syncing = false; refresh++
+                                Ui.say(when (val n = app.healthToday) {
+                                    null, -1 -> tr("Health Connect не ответил.", "Health Connect didn't answer.")
+                                    else -> tr("Из Health Connect за сегодня: $n шагов.", "From Health Connect today: $n steps.")
+                                })
+                            }
+                        }
+                        Gap(8.dp)
                         QuietButton(tr("Отключить", "Turn off"), Modifier.fillMaxWidth()) { store.settings { it.copy(healthFrom = -1) }; sheet = null }
                     }
                     "backup" -> {

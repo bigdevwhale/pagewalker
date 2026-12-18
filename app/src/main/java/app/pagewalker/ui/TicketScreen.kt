@@ -66,7 +66,9 @@ fun TicketScreen(w: World, snap: Snapshot) {
     val rank = Engine.rank(snap.totalKm)
     val nextAt = Engine.RANKS.getOrNull(rank + 1)
     val done = snap.runs.values.count { it.finished }
-    val runs = snap.runs.values.sortedByDescending { it.run.startedAt }
+    // the route in hand, then the rest by when they were last walked: a finished one by its finishing day (#18)
+    val runs = snap.runs.values.sortedWith(compareByDescending<app.pagewalker.domain.RunState> { it.run.id == w.inHand?.id }
+        .thenByDescending { it.finishedAt ?: it.reachedAt.filterNotNull().maxOrNull() ?: it.run.startedAt })
 
     LazyColumn(Modifier.fillMaxSize().statusBarsPadding()) {
         item {

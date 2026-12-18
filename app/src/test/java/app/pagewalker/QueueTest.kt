@@ -50,4 +50,22 @@ class QueueTest {
             runs = listOf(Run("r1", "a", at(day0, 0))), hand = listOf(Hold("r1", at(day0, 0))), queue = listOf(Queued("b")))
         assertNull(Engine.nextInQueue(w, Engine.snapshot(w, routes, at(day0 + 1, 0), zone), routes))
     }
+
+    @Test fun theLastPagesOfAFinishedRouteStayToRead() {
+        val routes = mapOf("a" to route("a", 1.0), "b" to route("b", 50.0))
+        var w = World(start = day0, days = mapOf(day0 to day()), settings = Settings(onboarded = true, height = 100),
+            runs = listOf(Run("r1", "a", at(day0, 0))), hand = listOf(Hold("r1", at(day0, 0))), queue = listOf(Queued("b")), opened = mapOf("r1" to 1))
+        val now = at(day0 + 1, 0)
+        val (_, finish) = Engine.nextInQueue(w, Engine.snapshot(w, routes, now, zone), routes)!!
+        w = w.copy(runs = w.runs + Run("r2", "b", finish), hand = w.hand + Hold("r2", finish), queue = emptyList())
+        val snap = Engine.snapshot(w, routes, now, zone)
+        // the finish page of a was never opened (#20)
+        assertEquals("r1", app.pagewalker.ui.unreadBehind(w, snap, now)?.run?.id)
+        assertNull(app.pagewalker.ui.unreadBehind(w.copy(opened = mapOf("r1" to 2)), snap, now))
+        assertNull(app.pagewalker.ui.unreadBehind(w, snap, now + 8 * 86_400_000L))
+        // the postcards go by the moment they were earned (#18): b's start page came the minute a was finished
+        val cards = app.pagewalker.ui.postcards(snap)
+        assertEquals(app.pagewalker.share.Card.Finish("r1"), cards.first())
+        assertEquals(app.pagewalker.share.Card.Stage("r1", 0), cards.last())
+    }
 }

@@ -67,9 +67,15 @@ class App : Application() {
         if (from >= 0 && health.allowed()) {
             val today = LocalDate.now()
             val start = maxOf(LocalDate.ofEpochDay(maxOf(from, store.now().start)), today.minusDays(6))
-            health.days(start, today)?.let { store.health(it) }
+            val got = health.days(start, today)
+            got?.let { store.health(it) }
+            // what Health Connect gave today, for «Sync now» in the settings (#19); -1 when it couldn't be read
+            healthToday = got?.get(today.toEpochDay())?.sum() ?: if (got == null) -1 else 0
         }
     }
+
+    /** Steps Health Connect gave for today at the last sync; -1 when it couldn't be read, null before the first. */
+    @Volatile var healthToday: Int? = null
 }
 
 val Context.app: App get() = applicationContext as App

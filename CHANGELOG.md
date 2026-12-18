@@ -6,6 +6,22 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.7.0] - 2026-12-18
+
+### Fixed
+- **The last pages of a route walked while away (#20).** When a route was finished in the background and the queue took up the next, the new route's first page opened and the finished one's last pages were never shown. Now they open first, and a ribbon on the path («… walked – N pages unread») keeps them in reach for a week.
+- **Watches and bands that wouldn't connect (#19).** After the permission dialog the app asks Health Connect itself whether steps may be read (some phones give nothing back from the dialog when steps were allowed already), and connects at once when they are.
+
+### Added
+- **Sync steps now (#19).** «Watches and bands» shows today's steps from the phone and from Health Connect, a «Sync steps now» button, and a hint when Health Connect can't be read or has nothing for today.
+- **Postcards and formulars by date (#18).** Postcards go by the moment they were earned, newest first; formulars put the route in hand first, then the rest by when they were last walked.
+
+<!-- tg
+Последние страницы маршрута, пройденного в фоне, больше не теряются, когда начинается следующий по очереди
+Часы и браслеты подключаются надёжнее, а в настройках есть кнопка «Обновить шаги сейчас»
+Открытки и формуляры идут по датам
+-->
+
 ## [1.6.0] - 2026-12-12
 
 ### Added
