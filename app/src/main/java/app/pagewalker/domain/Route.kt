@@ -133,17 +133,24 @@ data class Route(
     val origin: Origin = Origin.BUILTIN,
     /** Where the files are: "routes/<id>" in the assets, or a folder path for installed ones. */
     val dir: String = "",
+    /** The editions its maker chose (#24); null – by the length. */
+    val shorter: List<Int>? = null,
 ) {
     val km: Double get() = stages.lastOrNull()?.km ?: 0.0
     val grade: Grade get() = Grade.of(km)
-    /** Very long routes come in shorter editions too. */
-    val editions: List<Int> get() = if (km > 1500) listOf(1, 10, 100) else listOf(1)
+    /** Very long routes come in shorter editions too, and any route if its maker says so. */
+    val editions: List<Int> get() = listOf(1) + (shorter ?: SHORTER.takeIf { km > 1500 }.orEmpty())
+    /** The edition offered first: very long routes are walked abridged. */
+    val usual: Int get() = if (km > 1500 && 10 in editions) 10 else 1
 
     /** The road on the endpaper and where each stage sits on it. */
     val road: Road by lazy { Road.of(this) }
 
     companion object {
         private val JSON = Json { ignoreUnknownKeys = true; isLenient = true }
+
+        /** The abridged editions there are: 1:10 and 1:100. */
+        val SHORTER = listOf(10, 100)
 
         private fun txt(e: JsonElement?): Txt = when (e) {
             null, JsonNull -> Txt.EMPTY
@@ -198,6 +205,7 @@ data class Route(
                 added = str(o["added"])?.let { runCatching { java.time.LocalDate.parse(it).toEpochDay() }.getOrNull() } ?: 0,
                 origin = origin,
                 dir = dir,
+                shorter = (o["editions"] as? JsonArray)?.let { a -> val named = a.mapNotNull { dbl(it)?.toInt() }; SHORTER.filter { it in named } },
             )
             check(r)?.let { error(it) }
             return r
@@ -217,6 +225,8 @@ data class Route(
             else -> null
         }
 
+        private fun round(v: Float) = Math.round(v * 10_000.0) / 10_000.0
+
         private fun put(t: Txt) = if (t.ru == t.en) JsonPrimitive(t.ru) else buildJsonObject { put("ru", t.ru); put("en", t.en) }
 
         /** A route.json for a route made in the app (the same format the app reads). */
@@ -235,6 +245,13 @@ data class Route(
                 put("distance", buildJsonObject { put("km", r.km); put("basis", r.basis.id) })
                 r.heroDays?.let { put("hero_days", it) }
                 if (!r.hero.isBlank) put("hero", put(r.hero))
+                r.shorter?.let { put("editions", buildJsonArray { for (e in r.editions) add(JsonPrimitive(e)) }) }
+                r.map?.let { m ->
+                    put("map", buildJsonObject {
+                        m.image?.let { put("image", it) }
+                        if (m.points.isNotEmpty()) put("points", buildJsonArray { for ((x, y) in m.points) add(buildJsonArray { add(JsonPrimitive(round(x))); add(JsonPrimitive(round(y))) }) })
+                    })
+                }
                 put("version", r.version)
                 if (r.added > 0) put("added", java.time.LocalDate.ofEpochDay(r.added).toString())
                 put("stages", buildJsonArray {
@@ -246,6 +263,7 @@ data class Route(
                         if (!s.note.isBlank) put("note", put(s.note))
                         s.image?.let { put("image", it) }
                         s.day?.let { put("day", it) }
+                        if (s.pt >= 0 && r.map != null) put("pt", s.pt)
                     })
                 })
             }

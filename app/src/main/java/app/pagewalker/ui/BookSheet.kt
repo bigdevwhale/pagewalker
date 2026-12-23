@@ -1,5 +1,7 @@
 package app.pagewalker.ui
 
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -81,9 +83,20 @@ fun BookSheet(r: Route, w: World, snap: Snapshot) {
     val walked = runs.filter { it.finished }
     val inHand = w.inHand?.let { snap.of(it.id) }
     val holding = inHand?.route?.id == r.id && inHand.finished.not()
-    var scale by remember(r.id) { mutableIntStateOf(open?.scale ?: if (r.editions.size > 1) 10 else 1) }
+    var scale by remember(r.id) { mutableIntStateOf(open?.scale ?: r.usual) }
     var confirm by remember { mutableStateOf(false) }
     var delete by remember { mutableStateOf(false) }
+    // the .pagewalk file into a folder of one's choice (#23)
+    val keep = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/octet-stream")) { uri ->
+        if (uri != null) app.scope.launch {
+            val ok = withContext(Dispatchers.IO) {
+                runCatching { ctx.contentResolver.openOutputStream(uri, "wt")!!.use { out -> app.library.export(r).inputStream().use { it.copyTo(out) } } }
+                    .onFailure { runCatching { android.provider.DocumentsContract.deleteDocument(ctx.contentResolver, uri) } }.isSuccess
+            }
+            Ui.book = null
+            Ui.say(if (ok) tr("Файл маршрута сохранён.", "The route's file is saved.") else tr("Не получилось сохранить файл.", "Couldn't save the file."))
+        }
+    }
 
     fun go(restart: Boolean) {
         if (restart) store.restart(r.id, scale, finished) else store.take(r.id, scale, finished)
@@ -180,18 +193,22 @@ fun BookSheet(r: Route, w: World, snap: Snapshot) {
             } else if (place >= 0) {
                 Gap(8.dp)
                 Caption(tr("В очереди ${place + 1}-м", "Number ${place + 1} in the queue"), color = Ink.ribbon)
-                TextAction(tr("Убрать из очереди", "Take out of the queue"), color = Ink.inkSoft) { store.dequeue(r.id) }
+                Row {
+                    if (w.queue.size > 1) TextAction(tr("Открыть очередь", "Open the queue")) { Ui.book = null; Ui.queue = true }
+                    TextAction(tr("Убрать из очереди", "Take out of the queue"), color = Ink.inkSoft) { store.dequeue(r.id) }
+                }
             }
 
             // the quiet things, in one line at the foot
             val last = runs.lastOrNull()
-            if (last != null || r.origin != Origin.BUILTIN) {
-                Gap(6.dp)
-                FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                    if (last != null) TextAction(tr("Формуляр", "Formular"), color = Ink.inkSoft) { Ui.formular = last.run.id }
-                    if (r.origin == Origin.USER) TextAction(if (app.drafts[r.id] != null) tr("Изменить · черновик", "Edit · draft") else tr("Изменить", "Edit"), color = Ink.inkSoft) { Ui.book = null; Ui.editor = r.id }
-                    if (r.origin != Origin.BUILTIN) TextAction(tr("Удалить", "Delete"), color = Ink.inkSoft) { delete = true }
+            Gap(6.dp)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                if (last != null) TextAction(tr("Формуляр", "Formular"), color = Ink.inkSoft) { Ui.formular = last.run.id }
+                if (r.origin == Origin.USER) TextAction(if (app.drafts[r.id] != null) tr("Изменить · черновик", "Edit · draft") else tr("Изменить", "Edit"), color = Ink.inkSoft) { Ui.book = null; Ui.editor = r.id }
+                TextAction(tr("Сохранить файл", "Save the file"), color = Ink.inkSoft) {
+                    runCatching { keep.launch(fileName(r.title.text) + ".pagewalk") }.onFailure { Ui.say(tr("Не получилось сохранить файл.", "Couldn't save the file.")) }
                 }
+                if (r.origin != Origin.BUILTIN) TextAction(tr("Удалить", "Delete"), color = Ink.inkSoft) { delete = true }
             }
         }
     }
@@ -213,6 +230,9 @@ fun BookSheet(r: Route, w: World, snap: Snapshot) {
         dismissButton = { TextAction(tr("Отмена", "Cancel"), color = Ink.inkSoft) { delete = false } },
     )
 }
+
+/** A route's title as a file name. */
+fun fileName(title: String) = title.replace(Regex("[\\\\/:*?\"<>|\\p{Cntrl}]"), " ").replace(Regex("\\s+"), " ").trim().trim('.').take(60).trim().ifEmpty { "route" }
 
 private fun fmt(d: Double) = if (d % 1.0 == 0.0) d.toInt().toString() else String.format(java.util.Locale.ROOT, "%.1f", d).replace('.', if (app.pagewalker.domain.Lang.ru) ',' else '.')
 

@@ -141,14 +141,14 @@ fun RoadMap(s: RunState, heroKm: Double?, modifier: Modifier = Modifier, onStage
 }
 
 /** A lantern standing with its foot at [foot]. */
-private fun DrawScope.lamp(img: ImageBitmap, foot: Offset, h: Float, cold: Boolean) {
+internal fun DrawScope.lamp(img: ImageBitmap, foot: Offset, h: Float, cold: Boolean) {
     val w = h * img.width / img.height
     drawImage(img, dstOffset = IntOffset((foot.x - w / 2).toInt(), (foot.y - h * 0.92f).toInt()), dstSize = IntSize(w.toInt(), h.toInt()),
         alpha = if (cold) 0.75f else 1f, colorFilter = if (cold) COLD else null)
 }
 
 /** A line through the points, softened into curves (Catmull-Rom), so the road looks walked, not ruled. */
-private fun smooth(p: List<Offset>): Path = Path().apply {
+internal fun smooth(p: List<Offset>): Path = Path().apply {
     if (p.isEmpty()) return@apply
     moveTo(p[0].x, p[0].y)
     for (i in 0 until p.size - 1) {

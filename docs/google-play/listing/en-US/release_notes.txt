@@ -1,3 +1,5 @@
-• If a route was finished while the app was closed, its last pages open first – no longer lost behind the next one in the queue.
-• Watches and bands connect more reliably, and the settings have a «Sync steps now» button.
-• Postcards and formulars go by date.
+• Routes in the queue show on the shelf: a slip with the number on the cover.
+• Drag routes to reorder the queue.
+• Save a route's file to any folder.
+• The editor takes your own map: mark the stages on it, and choose shorter editions.
+• Editing a route opened from a file no longer loses its map and quote sources.

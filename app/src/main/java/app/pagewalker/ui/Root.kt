@@ -85,7 +85,7 @@ object Ui {
     /** Bumped each time the app comes back on screen. */
     var resumes by mutableIntStateOf(0)
 
-    fun reset() { book = null; entry = null; stage = null; formular = null; map = null; settings = false; editor = null; diary = false; postcard = null }
+    fun reset() { book = null; entry = null; stage = null; formular = null; map = null; settings = false; editor = null; diary = false; postcard = null; queue = false }
 
     fun say(s: String) { message = s }
 }

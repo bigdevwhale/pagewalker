@@ -6,6 +6,24 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.8.0] - 2026-12-23
+
+### Added
+- **The queue on the shelf (#21).** A route waiting its turn carries a slip with its number on the cover, and says so under it.
+- **Drag to reorder the queue (#22).** Take a route by the lines on the left and put it where you like; the «up» arrow is bigger too. A queued route's card opens the queue.
+- **Save a route as a file (#23).** «Save the file» on a route's card puts its `.pagewalk` into a folder of your choice, next to the share button that sends it.
+- **Your own map and editions (#24).** The editor takes any picture of a map: tap where each stage is, drag a lantern to move it, and the road runs through them. Only the start and the end are a must. A route can also come out abridged 1:10 and pocket 1:100, whatever its length.
+
+### Fixed
+- Editing a route opened from a file no longer drops its map, quotes' sources and the hero's days.
+
+<!-- tg
+Маршруты в очереди видно прямо на полке: на обложке листок с номером
+Порядок очереди можно менять, перетаскивая маршруты
+Файл маршрута можно сохранить в любую папку, а не только отправить
+В редакторе появились своя карта с отметками этапов и сокращённые издания
+-->
+
 ## [1.7.0] - 2026-12-18
 
 ### Fixed

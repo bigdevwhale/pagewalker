@@ -2,7 +2,7 @@
 
 A route is a `route.json` and the pictures it names. To share one, zip them together with `route.json` at the top and give the file the `.pagewalk` extension. Pagewalker opens such files from a file manager or a messenger, and the «Open a .pagewalk file» tile on the Homemade shelf.
 
-The easiest way to make one is in the app itself: Shelf → Homemade → «Make a route», then the share button on the book exports a `.pagewalk` file. This page is for those who want to write the file by hand.
+The easiest way to make one is in the app itself: Shelf → Homemade → «Make a route», then the share button on the book sends a `.pagewalk` file and «Save the file» puts it in a folder of your choice. The editor also takes your own map: pick a picture and tap where each stage is. This page is for those who want to write the file by hand.
 
 ## route.json
 
@@ -43,6 +43,7 @@ Any text can be a plain string or `{ "ru": "…", "en": "…" }`; the app shows 
 | `distance.basis` | no | Where the kilometres come from: `real` (the real road), `text` (worked out from the book) or `author` (as the author decided). |
 | `hero`, `hero_days` | no | Who walked it and in how many days. With both, the hero's shadow walks the map. |
 | `map` | no | A picture and the road on it: `points` are `[x, y]` from 0 to 1, from the top left corner. |
+| `editions` | no | The editions to choose from: `[1, 10, 100]` for the complete one, abridged 1:10 and pocket 1:100. The complete one is always there. Without this field a route over 1500 km has all three, a shorter one only the complete (since 1.8.0). |
 | `stages` | yes | At least two. The first is at `km` 0; each next one is further than the one before. The last stage's `km` is the length of the route. |
 
 A stage:

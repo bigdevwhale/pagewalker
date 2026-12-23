@@ -106,6 +106,11 @@ class Store(private val ctx: Context, private val scope: CoroutineScope) {
         if (i <= 0) w else w.copy(queue = w.queue.toMutableList().apply { add(i - 1, removeAt(i)) })
     }
 
+    /** Puts the queue in this order (#22); a route not named keeps its turn after the named ones. */
+    fun queueOrder(ids: List<String>) = update { w ->
+        w.copy(queue = w.queue.sortedBy { q -> ids.indexOf(q.route).let { if (it < 0) ids.size else it } })
+    }
+
     /**
      * Takes up the next queued route if the one in hand is finished (#16). Returns true if it did, so the caller
      * works the snapshot out again (the new route may be short enough to be finished already).

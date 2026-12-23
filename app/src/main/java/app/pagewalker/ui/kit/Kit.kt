@@ -192,7 +192,7 @@ fun Stamp(top: String, middle: String, modifier: Modifier = Modifier, color: Col
  * Routes without a cover are plain cloth with the title on it.
  */
 @Composable
-fun BookCover(route: Route, modifier: Modifier = Modifier, ribbon: Boolean = false, done: Boolean = false) {
+fun BookCover(route: Route, modifier: Modifier = Modifier, ribbon: Boolean = false, done: Boolean = false, turn: Int = 0) {
     val cloth = Ink.cloth(route.kind)
     androidx.compose.foundation.layout.BoxWithConstraints(modifier.clip(RoundedCornerShape(6.dp)).background(cloth)) {
         val big = maxWidth >= 80.dp
@@ -214,12 +214,21 @@ fun BookCover(route: Route, modifier: Modifier = Modifier, ribbon: Boolean = fal
             val p = Path().apply { moveTo(0f, 0f); lineTo(size.width, 0f); lineTo(size.width, size.height); lineTo(size.width / 2, size.height * 0.8f); lineTo(0f, size.height); close() }
             drawPath(p, Ink.ribbon)
         }
+        // waiting its turn (#21): a paper slip with its number in the queue, beside the ribbon of a started book
+        if (turn > 0 && big) Box(Modifier.align(Alignment.TopEnd).padding(end = if (ribbon) 28.dp else 8.dp).size(24.dp, 34.dp), contentAlignment = Alignment.TopCenter) {
+            Canvas(Modifier.fillMaxSize()) {
+                val r = androidx.compose.ui.geometry.CornerRadius(3.dp.toPx())
+                drawRoundRect(Color.Black.copy(alpha = 0.35f), Offset(0f, 0f), Size(size.width, size.height + 1.5f.dp.toPx()), r)
+                drawRoundRect(Color(0xFFF3E6CF), Offset(0f, -4.dp.toPx()), Size(size.width, size.height + 4.dp.toPx()), r)
+            }
+            Text("$turn", Modifier.padding(top = 7.dp), style = Type.body.copy(color = Color(0xFF4A3218), fontSize = 15.sp, lineHeight = 18.sp, fontWeight = FontWeight.SemiBold), maxLines = 1)
+        }
         if (done && big) Stamp("", "✓", Modifier.align(Alignment.TopStart).padding(4.dp), color = Ink.ink, size = 30.dp)
     }
 }
 
 /** Simple line icons for the tabs, drawn so they stay sharp at any size. */
-enum class Glyph { PATH, SHELF, TICKET, GEAR, PLUS, FILE, CLOSE, BACK, MAP, SHARE, SEARCH }
+enum class Glyph { PATH, SHELF, TICKET, GEAR, PLUS, FILE, CLOSE, BACK, MAP, SHARE, SEARCH, GRIP }
 
 @Composable
 fun Icon(g: Glyph, modifier: Modifier = Modifier, color: Color = Ink.ink) {
@@ -291,6 +300,7 @@ fun Icon(g: Glyph, modifier: Modifier = Modifier, color: Color = Ink.ink) {
                 drawCircle(color, w * 0.26f, Offset(w * 0.43f, w * 0.43f), style = s)
                 drawLine(color, Offset(w * 0.62f, w * 0.62f), Offset(w * 0.86f, w * 0.86f), s.width * 1.2f, StrokeCap.Round)
             }
+            Glyph.GRIP -> for (y in listOf(0.34f, 0.5f, 0.66f)) drawLine(color, Offset(w * 0.2f, w * y), Offset(w * 0.8f, w * y), s.width, StrokeCap.Round)
             Glyph.BACK -> {
                 drawLine(color, Offset(w * 0.62f, w * 0.18f), Offset(w * 0.3f, w * 0.5f), s.width, StrokeCap.Round)
                 drawLine(color, Offset(w * 0.3f, w * 0.5f), Offset(w * 0.62f, w * 0.82f), s.width, StrokeCap.Round)

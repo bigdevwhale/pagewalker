@@ -113,7 +113,7 @@ class Library(private val ctx: Context) {
      * keeps its old picture when it has none here.
      */
     @Synchronized
-    fun saveOwn(route: Route, pictures: Map<Int, Uri>, cover: Uri?): Result {
+    fun saveOwn(route: Route, pictures: Map<Int, Uri>, cover: Uri?, map: Uri? = null): Result {
         Route.check(route)?.let { return Result.Bad(it) }
         val dst = File(dir, route.id).apply { mkdirs() }
         File(dst, "img").mkdirs()
@@ -128,12 +128,17 @@ class Library(private val ctx: Context) {
             val name = "cover-${System.currentTimeMillis() % 100000}.jpg"
             if (copyPicture(cover, File(dst, name))) r = r.copy(cover = name)
         }
+        if (map != null) {
+            val name = "map-${System.currentTimeMillis() % 100000}.jpg"
+            if (!copyPicture(map, File(dst, name))) return Result.Bad(tr("Не удалось прочитать картинку карты.", "Couldn't read the map's picture."))
+            r = r.copy(map = (r.map ?: app.pagewalker.domain.RouteMap(null, emptyList())).copy(image = name))
+        }
         File(dst, "route.json").writeText(Route.write(r))
         File(dst, ORIGIN).writeText("user")
         // pictures no stage names any more
-        val used = (r.stages.mapNotNull { it.image } + listOfNotNull(r.cover)).toSet()
+        val used = (r.stages.mapNotNull { it.image } + listOfNotNull(r.cover, r.map?.image)).toSet()
         File(dst, "img").listFiles()?.forEach { if ("img/${it.name}" !in used) it.delete() }
-        dst.listFiles()?.forEach { if (it.isFile && it.name.startsWith("cover") && it.name !in used) it.delete() }
+        dst.listFiles()?.forEach { if (it.isFile && (it.name.startsWith("cover") || it.name.startsWith("map")) && it.name !in used) it.delete() }
         reload()
         return now()[r.id]?.let { Result.Ok(it) } ?: Result.Bad(tr("Не удалось сохранить маршрут.", "Couldn't save the route."))
     }

@@ -17,7 +17,10 @@ import java.io.File
  */
 class Drafts(ctx: Context) {
     @Serializable
-    data class Stage(val km: String = "", val title: String = "", val text: String = "", val note: String = "", val image: String? = null, val pick: String? = null)
+    data class Stage(val km: String = "", val title: String = "", val text: String = "", val note: String = "", val image: String? = null, val pick: String? = null,
+        val cite: String = "", val day: Double? = null,
+        /** Where the stage stands on the map, 0..1, and the bends of the road to the next one (#24). */
+        val x: Float? = null, val y: Float? = null, val bends: List<Float> = emptyList())
 
     @Serializable
     data class Doc(
@@ -31,6 +34,10 @@ class Drafts(ctx: Context) {
         /** A picked cover, as a file uri in the draft's folder. */
         val cover: String? = null,
         val stages: List<Stage> = emptyList(),
+        /** A picked map, as a file uri in the draft's folder; "" – the route's own map was taken away. */
+        val map: String? = null,
+        /** The shorter editions chosen by hand; null – by the length. */
+        val shorter: List<Int>? = null,
         val at: Long = 0,
     )
 

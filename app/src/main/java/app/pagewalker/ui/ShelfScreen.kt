@@ -122,7 +122,7 @@ fun ShelfScreen(w: World, snap: Snapshot) {
     val inHand = w.inHand?.route
     val finished = snap.runs.values.filter { it.finished }.map { it.route.id }.toSet()
     val started = snap.runs.values.filter { !it.finished && !it.run.dropped }.map { it.route.id }.toSet()
-    fun fits(r: Route) = span.fits(snap.daysFor(r.km / (if (r.km > 1500) 10 else 1)))
+    fun fits(r: Route) = span.fits(snap.daysFor(r.km / r.usual))
     val q = query.trim().lowercase()
     fun found(r: Route) = q.isEmpty() || listOf(r.title.ru, r.title.en, r.author.ru, r.author.en, r.about.text).any { it.lowercase().contains(q) }
     val shown = order.sort(routes.values.filter { fits(it) && found(it) })
@@ -132,7 +132,7 @@ fun ShelfScreen(w: World, snap: Snapshot) {
     val drafts = allDrafts.filter { it.id !in routes }
     val kinds = listOf(Kind.NOVEL, Kind.LEGEND, Kind.CHRONICLE, Kind.GUIDE, Kind.GAME, Kind.FILM, Kind.SERIES, Kind.HOMEMADE)
     val flat = kind != null || q.isNotEmpty()
-    fun tile(r: Route, m: Modifier) = @Composable { BookTile(r, snap, m, ribbon = r.id == inHand, done = r.id in finished, started = r.id in started) }
+    fun tile(r: Route, m: Modifier) = @Composable { BookTile(r, snap, m, ribbon = r.id == inHand, done = r.id in finished, started = r.id in started, turn = w.queue.filter { it.route in routes }.indexOfFirst { it.route == r.id } + 1) }
 
     LazyVerticalGrid(
         GridCells.Fixed(2), Modifier.fillMaxSize().statusBarsPadding(), state = grid,
@@ -313,20 +313,21 @@ private val TILE_W = 136.dp
 private val TILE_H = 204.dp
 
 @Composable
-private fun BookTile(r: Route, snap: Snapshot, modifier: Modifier, ribbon: Boolean, done: Boolean, started: Boolean) {
-    val days = snap.daysFor(r.km / (if (r.km > 1500) 10 else 1))
+private fun BookTile(r: Route, snap: Snapshot, modifier: Modifier, ribbon: Boolean, done: Boolean, started: Boolean, turn: Int) {
+    val days = snap.daysFor(r.km / r.usual)
     Column(modifier.clickable(role = Role.Button) { Ui.book = r.id }) {
-        BookCover(r, Modifier.fillMaxWidth().aspectRatio(TILE_W / TILE_H), ribbon = ribbon || started, done = done)
+        BookCover(r, Modifier.fillMaxWidth().aspectRatio(TILE_W / TILE_H), ribbon = ribbon || started, done = done, turn = turn)
         Gap(5.dp)
         Text(r.grade.label + " · " + distU(r.km), style = Type.small.copy(fontSize = 12.sp, lineHeight = 15.sp, color = Ink.ink), maxLines = 1, overflow = TextOverflow.Ellipsis)
         Text(
             when {
                 ribbon -> tr("в руках", "in hand")
+                turn > 0 -> tr("в очереди $turn-м", "no. $turn in the queue")
                 started -> tr("с закладкой", "bookmarked")
                 done -> tr("пройден", "walked")
                 else -> "≈ $days " + daysWord(days)
             },
-            style = Type.small.copy(fontSize = 12.sp, lineHeight = 15.sp, color = if (ribbon || started) Ink.ribbon else Ink.inkFaint),
+            style = Type.small.copy(fontSize = 12.sp, lineHeight = 15.sp, color = if (ribbon || started || turn > 0) Ink.ribbon else Ink.inkFaint),
         )
     }
 }

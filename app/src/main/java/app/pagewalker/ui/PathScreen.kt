@@ -1,5 +1,20 @@
 package app.pagewalker.ui
 
+import androidx.compose.ui.semantics.Role
+import androidx.compose.foundation.layout.wrapContentSize
+import kotlin.math.roundToInt
+import androidx.compose.foundation.layout.size
+import androidx.compose.ui.zIndex
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.gestures.detectVerticalDragGestures
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -186,30 +201,57 @@ private fun OnTheWay(w: World, snap: Snapshot, s: RunState) {
     }
 }
 
-/** The queue (#16): routes that start by themselves, one after another; move one up or take it out. */
+/** The queue (#16): routes that start by themselves, one after another; drag one by its handle (#22), move it up or take it out. */
 @Composable
 fun QueueSheet(w: World, routes: Map<String, app.pagewalker.domain.Route>, snap: app.pagewalker.domain.Snapshot) {
     val store = LocalContext.current.app.store
     PaperSheet({ Ui.queue = false }) {
-        Column(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 20.dp).padding(bottom = 18.dp)) {
+        Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).navigationBarsPadding().padding(horizontal = 20.dp).padding(bottom = 18.dp)) {
             Text(tr("Очередь", "Queue"), style = Type.head)
             Text(tr("Как только вы дойдёте до конца маршрута, следующий начнётся сам – шаги после финиша пойдут уже по нему. Добавить маршрут: «В очередь» в его карточке на полке.",
                 "When you walk a route to the end, the next one starts by itself – the steps after the finish already go to it. To add a route, tap «Queue it» on its card on the shelf."), style = Type.small)
             Gap(10.dp)
             val list = w.queue.filter { it.route in routes }
             if (list.isEmpty()) Text(tr("Пока пусто.", "Empty for now."), style = Type.body)
-            list.forEachIndexed { i, q ->
+            if (list.size > 1) Text(tr("Чтобы поменять порядок, потяните за полоски слева.", "To change the order, drag by the lines on the left."), Modifier.padding(bottom = 4.dp), style = Type.small.copy(color = Ink.ribbon))
+            // the order under the finger; the store learns it when the row is let go
+            var order by remember(list) { mutableStateOf(list) }
+            var held by remember(list) { mutableStateOf<String?>(null) }
+            var shift by remember(list) { mutableFloatStateOf(0f) }
+            val heights = remember { HashMap<String, Int>() }
+            fun drag(dy: Float) {
+                shift += dy
+                while (true) {
+                    val i = order.indexOfFirst { it.route == held }
+                    val below = order.getOrNull(i + 1)?.let { heights[it.route] }
+                    val above = order.getOrNull(i - 1)?.let { heights[it.route] }
+                    val to = if (i >= 0 && below != null && shift > below / 2f) i + 1 else if (i > 0 && above != null && -shift > above / 2f) i - 1 else break
+                    shift += if (to > i) -below!!.toFloat() else above!!.toFloat()
+                    order = order.toMutableList().apply { add(to, removeAt(i)) }
+                }
+            }
+            order.forEachIndexed { i, q -> androidx.compose.runtime.key(q.route) {
                 val r = routes.getValue(q.route)
-                Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                Row(Modifier.fillMaxWidth().zIndex(if (held == q.route) 1f else 0f).offset { IntOffset(0, if (held == q.route) shift.roundToInt() else 0) }
+                    .onSizeChanged { heights[q.route] = it.height }
+                    .background(if (held == q.route) Ink.paperDeep else androidx.compose.ui.graphics.Color.Transparent, RoundedCornerShape(10.dp)).padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                    if (list.size > 1) Box(Modifier.size(44.dp, 48.dp).semantics { contentDescription = tr("Перетащить «${r.title.text}»", "Drag “${r.title.text}”") }.pointerInput(list) {
+                        detectVerticalDragGestures(
+                            onDragStart = { held = q.route; shift = 0f },
+                            onDragEnd = { val ids = order.map { it.route }; held = null; shift = 0f; store.queueOrder(ids) },
+                            onDragCancel = { held = null; shift = 0f; order = list },
+                        ) { c, dy -> c.consume(); drag(dy) }
+                    }, contentAlignment = Alignment.CenterStart) { app.pagewalker.ui.kit.Icon(app.pagewalker.ui.kit.Glyph.GRIP, color = Ink.inkSoft) }
                     Text("${i + 1}.", style = Type.body.copy(color = Ink.ribbon), modifier = Modifier.width(28.dp))
                     Column(Modifier.weight(1f)) {
                         Text(r.title.text, style = Type.body, maxLines = 2, overflow = TextOverflow.Ellipsis)
                         Caption(distU(r.km / q.scale) + " · ≈ ${snap.daysFor(r.km / q.scale)} " + app.pagewalker.domain.daysWord(snap.daysFor(r.km / q.scale)))
                     }
-                    if (i > 0) app.pagewalker.ui.kit.TextAction("↑", color = Ink.inkSoft) { store.queueUp(q.route) }
+                    if (i > 0) Text("↑", Modifier.size(44.dp, 48.dp).semantics { contentDescription = tr("Поднять «${r.title.text}»", "Move “${r.title.text}” up") }.clickable(role = Role.Button) { store.queueUp(q.route) }.wrapContentSize(),
+                        style = Type.head.copy(color = Ink.ribbon, fontSize = 22.sp))
                     app.pagewalker.ui.kit.TextAction("✕", color = Ink.inkSoft) { store.dequeue(q.route) }
                 }
-            }
+            } }
         }
     }
 }
@@ -225,7 +267,14 @@ fun MapSheet(s: RunState) {
             Gap(10.dp)
             // the map as tall as the sheet allows: a sheet taller than the screen never settles and keeps jumping
             val maxH = (androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp - 260).dp
-            Box(Modifier.align(Alignment.CenterHorizontally).heightIn(max = maxH).aspectRatio(0.5625f, matchHeightConstraintsFirst = true)) {
+            // a map of someone's own (#24) keeps its shape: nothing of it is cut off
+            val ctx = LocalContext.current
+            val ratio by androidx.compose.runtime.produceState(0.5625f, s.route.dir, s.route.map?.image) {
+                if (s.route.origin != Origin.BUILTIN) kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                    app.pagewalker.data.Pictures.get(ctx.app.library, s.route, s.route.map?.image, 1600)?.let { it.width.toFloat() / it.height }
+                }?.let { value = it }
+            }
+            Box(Modifier.align(Alignment.CenterHorizontally).heightIn(max = maxH).aspectRatio(ratio, matchHeightConstraintsFirst = true)) {
             RoadMap(s, hero, Modifier.fillMaxSize()
                 .clip(RoundedCornerShape(10.dp))) { i ->
                 if (s.reachedAt[i] != null) { Ui.map = null; Ui.stage = s.run.id to i }
