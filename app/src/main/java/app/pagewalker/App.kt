@@ -21,7 +21,7 @@ import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import java.time.LocalDate
 
-class App : Application() {
+open class App : Application() {
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     lateinit var store: Store
         private set
@@ -38,12 +38,15 @@ class App : Application() {
         Lang.ru = resources.configuration.locales[0].language == "ru"
         library = Library(this).also { it.reload() }
         store = Store(this, scope)
-        if (!BuildConfig.DEMO) StepWorker.schedule(this)
+        if (!BuildConfig.DEMO) background()
         // the home-screen widget follows the steps and the route in hand, a moment after they settle
         scope.launch(kotlinx.coroutines.Dispatchers.Default) {
             store.world.collectLatest { kotlinx.coroutines.delay(1500); PathWidget.refresh(this@App) }
         }
     }
+
+    /** The regular reading of the steps; tests have no WorkManager and leave it out. */
+    protected open fun background() { StepWorker.schedule(this) }
 
     /** Where everything stands; a finished route in hand hands over to the next in the queue first (#16). */
     fun snapshot(): Snapshot {

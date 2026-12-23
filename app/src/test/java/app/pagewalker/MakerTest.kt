@@ -38,10 +38,15 @@ import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 import java.io.File
 
+/** The app without its background work. */
+class QuietApp : App() {
+    override fun background() {}
+}
+
 /** Making a route: the map under the finger, the saved file, and the queue put in order by hand. */
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
-@Config(sdk = [34], qualifiers = "w400dp-h860dp-xhdpi")
+@Config(sdk = [34], application = QuietApp::class, qualifiers = "w400dp-h860dp-xhdpi")
 class MakerTest {
     @get:Rule val rule = createComposeRule()
     private val ctx = ApplicationProvider.getApplicationContext<Context>()
