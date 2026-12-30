@@ -6,6 +6,22 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.9.0] - 2026-12-30
+
+### Added
+- **The passage in the message (#28).** Under a stage's postcard, choose where the text goes: on the card, or into the message sent with it, whole and with its source. It's copied too, for apps that take only the picture.
+- **Your own name for the notes (#27).** In the editor: «Around here», «In the book», «In the film» or anything you like. It travels in the route's file (`note_title`).
+
+### Fixed
+- Notes in a route made in the app are headed «Note» on every shelf, not «In real life» (#25).
+- Changing a route's map for the same one in another size keeps the marks of the stages. A map with nothing marked on it asks before the road is laid over it in zigzags (#26).
+
+<!-- tg
+Текст этапа теперь можно отправить подписью к открытке, а не печатать на ней: он уходит целиком и не закрывает картинку
+В своём маршруте заметки можно назвать как угодно: «Что вокруг», «В книге», «В фильме»
+Если заменить карту на такую же, но покрупнее, отметки этапов остаются. А если отметок нет, приложение напомнит о них
+-->
+
 ## [1.8.0] - 2026-12-23
 
 ### Added

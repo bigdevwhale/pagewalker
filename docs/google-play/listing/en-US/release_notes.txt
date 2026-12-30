@@ -1,5 +1,3 @@
-• Routes in the queue show on the shelf: a slip with the number on the cover.
-• Drag routes to reorder the queue.
-• Save a route's file to any folder.
-• The editor takes your own map: mark the stages on it, and choose shorter editions.
-• Editing a route opened from a file no longer loses its map and quote sources.
+• A stage's text can go as the message with the postcard: whole, without covering the picture.
+• Name the notes in your own route as you like: “Around here”, “In the book”, “In the film”.
+• Swapping a map for a larger copy keeps the stage marks, and the app reminds you about an unmarked map.

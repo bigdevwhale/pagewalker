@@ -118,7 +118,7 @@ fun Editor(id: String) {
     val app = ctx.app
     val drafts = app.drafts
     // a new route gets its id at once, so its draft (#4) can be found again even after the app was closed
-    val key = remember { id.ifEmpty { "my-" + java.lang.Long.toString(System.currentTimeMillis(), 36) } }
+    val key = remember { id.ifEmpty { Route.OWN + java.lang.Long.toString(System.currentTimeMillis(), 36) } }
     SideEffect { if (Ui.editor == "") Ui.editor = key }
     val old = app.library[key]?.takeIf { it.origin == Origin.USER }
     val saved = remember { drafts[key] }
@@ -133,6 +133,8 @@ fun Editor(id: String) {
     var mapPick by remember { mutableStateOf(saved?.map?.takeIf { it.isNotEmpty() }?.let { Uri.parse(it) }) }
     var oldMap by remember { mutableStateOf(old?.map?.takeIf { saved == null || saved.map == null }) }
     var placing by remember { mutableStateOf(false) }
+    var noteTitle by remember { mutableStateOf(saved?.noteTitle ?: old?.noteTitle?.text.orEmpty()) }
+    var bare by remember { mutableStateOf(false) }
     var shorter by remember { mutableStateOf(if (saved != null) saved.shorter else old?.shorter) }
     val stages = remember {
         mutableStateListOf<Draft>().apply {
@@ -148,7 +150,7 @@ fun Editor(id: String) {
     fun doc() = Drafts.Doc(key, title, author, about, kind.id, basis.id, days, cover?.toString(),
         stages.map { Drafts.Stage(it.km, it.title, it.text, it.note, it.image, it.pick?.toString(), it.cite, it.day, it.at?.first, it.at?.second, it.bends.flatMap { b -> listOf(b.first, b.second) }) },
         // "" remembers that the route's own map was taken away
-        map = mapPick?.toString() ?: "".takeIf { old?.map != null && oldMap == null }, shorter = shorter)
+        map = mapPick?.toString() ?: "".takeIf { old?.map != null && oldMap == null }, shorter = shorter, noteTitle = noteTitle)
     fun kmOf(d: Draft) = d.km.replace(',', '.').toDoubleOrNull()
     /** The stages as places on the map; while some kilometres are not written yet, evenly. */
     fun places(): List<Place> = stages.map(::kmOf).let { kms ->
@@ -195,15 +197,25 @@ fun Editor(id: String) {
             val kept = withContext(Dispatchers.IO) { drafts.keep(ctx, key, uri) } ?: uri
             when (at) {
                 -2 -> cover = kept
-                // another picture: the old places mean nothing on it
-                -3 -> { mapPick = kept; oldMap = null; stages.forEach { it.at = null; it.bends = emptyList() }; placing = true }
+                // another picture: the old places mean nothing on it, unless it's the same map in another size (#26)
+                -3 -> {
+                    val was = mapPick; val wasOld = oldMap
+                    val same = withContext(Dispatchers.IO) {
+                        Pictures.sameShape(was?.let { Pictures.decode(ctx, it, 400) } ?: old?.let { Pictures.get(app.library, it, wasOld?.image, 400) }, Pictures.decode(ctx, kept, 400))
+                    }
+                    if (!same) {
+                        if (stages.any { it.at != null }) Ui.say(tr("Новая карта другой формы, поэтому этапы нужно отметить заново.", "The new map has another shape, so the stages need marking again."))
+                        stages.forEach { it.at = null; it.bends = emptyList() }
+                    }
+                    mapPick = kept; oldMap = null; placing = true
+                }
                 else -> target?.pick = kept
             }
         }
     }
     fun pick(i: Int) { picking = i; picker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) }
 
-    fun save() {
+    fun save(asIs: Boolean = false) {
         val list = stages.map { d ->
             Stage(km = d.km.replace(',', '.').toDoubleOrNull() ?: -1.0, title = Txt.of(d.title.trim()), text = Txt.of(d.text.trim()), note = Txt.of(d.note.trim()), image = d.image, cite = Txt.of(d.cite), day = d.day)
         }
@@ -211,12 +223,14 @@ fun Editor(id: String) {
         val on = places()
         val hasMap = mapPick != null || oldMap != null
         if (hasMap && !Placing.ready(on)) { Ui.say(tr("Отметьте на карте хотя бы начало и конец пути.", "Mark at least the start and the end on the map.")); placing = true; return }
+        // a picture with nothing marked on it: the road would lie over it as a serpentine, better ask (#26)
+        if (hasMap && !asIs && on.none { it.at != null }) { bare = true; return }
         val laid = if (hasMap) Placing.lay(on) else null
         val r = Route(
             id = key,
             kind = kind, title = Txt.of(title.trim()), author = Txt.of(author.trim()), about = Txt.of(about.trim()),
             stages = if (laid == null) list else list.mapIndexed { i, s -> s.copy(pt = laid.second[i]) },
-            map = if (hasMap) RouteMap(oldMap?.image, laid?.first.orEmpty()) else null, shorter = shorter,
+            map = if (hasMap) RouteMap(oldMap?.image, laid?.first.orEmpty()) else null, shorter = shorter, noteTitle = Route.noteTitle(noteTitle, old?.noteTitle ?: Txt.EMPTY),
             hero = old?.hero ?: Txt.EMPTY, by = old?.by.orEmpty(), source = old?.source.orEmpty(), basis = basis, heroDays = days.replace(',', '.').toDoubleOrNull()?.takeIf { it > 0 },
             cover = old?.cover, version = (old?.version ?: 0) + 1, added = old?.added?.takeIf { it > 0 } ?: (System.currentTimeMillis() / 86_400_000L), origin = Origin.USER, license = old?.license?.ifBlank { null } ?: "own",
         )
@@ -263,6 +277,13 @@ fun Editor(id: String) {
                         Text(tr("Обложка – любая картинка из галереи", "Cover – any picture from your gallery"), Modifier.padding(start = 12.dp), style = Type.small)
                     }
                     Gap(16.dp)
+                    Caption(tr("Как подписать заметки", "What to call the notes"))
+                    Text(tr("Заголовок над заметкой на странице этапа. Можно выбрать или написать свой.", "The heading over the note on a stage's page. Choose one or write your own."), style = Type.small)
+                    Gap(6.dp)
+                    val usual = Route.noteLabel(key, kind)
+                    Chips(Route.NOTE_TITLES.map { it.text }, noteTitle.trim().ifEmpty { usual }, { it }) { noteTitle = if (it == usual) "" else it }
+                    Field(noteTitle, { noteTitle = it.take(Route.NOTE_MAX) }, tr("Своё название", "Your own name"))
+                    Gap(16.dp)
                     Caption(tr("Этапы", "Stages"))
                     Text(tr("Первый этап – на нулевом километре, последний – конец пути. Километры считаются от начала.",
                         "The first stage is at km 0, the last is the end. Kilometres count from the start."), style = Type.small)
@@ -278,7 +299,7 @@ fun Editor(id: String) {
                             Box(Modifier.weight(1f)) { Field(d.title, { d.title = it }, tr("Название", "Name")) }
                         }
                         Field(d.text, { d.text = it }, tr("Текст или цитата", "Text or quote"), lines = 3)
-                        Field(d.note, { d.note = it }, tr("Заметка (по желанию)", "Note (optional)"), lines = 2)
+                        Field(d.note, { d.note = it }, noteTitle.trim().ifEmpty { Route.noteLabel(key, kind) } + tr(" (по желанию)", " (optional)"), lines = 2)
                         Gap(6.dp)
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Box(Modifier.size(84.dp, 56.dp).clip(RoundedCornerShape(4.dp)).background(Ink.paperDeep).clickable(role = Role.Button) { pick(i) }, contentAlignment = Alignment.Center) {
@@ -367,6 +388,16 @@ fun Editor(id: String) {
             put = { i, p -> stages[i].at = p; stages[i].bends = emptyList(); stages.getOrNull(i - 1)?.bends = emptyList() },
             clear = { stages.forEach { it.at = null; it.bends = emptyList() } }, close = { placing = false })
     }
+
+    if (bare) AlertDialog(
+        onDismissRequest = { bare = false },
+        containerColor = Ink.paper,
+        title = { Text(tr("На карте нет этапов", "No stages on the map"), style = Type.head) },
+        text = { Text(tr("Вы ещё не отметили на карте ни одного этапа. Без отметок дорога ляжет поверх неё змейкой, а не по настоящим местам.",
+            "You haven't marked any stage on the map yet. Without marks the road lies over it in zigzags, not where the places are."), style = Type.body) },
+        confirmButton = { TextAction(tr("Отметить", "Mark them")) { bare = false; placing = true } },
+        dismissButton = { TextAction(tr("Оставить так", "Leave it so"), color = Ink.inkSoft) { bare = false; save(asIs = true) } },
+    )
 
     if (discard) AlertDialog(
         onDismissRequest = { discard = false },

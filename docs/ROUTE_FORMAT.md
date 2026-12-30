@@ -44,6 +44,7 @@ Any text can be a plain string or `{ "ru": "…", "en": "…" }`; the app shows 
 | `hero`, `hero_days` | no | Who walked it and in how many days. With both, the hero's shadow walks the map. |
 | `map` | no | A picture and the road on it: `points` are `[x, y]` from 0 to 1, from the top left corner. |
 | `editions` | no | The editions to choose from: `[1, 10, 100]` for the complete one, abridged 1:10 and pocket 1:100. The complete one is always there. Without this field a route over 1500 km has all three, a shorter one only the complete (since 1.8.0). |
+| `note_title` | no | The heading over the stages' notes, up to 40 characters: «Around here», «In the film». Without it, «Note» for homemade and game routes and those made in the app, «In real life» for the rest (since 1.9.0). |
 | `stages` | yes | At least two. The first is at `km` 0; each next one is further than the one before. The last stage's `km` is the length of the route. |
 
 A stage:
@@ -54,7 +55,7 @@ A stage:
 | `title` | yes | The name of the place. |
 | `text` | no | The passage for this stage, up to 4000 characters. |
 | `cite` | no | Where the passage is from: «Chapter XIII». |
-| `note` | no | «In real life»: what is there now. |
+| `note` | no | A note under the text, e.g. what is there now. |
 | `image` | no | The stage's picture. |
 | `day` | no | On which day of the journey the hero was here; makes the shadow more exact. |
 | `pt` | no | The index of the map point where the stage is. |

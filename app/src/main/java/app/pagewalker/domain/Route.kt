@@ -135,7 +135,12 @@ data class Route(
     val dir: String = "",
     /** The editions its maker chose (#24); null – by the length. */
     val shorter: List<Int>? = null,
+    /** What the notes under the stages are called (#27); empty – by the kind of the route. */
+    val noteTitle: Txt = Txt.EMPTY,
 ) {
+    /** The heading over a stage's note. In a route someone made in the app it's a note, whatever shelf it stands on (#25). */
+    val noteLabel: String get() = noteTitle.text.ifBlank { noteLabel(id, kind) }
+
     val km: Double get() = stages.lastOrNull()?.km ?: 0.0
     val grade: Grade get() = Grade.of(km)
     /** Very long routes come in shorter editions too, and any route if its maker says so. */
@@ -148,6 +153,20 @@ data class Route(
 
     companion object {
         private val JSON = Json { ignoreUnknownKeys = true; isLenient = true }
+
+        /** Ids of routes made in the app begin with this. */
+        const val OWN = "my-"
+
+        fun noteLabel(id: String, kind: Kind): String =
+            if (id.startsWith(OWN) || kind == Kind.HOMEMADE || kind == Kind.GAME) tr("Заметка", "Note") else tr("На самом деле", "In real life")
+
+        /** Names for the notes, offered in the editor (#27). */
+        val NOTE_TITLES = listOf(Txt("Заметка", "Note"), Txt("Что вокруг", "Around here"), Txt("В книге", "In the book"), Txt("В фильме", "In the film"), Txt("На самом деле", "In real life"))
+
+        /** A typed name as it is kept: one of the offered ones in both languages, [old] when it wasn't touched. */
+        fun noteTitle(typed: String, old: Txt): Txt = typed.trim().let { t ->
+            if (t == old.text) old else NOTE_TITLES.firstOrNull { it.ru.equals(t, true) || it.en.equals(t, true) } ?: Txt.of(t)
+        }
 
         /** The abridged editions there are: 1:10 and 1:100. */
         val SHORTER = listOf(10, 100)
@@ -206,10 +225,14 @@ data class Route(
                 origin = origin,
                 dir = dir,
                 shorter = (o["editions"] as? JsonArray)?.let { a -> val named = a.mapNotNull { dbl(it)?.toInt() }; SHORTER.filter { it in named } },
+                noteTitle = txt(o["note_title"]).let { Txt(it.ru.take(NOTE_MAX), it.en.take(NOTE_MAX)) },
             )
             check(r)?.let { error(it) }
             return r
         }
+
+        /** The longest name for the notes. */
+        const val NOTE_MAX = 40
 
         val ID = Regex("[a-z0-9][a-z0-9-]{0,63}")
 
@@ -246,6 +269,7 @@ data class Route(
                 r.heroDays?.let { put("hero_days", it) }
                 if (!r.hero.isBlank) put("hero", put(r.hero))
                 r.shorter?.let { put("editions", buildJsonArray { for (e in r.editions) add(JsonPrimitive(e)) }) }
+                if (!r.noteTitle.isBlank) put("note_title", put(r.noteTitle))
                 r.map?.let { m ->
                     put("map", buildJsonObject {
                         m.image?.let { put("image", it) }

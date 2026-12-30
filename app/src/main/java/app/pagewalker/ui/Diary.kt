@@ -52,6 +52,7 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.sp
 import app.pagewalker.app
 import app.pagewalker.domain.Lang
@@ -448,29 +449,50 @@ fun PostcardStrip(snap: Snapshot) {
 @Composable
 fun PostcardSheet(card: Card, w: World, snap: Snapshot) {
     val ctx = LocalContext.current
-    val bmp by produceState<android.graphics.Bitmap?>(null, card) {
+    val bmp by produceState<android.graphics.Bitmap?>(null, card, w.settings.cardText) {
         value = if (Still.on) Postcard.draw(ctx, card, w, snap)
         else withContext(Dispatchers.Default) { Postcard.draw(ctx, card, w, snap) }
     }
     val img = remember(bmp) { bmp?.asImageBitmap() }
+    // only a stage's card has a passage to move into the message (#28)
+    val hasText = card is Card.Stage && snap.of(card.run)?.let { Postcard.passage(it.route, card.i).isNotEmpty() } == true
+    val apart = hasText && !w.settings.cardText
+    val words = Postcard.caption(card, snap, !apart)
+    // some apps take the picture and drop the message, so the words wait in the clipboard too
+    fun copy() = ctx.getSystemService(android.content.ClipboardManager::class.java)?.setPrimaryClip(android.content.ClipData.newPlainText("Pagewalker", words))
     PaperSheet({ Ui.postcard = null }) {
         Column(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 20.dp).padding(bottom = 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             // as big as the screen allows, never taller (a sheet taller than the screen keeps jumping)
-            val maxH = (LocalConfiguration.current.screenHeightDp - 230).dp
+            val maxH = (LocalConfiguration.current.screenHeightDp - if (hasText) 286 else 230).dp
             Box(Modifier.heightIn(max = maxH).aspectRatio(Postcard.W / Postcard.H.toFloat(), matchHeightConstraintsFirst = true)
                 .clip(RoundedCornerShape(10.dp)).background(Ink.paperDeep).border(1.dp, Ink.paperEdge, RoundedCornerShape(10.dp)), contentAlignment = Alignment.Center) {
                 img?.let { Image(it, tr("Открытка", "Postcard"), Modifier.fillMaxSize()) }
                     ?: Text(tr("Рисую открытку…", "Drawing the postcard…"), style = Type.small)
             }
             Gap(14.dp)
+            if (hasText) {
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(tr("Текст", "Text"), style = Type.small)
+                    for ((on, name) in listOf(true to tr("на открытке", "on the card"), false to tr("в сообщении", "in the message"))) {
+                        val sel = w.settings.cardText == on
+                        Text(name, Modifier.clip(RoundedCornerShape(18.dp)).background(if (sel) Ink.ink else Color.Transparent)
+                            .border(1.dp, if (sel) Ink.ink else Ink.paperEdge, RoundedCornerShape(18.dp))
+                            .clickable(role = Role.RadioButton) { ctx.app.store.settings { it.copy(cardText = on) } }.padding(horizontal = 14.dp, vertical = 8.dp),
+                            style = Type.body.copy(fontSize = 14.sp, color = if (sel) Ink.paper else Ink.ink))
+                    }
+                }
+                Gap(14.dp)
+            }
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 if (android.os.Build.VERSION.SDK_INT >= 29) QuietButton(tr("В галерею", "To gallery"), Modifier.width(140.dp)) {
                     val b = bmp ?: return@QuietButton
-                    Ui.say(if (Postcard.save(ctx, b)) tr("Открытка в галерее, в папке Pagewalker", "The postcard is in your gallery, in Pagewalker") else tr("Не удалось сохранить", "Could not save"))
+                    if (apart) copy()
+                    Ui.say(if (Postcard.save(ctx, b)) (if (apart) tr("Открытка в галерее, в папке Pagewalker, текст скопирован", "The postcard is in your gallery, in Pagewalker, the text is copied") else tr("Открытка в галерее, в папке Pagewalker", "The postcard is in your gallery, in Pagewalker")) else tr("Не удалось сохранить", "Could not save"))
                 }
                 MainButton(tr("Отправить", "Send"), Modifier.weight(1f)) {
                     val b = bmp ?: return@MainButton
-                    Postcard.share(ctx, b, Postcard.caption(card, snap))
+                    if (apart) copy()
+                    Postcard.share(ctx, b, words)
                 }
             }
         }

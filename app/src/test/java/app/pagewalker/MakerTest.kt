@@ -11,6 +11,10 @@ import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTouchInput
 import androidx.test.core.app.ApplicationProvider
 import app.pagewalker.data.Drafts
@@ -111,6 +115,59 @@ class MakerTest {
         val without = (lib.saveOwn(again.copy(map = null), emptyMap(), null) as Library.Result.Ok).route
         assertTrue(File(without.dir).listFiles()!!.none { it.name.startsWith("map") })
         lib.delete("my-map")
+    }
+
+    /** #25, #27: a route made in the app says «Заметка» on any shelf; a name of one's own goes into the file and back. */
+    @Test fun notesAreCalledAsTheMakerLikes() {
+        Lang.ru = true
+        val stages = listOf(Stage(0.0, Txt.of("a"), note = Txt.of("n")), Stage(9.0, Txt.of("b")))
+        val mine = Route("my-notes", Kind.NOVEL, Txt.of("М"), Txt.EMPTY, stages, origin = Origin.USER)
+        assertEquals("Заметка", mine.noteLabel)
+        assertEquals("На самом деле", mine.copy(id = "book").noteLabel)
+        assertEquals("Заметка", mine.copy(id = "book", kind = Kind.GAME).noteLabel)
+        val film = Route.noteTitle(" в фильме", Txt.EMPTY)
+        assertEquals("In the film", film.en)
+        assertEquals("Что сейчас", Route.noteTitle("Что сейчас", Txt.EMPTY).text)
+        assertEquals("", Route.noteTitle("", film).text)
+        val lib = ctx.app.library
+        val saved = (lib.saveOwn(mine.copy(noteTitle = film), emptyMap(), null) as Library.Result.Ok).route
+        val file = lib.export(saved)
+        lib.delete("my-notes")
+        val back = (lib.install(file.inputStream(), Origin.USER) as Library.Result.Ok).route
+        assertEquals("В фильме", back.noteLabel)
+        lib.delete("my-notes")
+    }
+
+    /** #26: the same map in another size keeps its marks; another shape doesn't. */
+    @Test fun aBiggerCopyOfTheMapHasTheSameShape() {
+        fun bmp(w: Int, h: Int) = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
+        assertTrue(app.pagewalker.data.Pictures.sameShape(bmp(1000, 1777), bmp(2000, 3555)))
+        assertTrue(!app.pagewalker.data.Pictures.sameShape(bmp(1000, 1777), bmp(2000, 2000)))
+        assertTrue(!app.pagewalker.data.Pictures.sameShape(null, bmp(2, 2)))
+    }
+
+    /** #26: a map with nothing marked on it isn't put on the shelf without a word. */
+    @Test fun anUnmarkedMapAsksFirst() {
+        Lang.ru = false
+        ctx.app.drafts.save(Drafts.Doc("my-bare", title = "Bare", map = picture("big.jpg", 2000, 1500).toString(),
+            stages = listOf(Drafts.Stage("0", "a"), Drafts.Stage("9", "b"))))
+        rule.setContent { app.pagewalker.ui.Editor("my-bare") }
+        fun put() { rule.onNode(androidx.compose.ui.test.hasScrollToIndexAction()).performScrollToNode(hasText("Put on the shelf")); rule.onNodeWithText("Put on the shelf").performClick(); rule.waitForIdle() }
+        put()
+        rule.onNodeWithText("No stages on the map").assertExists()
+        assertEquals(null, ctx.app.library["my-bare"])
+        rule.onNodeWithText("Leave it so").performClick(); rule.waitForIdle()
+        assertTrue(ctx.app.library["my-bare"]!!.map!!.image != null)
+        ctx.app.library.delete("my-bare")
+    }
+
+    /** #28: the whole passage goes into the message when it isn't on the card. */
+    @Test fun thePassageGoesIntoTheMessage() {
+        Lang.ru = true
+        val long = "слово ".repeat(200).trim()
+        val r = Route("x", Kind.NOVEL, Txt.of("Книга"), Txt.EMPTY, listOf(Stage(0.0, Txt.of("Дом"), text = Txt.of(long), cite = Txt.of("гл. 1")), Stage(9.0, Txt.of("b"))))
+        assertEquals(long + "\n– гл. 1", app.pagewalker.share.Postcard.passage(r, 0))
+        assertEquals("", app.pagewalker.share.Postcard.passage(r, 1))
     }
 
     /** Drafts of the older versions still open. */

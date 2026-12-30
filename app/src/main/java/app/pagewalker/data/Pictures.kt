@@ -27,6 +27,14 @@ object Pictures {
 
     fun decode(ctx: Context, uri: Uri, maxSide: Int): Bitmap? = sampled({ ctx.contentResolver.openInputStream(uri) }, maxSide)
 
+    /** Whether two pictures have the same shape: a place in shares of one is the same place on the other (#26). */
+    fun sameShape(a: Bitmap?, b: Bitmap?): Boolean {
+        if (a == null || b == null || a.height == 0 || b.height == 0) return false
+        val x = a.width.toFloat() / a.height
+        val y = b.width.toFloat() / b.height
+        return kotlin.math.abs(x - y) <= 0.02f * maxOf(x, y)
+    }
+
     private fun sampled(open: () -> InputStream?, maxSide: Int): Bitmap? = runCatching {
         val o = BitmapFactory.Options().apply { inJustDecodeBounds = true }
         (open() ?: return null).use { BitmapFactory.decodeStream(it, null, o) }

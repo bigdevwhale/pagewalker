@@ -38,6 +38,8 @@ class Drafts(ctx: Context) {
         val map: String? = null,
         /** The shorter editions chosen by hand; null – by the length. */
         val shorter: List<Int>? = null,
+        /** What the notes are called (#27). */
+        val noteTitle: String? = null,
         val at: Long = 0,
     )
 

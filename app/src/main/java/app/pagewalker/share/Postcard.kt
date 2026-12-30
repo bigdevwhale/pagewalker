@@ -75,40 +75,46 @@ object Postcard {
 
     fun draw(ctx: Context, card: Card, w: World, snap: Snapshot): Bitmap? = runCatching {
         when (card) {
-            is Card.Stage -> snap.of(card.run)?.let { stage(ctx, it, card.i) }
+            is Card.Stage -> snap.of(card.run)?.let { stage(ctx, it, card.i, w.settings.cardText) }
             is Card.Finish -> snap.of(card.run)?.takeIf { it.finished }?.let { finish(ctx, it) }
             Card.Diary -> diary(ctx, w, snap)
         }
     }.getOrNull()
 
     /** The words that go with the picture in a messenger. */
-    fun caption(card: Card, snap: Snapshot): String = when (card) {
-        is Card.Stage -> snap.of(card.run)?.let { s -> tr("«${s.route.title.text}»: ${s.route.stages[card.i].title.text}", "“${s.route.title.text}”: ${s.route.stages[card.i].title.text}") }.orEmpty()
+    fun caption(card: Card, snap: Snapshot, onCard: Boolean = true): String = when (card) {
+        is Card.Stage -> snap.of(card.run)?.let { s -> (if (onCard) "" else passage(s.route, card.i)).let { p -> if (p.isEmpty()) "" else "\n\n" + p }.let { tail -> tr("«${s.route.title.text}»: ${s.route.stages[card.i].title.text}", "“${s.route.title.text}”: ${s.route.stages[card.i].title.text}") + tail } }.orEmpty()
         is Card.Finish -> snap.of(card.run)?.let { s -> tr("Пройден маршрут «${s.route.title.text}» – ${distU(s.total)} пешком", "Walked “${s.route.title.text}” – ${distU(s.total)} on foot") }.orEmpty()
         Card.Diary -> tr("Мой дневник шагов в Книгоходцах", "My walking diary in Pagewalker")
     }
 
+    /** A stage's whole passage with its source, for the message (#28). */
+    fun passage(r: Route, i: Int): String = r.stages[i].let { st ->
+        if (st.text.isBlank) "" else st.text.text.trim() + if (st.cite.isBlank) "" else "\n– " + st.cite.text
+    }
+
     // ——— the three cards ———
 
-    private fun stage(ctx: Context, s: RunState, i: Int): Bitmap {
+    private fun stage(ctx: Context, s: RunState, i: Int, words: Boolean): Bitmap {
         val r = s.route
         val st = r.stages[i]
         val (bmp, c) = canvas()
         val f = Fonts(ctx)
         painting(ctx, c, r, st.image ?: placeImage(r, i))
-        dusk(c, 0.35f)
+        dusk(c, if (words) 0.35f else 0.6f)
         val label = paint(f.serif, 26f, LAMP).apply { letterSpacing = 0.14f }
         val title = paint(f.display, 70f, IVORY)
         val body = paint(f.italic, 36f, IVORY)
-        val text = st.text.text.let { if (it.length > 220) it.take(220).substringBeforeLast(' ') + "…" else it }
+        val text = (if (words) st.text.text else "").let { if (it.length > 220) it.take(220).substringBeforeLast(' ') + "…" else it }
         val tl = layout(st.title.text, title, 2)
         val bl = layout(text, body, 5)
-        var y = H - PAD - 30f - 36f - bl.height - 20f - tl.height - 50f
+        val below = if (text.isBlank()) 0f else bl.height + 20f
+        var y = H - PAD - 30f - 36f - below - tl.height - 50f
         c.drawText((r.title.text + " · " + distU(s.stageKm(i))).uppercase(), PAD, y + 26f, label)
         y += 50f
         c.save(); c.translate(PAD, y); tl.draw(c); c.restore()
         y += tl.height + 20f
-        c.save(); c.translate(PAD, y); bl.draw(c); c.restore()
+        if (below > 0f) { c.save(); c.translate(PAD, y); bl.draw(c); c.restore() }
         s.reachedAt[i]?.let { stamp(c, f, if (i == 0) tr("ВЫДАНА", "ISSUED") else tr("ПРОЙДЕН", "REACHED"), stampDate(it), W - PAD - 95f, PAD + 115f, 95f, -9f) }
         foot(c, f)
         return bmp
